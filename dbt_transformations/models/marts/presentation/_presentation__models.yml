@@ -1,0 +1,183 @@
+models:
+    - name: cost_center
+      description: "View table for ehr_system cost center data"
+
+    - name: org_outcomes_system_episodes
+      description: "View table based on orgoutcomes_systemexport"
+
+    - name: org_location_crosswalk
+      description: "View table based on multiple tables for CW Dashboard"
+
+    - name: planning_system_budget
+      description: "View table based on new_patient_budget and visit_budget"
+
+    - name: income_statement_details_clinic_final
+      description: "View table based on income_statement_details_clinic"
+
+    - name: income_statement_details_gl_final
+      description: "View table based on income_statement_details_gl"
+
+    - name: income_statement_total_clinic_final
+      description: "View table based on income_statement_total_clinic"
+
+    - name: income_statement_total_gl_final
+      description: "View table based on income_statement_total_gl"
+
+    - name: ledger_src
+      description: "View table based on multiple tables for Rate RD Dashboard"
+
+    - name: visit_insur_src
+      description: "View table based on multiple tables for Rate RD Dashboard"
+
+    - name: ledger_charge_src
+      description: "View table based on multiple tables for Rate RD Dashboard"
+
+    - name: ledger_original
+      description: "View table used to source columns in the ledger_rate view table."
+
+    - name: case_data
+      description: "View table based on multiple tables for Case_Data RD Dashboard"
+
+    - name: case_detail
+      description: "View table based on multiple tables for case_detail Gen 1 based on rtp_ft_case"
+      
+    - name: cash_deposit_report
+      description: "Model for Cash Deposit report including revenue classification (patient vs non-patient) and location fallbacks."
+
+    - name: scheduler
+      description: "View table  table based on multiple tables for Scheduler Dashboard"
+
+    - name: schedule_capacity
+      description: "View table for determining upcoming schedule capacity for locations and providers"
+
+    - name: schedule_capacity_ortho_peds
+      description: "View table for determining upcoming schedule capacity for locations and providers"
+
+    - name: appointment_visits_ie_lag
+      description: "View table for determining IE Lag values for appointment visits table"
+
+    - name: appointment_visits
+      description: "View table for appointment visits table"
+
+    - name: appointment_visits_details
+      description: "View table for appointment visits details table"
+
+    - name: dummy_discharge_appts
+      description: "View table for operational excellence PowerBI dashboard intended to attribute discharges alongside appointment data"
+
+    - name: ie_auth_block
+      description: "View table for operational excellence PowerBI dashboard assist reporting on case-level KPI metrics"
+
+    - name: kept_visits_master_data
+      description: "View table for the other models related to Kept Visits"
+
+    - name: irfk_clinic_weekly_kept_visits
+      description: "View table for Weekly Kept Visits for Kid Physical Therapy Centers"
+
+    - name: irpt_clinic_weekly_kept_visits
+      description: "View table for Weekly Kept Visits for Adult Physical Therapy Centers"
+
+    - name: irfk_total_weekly_kept_visits
+      description: "View table for Total Weekly Kept Visits for Kid Physical Therapy Centers"
+
+    - name: irpt_total_weekly_kept_visits
+      description: "View table for Total Weekly Kept Visits for Adult Physical Therapy Centers"
+
+    - name: ledger_charge_cpt_visit_detail
+      description: "View table used to calculate cpt utilization."
+
+    - name: ledger_charge_visit_agg
+      description: "Table for ledger charge visit agg"
+
+    - name: union_file
+      description: "View used to run all ehr_system staging and warehouse models."
+
+    - name: outcomes_system_latestbackup
+      description: "View table for patient questionnare data on an episode level"
+
+    - name: outcomes_system_agg
+      description: "View table for aggregating initial and final scores of patient questionnare data on an episode level"
+
+    - name: co_ins_self_pay_calculation
+      description: "View table for calculating coInsRequired and selfPayRequired"
+
+    - name: provider_primary_location
+      description: "View table to replace a type of RTBI Report"
+
+    - name: pec_appointments
+      description: "View table for PEC appointments"
+
+    - name: pec_tasks
+      description: "View table for PEC appointments"
+
+    - name: clinic_complete_services_pr_vw
+      description: "View table for PEC clinic_complete_services_pr_vw"
+
+    - name: provider_pr_vw
+      description: "View table for PEC provider_pr_vw"
+
+    - name: prediction_health
+      description: "Table for the Prediction Health API"
+
+    - name: clinic_information_pr_vw
+      description: "table for clinic information"
+
+    - name: nearby_clinics_pr_vw
+      description: "table for nearby clinics"
+
+    - name: specialties_pr_vw
+      description: "table for specialties"
+
+    - name: ehr_system_insurance_pr_vw
+      description: "table for ehr_system insurances"
+
+    - name: summary_report_pr_vw
+      description: "table for reporting for the PEC"
+
+    - name: nice_telephony_system_cxone
+      description: "Table to combine important NICE data from most tables"
+
+    - name: payment_register
+      description: "Table for payment register from ledger payment location patient and insurrance data from ehr_system"
+
+    - name: bad_debt
+      description: "Table for bad debt from ledger payment location patient and insurrance data from ehr_system"
+
+    - name: topbloc_data_share
+      description: "View to compile ehr_system data into a dataset to be share with TopBloc daily"
+
+    - name: credentialing_alert
+      description: "Table used for credentialing alerting"
+
+    - name: dm_date
+      description: "Table to consolidate all date parts including holidays, business days, and offsets"
+
+    - name: aba_ei_excellence_product
+      description: "Extracts ABA and EI appointment, ledger, and provider data for reporting"
+
+    - name: net_rate_breakout
+      description: "Table for average net rate per line of business from ledger rate, location, and custom table data in Raintree"
+
+    - name: mips
+      description: "Table for Gen1 mips migrated to Gen2"
+
+    - name: time_to_fill
+      description: "Table for time to fill open positions"
+
+    - name: payment_posting_reconciliation
+      description: "Table for payment posting reconciliation"
+
+    - name: financial_class
+      description: "Mapping table for financial classes"
+    
+    - name: wdap_fte_enhanced
+      description: "Table for Workday FTE Report with enhanced location information"
+
+    - name: agency_travelers_by_pay_period
+      description: "Table for contractors listed by pay periods worked"
+    
+    - name: provider_detail_for_pbi_sales_dashboard
+      description: "Table for provider details presented on the sales dashboard"
+    
+    - name: streamlit_sales_reference
+      description: "Table for sales references using the streamlit app"

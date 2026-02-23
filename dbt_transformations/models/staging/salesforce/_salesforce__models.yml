@@ -1,0 +1,8 @@
+version: 2
+ 
+models:
+  - name: salesforce_account_vw
+    description: "Staging view for Salesforce Account"
+  
+  - name: salesforce_contact_vw
+    description: "Staging view for Salesforce Contact"

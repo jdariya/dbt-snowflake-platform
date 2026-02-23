@@ -1,0 +1,17 @@
+{{config(materialized='table')}}
+SELECT 
+    REQUEST_STATUS,
+	USER_TO_RESPOND,
+	VISIT_THERAPIST_KEY,
+	VISIT_SCHEDULING_SOURCE_KEY,
+	CASE_TITLE,
+	ONLINE_SCHEDULING_KEY,
+	TABLE_RUN_TIMESTAMP,
+	CASE_ID,
+	REQUEST_DATE,
+	VISIT_ID,
+	PATIENT_KEY,
+	VISIT_FACILITY_KEY,
+	DATE_OF_SERVICE,
+	ONLINE_SCHEDULING_KEY AS ID --PK assumption based on other models?
+FROM {{ ref('fact_online_scheduling_condensed') }}

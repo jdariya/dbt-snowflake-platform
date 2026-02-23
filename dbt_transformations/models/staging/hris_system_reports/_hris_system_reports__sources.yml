@@ -1,0 +1,25 @@
+sources:
+
+  - name: HRIS_SYSTEM_REPORTS
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from hris_system_reports's Source
+
+    tables:
+      - name: WDAP_FTE_TO_USE
+        identifier: WDAP_FTE_TO_USE
+
+      - name: FUTURE_STARTS
+        identifier: FUTURE_STARTS
+
+      - name: POSITIONS_OPEN_JOB_REQUISITIONS
+        identifier: POSITIONS_OPEN_JOB_REQUISITIONS
+
+      - name: UPCOMING_ACTIVE_AGENCY_TRAVELERS
+        identifier: UPCOMING_ACTIVE_AGENCY_TRAVELERS
+      
+      - name: COMPLETED_JOB_CHANGES
+        identifier: COMPLETED_JOB_CHANGES
+
+      - name: HRBP_TERMINATIONS
+        identifier: HRBP_TERMINATIONS
+

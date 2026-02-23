@@ -1,0 +1,19 @@
+{{config(materialized='table')}}
+SELECT 
+    PROGRESS_PERCENTAGE,
+	CREATE_USER_CODE,
+	REVISED_DATE,
+	NUMBER,
+	END_DATE,
+	STATUS,
+	ID,
+	GUID,
+	CREATE_DATETIME,
+	GOAL_TEXT_GUID,
+	CATEGORY,
+	START_DATE,
+	VISIT_GUID,
+	PATIENT_CODE,
+	CASE_NUMBER
+FROM {{ref('rtp_ft_long_term_goal_condensed')}}
+WHERE op IN ('i', 'u')

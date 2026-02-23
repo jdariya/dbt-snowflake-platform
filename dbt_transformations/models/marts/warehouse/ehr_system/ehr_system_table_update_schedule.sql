@@ -1,0 +1,43 @@
+{{ config(alias='EHR_SYSTEM_TABLE_UPDATE_SCHEDULE') }}
+
+WITH ehr_system_copy_history AS (
+SELECT 
+    TABLE_NAME, 
+    MAX(FILE_LAST_MODIFIED) AS LAST_MODIFIED
+FROM 
+    {{ref('ehr_system_copy_history_vw')}}
+GROUP BY 
+    TABLE_NAME
+),
+
+transform_data AS (
+    SELECT
+        s.TABLE_NAME,
+        ESTIMATED_DATA_CADENCE, 
+        H.LAST_MODIFIED,
+        CASE s.ESTIMATED_DATA_CADENCE
+            WHEN 'Quarterly' THEN DATEADD(QUARTER, 1, h.LAST_MODIFIED)
+            WHEN 'Monthly' THEN DATEADD(MONTH, 1, h.LAST_MODIFIED)
+            WHEN 'Weekly' THEN DATEADD(WEEK, 1, h.LAST_MODIFIED)
+            WHEN 'Daily' THEN DATEADD(DAY, 1, h.LAST_MODIFIED)
+            WHEN 'Annual' THEN DATEADD(YEAR, 1, h.LAST_MODIFIED)
+            WHEN 'Bi-Annual*' THEN DATEADD(MONTH, 6, h.LAST_MODIFIED)
+            ELSE NULL
+        END AS LAST_UPDATE_EXPECTED,
+        CASE 
+            WHEN s.ESTIMATED_DATA_CADENCE = 'Quarterly' AND DATEDIFF(DAY, h.LAST_MODIFIED, CURRENT_DATE) > 90 THEN TRUE
+            WHEN s.ESTIMATED_DATA_CADENCE = 'Monthly' AND DATEDIFF(DAY, h.LAST_MODIFIED, CURRENT_DATE) > 31 THEN TRUE
+            WHEN s.ESTIMATED_DATA_CADENCE = 'Weekly' AND DATEDIFF(DAY, h.LAST_MODIFIED, CURRENT_DATE) > 7 THEN TRUE
+            WHEN s.ESTIMATED_DATA_CADENCE = 'Daily' AND DATEDIFF(DAY, h.LAST_MODIFIED, CURRENT_DATE) > 1 THEN TRUE
+            WHEN s.ESTIMATED_DATA_CADENCE = 'Annual' AND DATEDIFF(DAY, h.LAST_MODIFIED, CURRENT_DATE) > 365 THEN TRUE
+            WHEN s.ESTIMATED_DATA_CADENCE = 'Bi-Annual*' AND DATEDIFF(DAY, h.LAST_MODIFIED, CURRENT_DATE) > 180 THEN TRUE
+            ELSE FALSE
+        END AS IS_OUTDATED
+    FROM
+        {{ref('ehr_system_table_update_schedule_vw')}} s
+    JOIN 
+        ehr_system_copy_history h
+    ON s.TABLE_NAME = h.TABLE_NAME
+)
+
+SELECT * FROM transform_data

@@ -1,0 +1,30 @@
+SELECT 
+    tsk.CREATE_USER_CODE, 
+    tsk.COMPLETE_USER_CODE, 
+    tsk.CREATE_DATETIME, 
+    tsk.COMPLETE_DATETIME, 
+    DATEDIFF('Day', tsk.CREATE_DATETIME, tsk.COMPLETE_DATETIME) AS COMPLETION_DAY, 
+    tsk.MODIFY_DATETIME, 
+    tsk.MODIFY_USER_CODE,tsk.assignee_code, 
+    tsk.PATIENT_CODE, 
+    tsk.CASE_NUMBER,
+    tsk.CATEGORY_CODE, 
+    tsk.CODE, 
+    tsk.DESCRIPTION, 
+    tsk.DUE_DATE, 
+    tsk.LOCATION_CODE, 
+    tsk.PRIORITY,
+    CASE
+        WHEN tsk.COMPLETE_DATETIME  IS NOT NULL THEN 'COMPLETE'          
+        WHEN tsk.DUE_DATE < CURRENT_DATE AND tsk.COMPLETE_DATETIME IS NULL THEN 'OVERDUE'          
+        WHEN (tsk.DUE_DATE >= CURRENT_DATE AND tsk.COMPLETE_DATETIME IS NULL) OR               
+            (tsk.CREATE_DATETIME IS NOT NULL AND tsk.DUE_DATE IS NULL AND tsk.COMPLETE_DATETIME IS NULL) THEN 'NEW'        
+    END AS TASK_STATUS,        
+    CASE 
+        WHEN tsk.COMPLETE_USER_CODE LIKE '%PEC%' THEN TRUE         
+        ELSE FALSE        
+    END AS COMPLETED_BY_PEC    
+FROM {{ ref('rtp_ft_task') }} AS tsk
+WHERE tsk.CREATE_USER_CODE LIKE 'PEC%' 
+    OR tsk.MODIFY_USER_CODE LIKE 'PEC%'
+    OR tsk.assignee_code LIKE 'PEC%'

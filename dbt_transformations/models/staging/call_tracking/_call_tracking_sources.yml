@@ -1,0 +1,9 @@
+sources:
+
+  - name: CALL_TRACKING
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from call tracking api
+    
+    tables:
+      - name: CALL_TRACKINGMETRICS
+        identifier: CALL_TRACKINGMETRICS

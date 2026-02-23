@@ -1,0 +1,9 @@
+sources:
+
+  - name: FEE_PER_SERVICE
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from Sharepoint RCM Insurance tables
+    
+    tables:
+      - name: LATEST_CHARGE_FEE_SCHEDULE_COVERAGE_ANALYSIS_INS_TABLE
+        identifier: LATEST_CHARGE_FEE_SCHEDULE_COVERAGE_ANALYSIS_INS_TABLE

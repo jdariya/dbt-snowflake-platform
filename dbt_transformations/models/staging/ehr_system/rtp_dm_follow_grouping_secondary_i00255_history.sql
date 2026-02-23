@@ -1,0 +1,1 @@
+{{create_history_table('EHR_SYSTEM', 'RTP_DM_FOLLOW_GROUPING_SECONDARY_I00255', 'ID')}}

@@ -1,0 +1,9 @@
+{{config(materialized='table')}}
+SELECT 
+    TABLE_RUN_TIMESTAMP,
+	FACT_SURVEY_PROVIDER_SUMMARY_KEY,
+	AVG_PROVIDER_NPS_SCORE,
+	SURVEY_RESPONDED_DATE,
+	PROVIDER_KEY,
+    FACT_SURVEY_PROVIDER_SUMMARY_KEY AS ID
+FROM {{ ref('fact_survey_provider_summary_condensed') }}

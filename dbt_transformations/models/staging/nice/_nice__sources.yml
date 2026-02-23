@@ -1,0 +1,64 @@
+sources:
+
+  - name: NICE
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from NICE Source
+
+    tables:
+      - name: AGENT
+        identifier: AGENT
+    
+      - name: AGENT_PERFORMANCE
+        identifier: AGENT_PERFORMANCE
+    
+      - name: AGENT_SKILL
+        identifier: AGENT_SKILL
+    
+      - name: CAMPAIGN
+        identifier: CAMPAIGN
+    
+      - name: CONTACT
+        identifier: CONTACT
+    
+      - name: CONTACT_TAG
+        identifier: CONTACT_TAG
+    
+      - name: DISPOSITION
+        identifier: DISPOSITION
+    
+      - name: INTERACTION_HISTORY
+        identifier: INTERACTION_HISTORY
+    
+      - name: SKILL
+        identifier: SKILL
+    
+      - name: SKILL_CALL_DATA
+        identifier: SKILL_CALL_DATA
+    
+      - name: SKILL_DISPOSITION
+        identifier: SKILL_DISPOSITION
+    
+      - name: SKILL_SUMMARY
+        identifier: SKILL_SUMMARY
+    
+      - name: SLA_SUMMARY
+        identifier: SLA_SUMMARY
+    
+      - name: STATE_HISTORY
+        identifier: STATE_HISTORY
+    
+      - name: TEAM
+        identifier: TEAM
+    
+      - name: WFM_DATA_ADHERENCE
+        identifier: WFM_DATA_ADHERENCE
+    
+      - name: WFM_DATA_CONTACT
+        identifier: WFM_DATA_CONTACT
+    
+      - name: WFM_DATA_PERFORMANCE
+        identifier: WFM_DATA_PERFORMANCE
+    
+      - name: WFM_DATA_SCORECARD
+        identifier: WFM_DATA_SCORECARD
+    

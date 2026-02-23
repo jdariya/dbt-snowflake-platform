@@ -1,0 +1,21 @@
+models:
+    - name: wd_journal_entry_line_worktag_vw
+      description: "Staging view for journal_entry_line_worktag"
+
+    - name: wd_worktag_vw
+      description: "Staging view for worktag"
+
+    - name: wd_journal_entry_vw
+      description: "Staging view for journal_entry"
+
+    - name: wd_journal_entry_line_vw
+      description: "Staging view for journal_entry_line"
+
+    - name: wd_currency_vw
+      description: "Staging view for currency"
+
+    - name: wd_journal_source_vw
+      description: "Staging view for journal source"
+
+    - name: wd_ledger_account_vw
+      description: "Staging view for ledger account"

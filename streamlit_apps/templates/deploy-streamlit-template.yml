@@ -1,0 +1,109 @@
+parameters:
+- name: environmentName
+  type: string
+  values: [DEV, QA, PROD]
+
+steps:
+- task: UsePythonVersion@0
+  inputs: { versionSpec: '$(PYTHON_VERSION)' }
+  displayName: 'Use Python $(PYTHON_VERSION)'
+
+- task: DownloadBuildArtifacts@0
+  inputs: { buildType: 'current', downloadType: 'single', artifactName: 'streamlit_app', downloadPath: '$(System.ArtifactsDirectory)' }
+
+- script: |
+    pip install --upgrade pip
+    pip install --upgrade snowflake-cli
+    unzip "$(System.ArtifactsDirectory)/streamlit_app/$(APP_NAME).zip" -d "$(System.ArtifactsDirectory)/unzipped"
+  displayName: 'Install CLI & Unpack Artifact'
+
+- script: |
+    echo "Resolved DB Name: $SNOWFLAKE_DATABASE"
+    echo "Resolved Schema:  $SNOWFLAKE_SCHEMA"
+    echo "Resolved Role:    $SNOWFLAKE_ROLE"
+    
+    cd "$(System.ArtifactsDirectory)/unzipped/$APP_ROOT_LOCATION"
+    
+    # Write private key to temp file
+    echo "$SNOWFLAKE_PRIVATE_KEY_RAW" > /tmp/snowflake_key.p8
+    chmod 600 /tmp/snowflake_key.p8
+    
+    # Create Snowflake CLI config directory and connection file
+    mkdir -p ~/.snowflake
+    echo "[connections.default]"                                      > ~/.snowflake/config.toml
+    echo "account = \"$SNOWFLAKE_ACCOUNT\""                          >> ~/.snowflake/config.toml
+    echo "user = \"$SNOWFLAKE_USER\""                                >> ~/.snowflake/config.toml
+    echo "authenticator = \"SNOWFLAKE_JWT\""                         >> ~/.snowflake/config.toml
+    echo "private_key_path = \"/tmp/snowflake_key.p8\""              >> ~/.snowflake/config.toml
+    echo "role = \"$SNOWFLAKE_ROLE\""                                >> ~/.snowflake/config.toml
+    echo "warehouse = \"$SNOWFLAKE_WAREHOUSE\""                      >> ~/.snowflake/config.toml
+    echo "database = \"$SNOWFLAKE_DATABASE\""                        >> ~/.snowflake/config.toml
+    echo "schema = \"$SNOWFLAKE_SCHEMA\""                            >> ~/.snowflake/config.toml
+    chmod 600 ~/.snowflake/config.toml
+    
+    echo "--- Generated config.toml ---"
+    cat ~/.snowflake/config.toml
+    echo "------------------------------"
+    
+    # Inject environment into Python code at build time (string replacement)
+    echo "Injecting environment: ${{ upper(parameters.environmentName) }}"
+    sed -i "s/APP_ENV = os.getenv('APP_ENVIRONMENT', '').upper()/APP_ENV = '${{ upper(parameters.environmentName) }}'/" app.py
+    
+    # Verify the injection worked
+    echo "--- Verifying environment injection ---"
+    grep "APP_ENV = " app.py || echo "Warning: APP_ENV line not found in app.py"
+    echo "--------------------------------------"
+    
+    # Generate snowflake.yml using v1.1 format (WITHOUT environment_variables - not supported)
+    echo "definition_version: 1.1"                                    > snowflake.yml
+    echo "streamlit:"                                                >> snowflake.yml
+    echo "  name: ${SNOWFLAKE_DATABASE}_${APP_NAME}"                 >> snowflake.yml
+    echo "  stage: $SNOWFLAKE_DATABASE.$SNOWFLAKE_SCHEMA.streamlit_assets" >> snowflake.yml
+    echo "  query_warehouse: $SNOWFLAKE_WAREHOUSE"                   >> snowflake.yml
+    echo "  main_file: app.py"                                       >> snowflake.yml
+    echo "  title: $APP_NAME"                                        >> snowflake.yml
+    echo "  additional_source_files:"                                >> snowflake.yml
+    echo "    - org_logo.png"                                        >> snowflake.yml
+    
+    echo "--- Generated snowflake.yml ---"
+    cat snowflake.yml
+    echo "-------------------------------"
+    
+    # Deploy with --replace for reliable code updates
+    echo "Deploying Streamlit app..."
+    snow streamlit deploy --replace
+    
+    # Auto-restore grants after deployment (--replace wipes all grants)
+    echo "Restoring access grants..."
+    
+    # Define role names based on environment
+    STREAMLIT_OWNER_ROLE="STREAMLIT_${{ upper(parameters.environmentName) }}"
+    READER_ROLE="SNOWFLAKESTREAMLITSALESACTIVITYREADER${{ upper(parameters.environmentName) }}"
+    APP_FULL_NAME="${SNOWFLAKE_DATABASE}.${SNOWFLAKE_SCHEMA}.${SNOWFLAKE_DATABASE}_SALES_ACTIVITY_INTAKE"
+    
+    echo "App: $APP_FULL_NAME"
+    echo "Owner role: $STREAMLIT_OWNER_ROLE"
+    echo "Reader role: $READER_ROLE"
+    
+    # Grant to Streamlit owner role (STREAMLIT_DEV, STREAMLIT_QA, STREAMLIT_PROD)
+    snow sql -q "GRANT USAGE ON STREAMLIT $APP_FULL_NAME TO ROLE $STREAMLIT_OWNER_ROLE;" || echo "Warning: Could not grant to $STREAMLIT_OWNER_ROLE"
+    
+    # Grant to reader role (SNOWFLAKESTREAMLITSALESACTIVITYREADERDEV, etc.)
+    snow sql -q "GRANT USAGE ON STREAMLIT $APP_FULL_NAME TO ROLE $READER_ROLE;" || echo "Warning: Could not grant to $READER_ROLE"
+    
+    echo "Grant restoration complete!"
+    
+    # Cleanup
+    rm -f /tmp/snowflake_key.p8
+  displayName: "Deploy Streamlit App to ${{ parameters.environmentName }}"
+  env:
+    SNOWFLAKE_ACCOUNT: $(SnowflakeConfigAccount)
+    SNOWFLAKE_USER: $(SnowflakeStreamlitUser)
+    SNOWFLAKE_PRIVATE_KEY_RAW: $(SnowflakeStreamlitPrivateKey)
+    PRIVATE_KEY_PASSPHRASE: $(PrivateKeyEncryptionPassword)
+    SNOWFLAKE_ROLE: $(SnowflakeStreamlit${{ upper(parameters.environmentName) }}Role)
+    SNOWFLAKE_WAREHOUSE: $(SnowflakeStreamlitWarehouse)
+    SNOWFLAKE_DATABASE: $(SnowflakeStreamlit${{ upper(parameters.environmentName) }}Database)
+    SNOWFLAKE_SCHEMA: $(SnowflakeStreamlit${{ upper(parameters.environmentName) }}Schema)
+    APP_ROOT_LOCATION: $(APP_ROOT_LOCATION)
+    APP_NAME: $(APP_NAME)

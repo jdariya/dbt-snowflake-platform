@@ -1,0 +1,34 @@
+version: 2
+ 
+sources:
+  - name: DEFINITIVE_HEALTHCARE
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from Privately Shared Database (Definitive Healthcare)
+ 
+    tables:
+      - name: PHYSICIAN_GROUPS_OVERVIEW
+        identifier: PHYSICIAN_GROUPS_OVERVIEW
+        description: Raw Definitive Healthcare Physician Groups Overview table
+        columns:
+          - name: HOSPITAL_ID
+            description: Primary key for Physician Groups Overview
+            tests:
+              - not_null
+
+      - name: PHYSICIAN_GROUPS_PRACTICE_LOCATIONS
+        identifier: PHYSICIAN_GROUPS_PRACTICE_LOCATIONS
+        description: Raw Definitive Healthcare Physician Groups Practice Locations table
+        columns:
+          - name: HOSPITAL_ID
+            description: Primary key for Physician Groups Practice Locations
+            tests:
+              - not_null
+      
+      - name: PHYSICIANS_OVERVIEW
+        identifier: PHYSICIANS_OVERVIEW
+        description: Raw Definitive Healthcare Physicians Overview table
+        columns:
+          - name: NPI
+            description: Primary key for Physicians Overview
+            tests:
+              - not_null

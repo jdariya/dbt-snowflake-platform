@@ -1,0 +1,216 @@
+sources:
+
+  - name: HRIS_SYSTEM
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from hris_system's Source
+
+    tables:
+      - name: ABSENCE_INPUT
+        identifier: ABSENCE_INPUT
+
+      - name: COMMUNICATION_USAGE
+        identifier: COMMUNICATION_USAGE
+
+      - name: JOB_CLASSIFICATION
+        identifier: JOB_CLASSIFICATION
+
+      - name: JOB_FAMILY_GROUP
+        identifier: JOB_FAMILY_GROUP
+
+      - name: JOB_PROFILE_CLASSIFICATION
+        identifier: JOB_PROFILE_CLASSIFICATION
+
+      - name: JOB_PROFILE_PAY_RATE
+        identifier: JOB_PROFILE_PAY_RATE
+
+      - name: JOB_PROFILE_RESTRICTION_JOB_FAMILY
+        identifier: JOB_PROFILE_RESTRICTION_JOB_FAMILY
+
+      - name: JOB_REQUISITION_ADDITIONAL_LOCATION
+        identifier: JOB_REQUISITION_ADDITIONAL_LOCATION
+
+      - name: TIME_OFF_PLAN_BALANCE_POSITION
+        identifier: TIME_OFF_PLAN_BALANCE_POSITION
+
+      - name: WORKER_POSITION_COMPENSATION_HISTORY
+        identifier: WORKER_POSITION_COMPENSATION_HISTORY
+
+      - name: WORKER_POSITION_MANAGER
+        identifier: WORKER_POSITION_MANAGER
+
+      - name: JOB_PROFILE_WORKER_COMPENSATION
+        identifier: JOB_PROFILE_WORKER_COMPENSATION
+
+      - name: POSITION_LOCATION
+        identifier: POSITION_LOCATION
+
+      - name: WORKER_POSITION
+        identifier: WORKER_POSITION
+
+      - name: WORKER_SECONDARY_TERMINATION_REASON
+        identifier: WORKER_SECONDARY_TERMINATION_REASON
+
+      - name: PERSON_CONTACT_EMAIL_ADDRESS
+        identifier: PERSON_CONTACT_EMAIL_ADDRESS
+
+      - name: ADDRESS
+        identifier: ADDRESS
+
+      - name: JOB_CLASSIFICATION_GROUP
+        identifier: JOB_CLASSIFICATION_GROUP
+
+      - name: JOB_FAMILY_JOB_PROFILE
+        identifier: JOB_FAMILY_JOB_PROFILE
+
+      - name: JOB_PROFILE_COMPENSATION_GRADE_PROFILE
+        identifier: JOB_PROFILE_COMPENSATION_GRADE_PROFILE
+
+      - name: JOB_PROFILE_EXEMPT
+        identifier: JOB_PROFILE_EXEMPT
+
+      - name: ORGANIZATION_ROLE_WORKER
+        identifier: ORGANIZATION_ROLE_WORKER
+
+      - name: PERSONAL_INFORMATION_HISTORY
+        identifier: PERSONAL_INFORMATION_HISTORY
+
+      - name: WORKER_POSITION_JOB_CLASSIFICATION
+        identifier: WORKER_POSITION_JOB_CLASSIFICATION
+
+      - name: JOB_FAMILY_JOB_FAMILY_GROUP
+        identifier: JOB_FAMILY_JOB_FAMILY_GROUP
+
+      - name: ORGANIZATION_HIERARCHY_DETAIL
+        identifier: ORGANIZATION_HIERARCHY_DETAIL
+
+      - name: ORGANIZATION_ROLE
+        identifier: ORGANIZATION_ROLE
+
+      - name: WORKER_EVENT
+        identifier: WORKER_EVENT
+
+      - name: WORKER_POSITION_COMPENSATION
+        identifier: WORKER_POSITION_COMPENSATION
+
+      - name: WORKER_POSITION_END_EMPLOYMENT_REASON
+        identifier: WORKER_POSITION_END_EMPLOYMENT_REASON
+
+      - name: WORKER_POSITION_JOB_CLASSIFICATION_HISTORY
+        identifier: WORKER_POSITION_JOB_CLASSIFICATION_HISTORY
+
+      - name: POSITION_WORKER_TYPE_RESTRICTION
+        identifier: POSITION_WORKER_TYPE_RESTRICTION
+
+      - name: WORKER_POSITION_ORGANIZATION_HISTORY
+        identifier: WORKER_POSITION_ORGANIZATION_HISTORY
+
+      - name: WORKER_POSITION_HISTORY
+        identifier: WORKER_POSITION_HISTORY
+
+      - name: ADDRESS_LINE
+        identifier: ADDRESS_LINE
+
+      - name: ADDRESS_SUBREGION
+        identifier: ADDRESS_SUBREGION
+
+      - name: COMPENSATION_MATRIX
+        identifier: COMPENSATION_MATRIX
+
+      - name: COMPENSATION_MATRIX_PERCENT
+        identifier: COMPENSATION_MATRIX_PERCENT
+
+      - name: JOB_FAMILY
+        identifier: JOB_FAMILY
+
+      - name: JOB_PROFILE_RESTRICT_TO_COUNTRY
+        identifier: JOB_PROFILE_RESTRICT_TO_COUNTRY
+
+      - name: JOB_REQUISITION
+        identifier: JOB_REQUISITION
+
+      - name: ORGANIZATION
+        identifier: ORGANIZATION
+
+      - name: OVERRIDE_BALANCE
+        identifier: OVERRIDE_BALANCE
+
+      - name: PERSON_CONTACT_PHONE
+        identifier: PERSON_CONTACT_PHONE
+
+      - name: PERSON_CONTACT_WEB_ADDRESS
+        identifier: PERSON_CONTACT_WEB_ADDRESS
+
+      - name: PERSONAL_INFORMATION_ETHNICITY
+        identifier: PERSONAL_INFORMATION_ETHNICITY
+
+      - name: PERSON_NAME
+        identifier: PERSON_NAME
+
+      - name: POSITION_JOB_FAMILY
+        identifier: POSITION_JOB_FAMILY
+
+      - name: POSITION_JOB_PROFILE
+        identifier: POSITION_JOB_PROFILE
+
+      - name: POSITION
+        identifier: POSITION
+
+      - name: PERSON_IDENTITY_DOCUMENT
+        identifier: PERSON_IDENTITY_DOCUMENT
+
+      - name: WORKER_HISTORY
+        identifier: WORKER_HISTORY
+
+      - name: WORKER_POSITION_ORGANIZATION
+        identifier: WORKER_POSITION_ORGANIZATION
+
+      - name: JOB_PROFILE
+        identifier: JOB_PROFILE
+
+      - name: MILITARY_SERVICE
+        identifier: MILITARY_SERVICE
+
+      - name: ORGANIZATION_LEADER
+        identifier: ORGANIZATION_LEADER
+
+      - name: PERSONAL_INFORMATION
+        identifier: PERSONAL_INFORMATION
+
+      - name: SCORECARD_GOAL
+        identifier: SCORECARD_GOAL
+
+      - name: WORKER_LEAVE_STATUS
+        identifier: WORKER_LEAVE_STATUS
+
+      - name: ORGANIZATION_ASSIGNMENT
+        identifier: ORGANIZATION_ASSIGNMENT
+
+      - name: PERSON_DISABILITY
+        identifier: PERSON_DISABILITY
+
+      - name: SCORECARD
+        identifier: SCORECARD
+
+      - name: TIME_OFF_PLAN_BALANCE
+        identifier: TIME_OFF_PLAN_BALANCE
+
+      - name: WORKER
+        identifier: WORKER
+
+      - name: POSITION_ORGANIZATION
+        identifier: POSITION_ORGANIZATION
+
+      - name: CALCULATED_TIME_BLOCK
+        identifier: CALCULATED_TIME_BLOCK
+      
+      - name: PAYROLL
+        identifier: PAYROLL
+
+      - name: PAYROLL_LINE
+        identifier: PAYROLL_LINE
+      
+      - name: PAYROLL_LINE_RELATED_CALCULATION
+        identifier: PAYROLL_LINE_RELATED_CALCULATION
+      
+      - name: PAYROLL_LINE_PAY_COMPONENT
+        identifier: PAYROLL_LINE_PAY_COMPONENT

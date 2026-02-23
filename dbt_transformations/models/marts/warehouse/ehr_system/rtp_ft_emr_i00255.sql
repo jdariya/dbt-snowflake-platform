@@ -1,0 +1,23 @@
+{{config(materialized='table')}}
+SELECT 
+    CREATE_DATETIME,
+    CATEGORY_CODE,
+    PACKAGE,
+    PATIENT_CODE,
+    ID,
+    GUID,
+    LOCATION_CODE,
+    MODIFY_USER_CODE,
+    MODIFY_DATETIME,
+    DESCRIPTION,
+    DATETIME,
+    CASE_NUMBER,
+    PROVIDER_CODE,
+    LINK,
+    ASSIGNEE_USER_CODE,
+    TEMPLATE_CODE,
+    ORIGINATOR_GUID,
+    USEFILE,
+    CREATE_USER_CODE
+FROM {{ref('rtp_ft_emr_i00255_condensed')}}
+WHERE op IN ('i', 'u')

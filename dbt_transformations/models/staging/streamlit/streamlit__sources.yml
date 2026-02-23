@@ -1,0 +1,16 @@
+version: 2
+ 
+sources:
+  - name: STREAMLIT
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from Streamlit Apps
+ 
+    tables:
+      - name: SALES_ACTIVITY_INTAKE
+        identifier: SALES_ACTIVITY_INTAKE
+        description: Raw data from the Sales Activity Intake Streamlit App
+        columns:
+          - name: INTAKE_ID
+            description: Primary key for Physician Groups Overview
+            tests:
+              - not_null

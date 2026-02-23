@@ -1,0 +1,27 @@
+version: 2
+ 
+sources:
+  - name: SALESFORCE
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from Salesforce (Fivetran)
+ 
+    tables:
+      - name: ACCOUNT
+        identifier: ACCOUNT
+        description: Raw Salesforce Account table
+        columns:
+          - name: ID
+            description: Primary key for Salesforce Account
+            tests:
+              - not_null
+              - unique
+
+      - name: CONTACT
+        identifier: CONTACT
+        description: Raw Salesforce Contact table
+        columns:
+          - name: ID
+            description: Primary key for Salesforce Contact
+            tests:
+              - not_null
+              - unique

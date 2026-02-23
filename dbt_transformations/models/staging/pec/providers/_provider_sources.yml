@@ -1,0 +1,8 @@
+sources:
+  - name: PEC_REGIONAL_ONBOARDING_DATA
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data collected from the regional onboarding spreadsheet
+
+    tables:
+      - name: MASTER_CLINIC_LISTS_PROVIDERS
+        identifier: MASTER_CLINIC_LISTS_PROVIDERS

@@ -1,0 +1,12 @@
+models:
+    - name: wd_hris_system__organization_overview_vw
+      description: "Staging view for hris_system__organization_overview"
+
+    - name: wd_hris_system__position_overview_vw
+      description: "Staging view for hris_system__position_overview"
+
+    - name: wd_hris_system__employee_overview_vw
+      description: "Staging view for hris_system__employee_overview"
+
+    - name: wd_hris_system__job_overview_vw
+      description: "Staging view for hris_system__job_overview"

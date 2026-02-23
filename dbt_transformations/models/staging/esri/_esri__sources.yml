@@ -1,0 +1,9 @@
+sources:
+
+  - name: ESRI
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from esri's Source
+
+    tables:
+      - name: MARKET_DEMOGRAPHICS
+        identifier: MARKET_DEMOGRAPHICS

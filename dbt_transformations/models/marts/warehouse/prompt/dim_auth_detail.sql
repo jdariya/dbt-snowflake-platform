@@ -1,0 +1,16 @@
+{{ config(materialized='table') }}
+
+SELECT
+    AUTH_ID,
+    AUTH_NUMBER,
+    AUTH_START,
+    AUTH_END,
+    TOTAL_VISITS,
+    VISITS_REMAINING,
+    MAXIMUM_UNITS_PER_VISIT,
+    AUTH_CREATION_TIMESTAMP,
+    AUTH_UPDATED_TIMESTAMP,
+    AUTH_DETAIL_KEY,
+    TABLE_RUN_TIMESTAMP,
+    AUTH_DETAIL_KEY AS ID
+FROM {{ ref('dim_auth_detail_condensed') }}

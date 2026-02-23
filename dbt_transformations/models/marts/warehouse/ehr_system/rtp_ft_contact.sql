@@ -1,0 +1,30 @@
+{{config(materialized='table')}}
+SELECT 
+    ID,
+    GUID,
+    CODE,
+    NAME,
+    START_DATE,
+    END_DATE,
+    PATIENT_CODE,
+    ADDRESS_1,
+    ADDRESS_2,
+    CITY,
+    STATE_CODE,
+    ZIP,
+    PHONE_HOME,
+    PHONE_WORK,
+    CELL_PRIMARY,
+    CELL_SECONDARY,
+    FAX,
+    EMAIL,
+    PREFERRED_PHONE,
+    IS_PHONE_HOME_OK_TO_CALL,
+    IS_PHONE_WORK_OK_TO_CALL,
+    IS_CELL_PRIMARY_OK_TO_CALL,
+    IS_CELL_SECONDARY_OK_TO_CALL,
+    IS_PROFESSIONAL_CONTACT,
+    REFERRAL_CODE,
+    CASE_NUMBER
+FROM {{ref('rtp_ft_contact_condensed')}}
+WHERE op IN ('i', 'u')

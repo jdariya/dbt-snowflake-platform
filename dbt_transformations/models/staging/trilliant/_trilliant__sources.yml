@@ -1,0 +1,9 @@
+sources:
+
+  - name: TRILLIANT
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from TRILLIANT schema
+
+    tables:
+      - name: VISITS_PT
+        identifier: VISITS_PT

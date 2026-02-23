@@ -1,0 +1,1 @@
+{{create_incremental('EHR_SYSTEM', 'RTP_DM_FINANCIAL_CLASS', 'ID')}}

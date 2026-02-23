@@ -1,0 +1,201 @@
+sources:
+
+  - name: TELEPHONY_SYSTEM
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from telephony_system's Source
+
+    tables:
+      - name: ACCOUNT_BUSINESS_ADDRESS
+        identifier: ACCOUNT_BUSINESS_ADDRESS
+
+      - name: CALLER_BLOCKING_SETTING_GREETING
+        identifier: CALLER_BLOCKING_SETTING_GREETING
+
+      - name: CALL_QUEUE_MEMBER
+        identifier: CALL_QUEUE_MEMBER
+
+      - name: CALL_RECORDING_EXTENSION
+        identifier: CALL_RECORDING_EXTENSION
+
+      - name: CHAT_MEMBER
+        identifier: CHAT_MEMBER
+
+      - name: EXTENSION_DEVICE_MODEL_ADD_ON
+        identifier: EXTENSION_DEVICE_MODEL_ADD_ON
+
+      - name: EXTENSION_DEVICE_PHONE_LINE
+        identifier: EXTENSION_DEVICE_PHONE_LINE
+
+      - name: EXTENSION_GRANT
+        identifier: EXTENSION_GRANT
+
+      - name: INBOUND_FAX_NOTIFICATION_ADVANCED_EMAIL
+        identifier: INBOUND_FAX_NOTIFICATION_ADVANCED_EMAIL
+
+      - name: INCLUDED_PERMISSION
+        identifier: INCLUDED_PERMISSION
+
+      - name: MESSAGE
+        identifier: MESSAGE
+
+      - name: STATE
+        identifier: STATE
+
+      - name: USER_AUTH_PROFILE
+        identifier: USER_AUTH_PROFILE
+
+      - name: USER_AUTH_PROFILE_SCOPE
+        identifier: USER_AUTH_PROFILE_SCOPE
+
+      - name: EMAIL_NOTIFICATION_SMS_EMAIL
+        identifier: EMAIL_NOTIFICATION_SMS_EMAIL
+
+      - name: EXTENSION_DEVICE_MODEL_FEATURE
+        identifier: EXTENSION_DEVICE_MODEL_FEATURE
+
+      - name: LOCATION
+        identifier: LOCATION
+
+      - name: SERVICE_PROVIDER_CONFIG
+        identifier: SERVICE_PROVIDER_CONFIG
+
+      - name: USER_CONFERENCE_SETTING
+        identifier: USER_CONFERENCE_SETTING
+
+      - name: USER_TEMPLATE
+        identifier: USER_TEMPLATE
+
+      - name: LANGUAGES
+        identifier: LANGUAGES
+
+      - name: CALLER_BLOCKING_SETTING
+        identifier: CALLER_BLOCKING_SETTING
+
+      - name: CALL_STANDARD_GREETING
+        identifier: CALL_STANDARD_GREETING
+
+      - name: COMPANY_DIRECTORY_PHONE_NUMBER
+        identifier: COMPANY_DIRECTORY_PHONE_NUMBER
+
+      - name: FORWARDING_NUMBER
+        identifier: FORWARDING_NUMBER
+
+      - name: IVR_PROMPT
+        identifier: IVR_PROMPT
+
+      - name: MESSAGE_TO
+        identifier: MESSAGE_TO
+
+      - name: TIMEZONE
+        identifier: TIMEZONE
+
+      - name: USER_CONFERENCE_SETTING_DIAL_IN_PHONE_NUMBER
+        identifier: USER_CONFERENCE_SETTING_DIAL_IN_PHONE_NUMBER
+
+      - name: USER_CALL_HANDLING_RULE
+        identifier: USER_CALL_HANDLING_RULE
+
+      - name: USER_PERMISSION
+        identifier: USER_PERMISSION
+
+      - name: USER_VIDEO_CONFIGURATION
+        identifier: USER_VIDEO_CONFIGURATION
+
+      - name: USER_BUSINESS_HOUR_RANGE
+        identifier: USER_BUSINESS_HOUR_RANGE
+
+      - name: USER_FEATURE
+        identifier: USER_FEATURE
+
+      - name: INBOUND_TEXT_NOTIFICATION_ADVANCED_EMAIL
+        identifier: INBOUND_TEXT_NOTIFICATION_ADVANCED_EMAIL
+
+      - name: MEETING_SETTING
+        identifier: MEETING_SETTING
+
+      - name: ACCOUNT
+        identifier: ACCOUNT
+
+      - name: ACCOUNT_ASSIGNED_ROLE
+        identifier: ACCOUNT_ASSIGNED_ROLE
+
+      - name: ACCOUNT_CALL_LOG_LEG
+        identifier: ACCOUNT_CALL_LOG_LEG
+
+      - name: BLOCKED_AND_ALLOWED_NUMBER
+        identifier: BLOCKED_AND_ALLOWED_NUMBER
+
+      - name: CALL_RECORDING_SETTING
+        identifier: CALL_RECORDING_SETTING
+
+      - name: CHAT
+        identifier: CHAT
+
+      - name: COMPANY_BUSINESS_HOUR_RANGE
+        identifier: COMPANY_BUSINESS_HOUR_RANGE
+
+      - name: COUNTRY
+        identifier: COUNTRY
+
+      - name: EXTENSION
+        identifier: EXTENSION
+
+      - name: FORWARDING_NUMBER_FEATURE
+        identifier: FORWARDING_NUMBER_FEATURE
+
+      - name: OUTBOUND_FAX_NOTIFICATION_ADVANCED_EMAIL
+        identifier: OUTBOUND_FAX_NOTIFICATION_ADVANCED_EMAIL
+
+      - name: PERMISSION_CATEGORY
+        identifier: PERMISSION_CATEGORY
+
+      - name: SERVICE_PROVIDER_CONFIG_AUTHENTICATION_SCHEME
+        identifier: SERVICE_PROVIDER_CONFIG_AUTHENTICATION_SCHEME
+
+      - name: COMPANY_PHONE_NUMBER
+        identifier: COMPANY_PHONE_NUMBER
+
+      - name: USER_FEATURE_PARAM
+        identifier: USER_FEATURE_PARAM
+
+      - name: COMPANY_DIRECTORY
+        identifier: COMPANY_DIRECTORY
+
+      - name: ACCOUNT_CALL_LOG
+        identifier: ACCOUNT_CALL_LOG
+
+      - name: CALL_QUEUE
+        identifier: CALL_QUEUE
+
+      - name: EMAIL_NOTIFICATION_EMAIL
+        identifier: EMAIL_NOTIFICATION_EMAIL
+
+      - name: EMERGENCY_LOCATION
+        identifier: EMERGENCY_LOCATION
+
+      - name: EXTENSION_DEVICE
+        identifier: EXTENSION_DEVICE
+
+      - name: USER_NOTIFICATION_SETTING
+        identifier: USER_NOTIFICATION_SETTING
+
+      - name: CONTACT
+        identifier: CONTACT
+
+      - name: MESSAGE_ATTACHMENT
+        identifier: MESSAGE_ATTACHMENT
+
+      - name: MISSED_CALL_NOTIFICATION_ADVANCED_EMAIL
+        identifier: MISSED_CALL_NOTIFICATION_ADVANCED_EMAIL
+
+      - name: SERVICE_PROVIDER_CONFIG_SCHEMA
+        identifier: SERVICE_PROVIDER_CONFIG_SCHEMA
+
+      - name: USER_ROLE_PERMISSION
+        identifier: USER_ROLE_PERMISSION
+
+      - name: VOICEMAIL_NOTIFICATION_ADVANCED_EMAIL
+        identifier: VOICEMAIL_NOTIFICATION_ADVANCED_EMAIL
+
+      - name: USER_ROLE
+        identifier: USER_ROLE

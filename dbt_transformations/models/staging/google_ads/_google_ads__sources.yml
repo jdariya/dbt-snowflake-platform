@@ -1,0 +1,27 @@
+sources:
+
+  - name: GOOGLE_ADS
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from google_ads's Source
+
+    tables:
+      - name: CAMPAIGN_HISTORY
+        identifier: CAMPAIGN_HISTORY
+
+      - name: LABEL
+        identifier: LABEL
+
+      - name: LEAD_FORM_SUBMISSION_DATA
+        identifier: LEAD_FORM_SUBMISSION_DATA
+
+      - name: LOCAL_SERVICES_LEAD
+        identifier: LOCAL_SERVICES_LEAD
+
+      - name: LOCAL_SERVICES_LEAD_CONVERSATIONS
+        identifier: LOCAL_SERVICES_LEAD_CONVERSATIONS
+
+      - name: CAMPAIGN_LABEL_HISTORY
+        identifier: CAMPAIGN_LABEL_HISTORY
+
+      - name: CAMPAIGN_STATS
+        identifier: CAMPAIGN_STATS

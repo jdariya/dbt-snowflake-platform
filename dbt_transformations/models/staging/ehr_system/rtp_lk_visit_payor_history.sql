@@ -1,0 +1,1 @@
+{{create_history_table('EHR_SYSTEM', 'RTP_LK_VISIT_PAYOR', 'VISIT_GUID')}}

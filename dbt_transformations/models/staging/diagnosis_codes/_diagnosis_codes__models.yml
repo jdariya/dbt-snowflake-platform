@@ -1,0 +1,6 @@
+models:
+    - name: dc_cpt_codes_vw
+      description: "Staging view for cpt codes sheet 1"
+
+    - name: dc_icd_10_codes_vw
+      description: "Staging view for icd 10 codes"

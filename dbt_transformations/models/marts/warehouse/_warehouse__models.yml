@@ -1,0 +1,2158 @@
+models:
+    - name: org_outcomes_system_export
+      description: " View table for outcomes_system export data"
+            
+    - name: ballot
+      description: " View table for ballot_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("ballot_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("ballot_vw")
+
+    - name: choice
+      description: " View table for choice_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("choice_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("choice_vw")
+
+    - name: condition
+      description: " View table for condition_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("condition_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("condition_vw")
+
+    - name: config_discharge_response
+      description: " View table for config_discharge_response_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("config_discharge_response_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("config_discharge_response_vw")
+
+    - name: drop_down
+      description: " View table for drop_down_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("drop_down_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("drop_down_vw")
+
+    - name: episode
+      description: " View table for episode_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("episode_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("episode_vw")
+
+    - name: episode_recipe
+      description: " View table for episode_recipe_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("episode_recipe_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("episode_recipe_vw")
+
+    - name: episode_update
+      description: " View table for episode_update_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("episode_update_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("episode_update_vw")
+
+    - name: non_participation_episode
+      description: " View table for non_participation_episode_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("non_participation_episode_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("non_participation_episode_vw")
+
+    - name: non_participation_reason
+      description: " View table for non_participation_reason_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("non_participation_reason_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("non_participation_reason_vw")
+
+    - name: patient
+      description: " View table for patient_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("patient_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("patient_vw")
+
+    - name: question
+      description: " View table for question_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("question_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("question_vw")
+
+    - name: response
+      description: " View table for response_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("response_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("response_vw")
+
+    - name: response_choice
+      description: " View table for response_choice_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("response_choice_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("response_choice_vw")
+
+    - name: site
+      description: " View table for site_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("site_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("site_vw")
+
+    - name: surgical_code
+      description: " View table for surgical_code_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("surgical_code_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("surgical_code_vw")
+
+    - name: survey
+      description: " View table for survey_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("survey_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("survey_vw")
+
+    - name: survey_metric
+      description: " View table for survey_metric_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("survey_metric_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("survey_metric_vw")
+
+    - name: survey_prediction
+      description: " View table for survey_prediction_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("survey_prediction_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("survey_prediction_vw")
+
+    - name: therapist
+      description: " View table for therapist_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("therapist_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("therapist_vw")
+
+    - name: visit
+      description: " View table for visit_vw" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal_other_table:
+            compare_model: ref("visit_vw")
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("visit_vw")
+
+    - name: new_patient_budget
+      description: " View table for new_patient_budget_vw"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 12
+      columns:
+       - name: Adaptive_Level_Code
+         tests:
+          - not_null
+
+    - name: visit_budget
+      description: " View table for visit_budget_vw"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 12
+      columns:
+       - name: Adaptive_Level_Code
+         tests:
+          - not_null 
+
+    - name: actuals_budget
+      description: " View table for actuals_budget_vw"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 9
+      columns:
+       - name: Level_Code
+         tests:
+          - not_null
+
+    - name: rt_planning_system_map
+      description: "Raintree Level Code to Adaptive Level Code Mapping"
+
+    - name: clinic_master
+      description: " View table for clinic_master_vw"
+      tests:
+        - dbt_expectations.expect_table_row_count_to_equal_other_table:
+            compare_model: ref("clinic_master_vw")
+
+    - name: rtp_dm_adjustment
+      description: "Warehouse table for rtp_dm_adjustment" 
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null  
+
+    - name: rtp_dm_adjustment_bad_debt_grouping_i00255
+      description: "Warehouse table for rtp_dm_adjustment_bad_debt_grouping_i00255"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null  
+
+    - name: rtp_dm_appointment_cancel
+      description: "Warehouse table for rtp_dm_appointment_cancel"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_appointment_flag
+      description: "Warehouse table for rtp_dm_appointment_flag"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_appointment_status
+      description: "Warehouse table for rtp_dm_appointment_status"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_appointment_type
+      description: "Warehouse table for rtp_dm_appointment_type"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_appointment_type_additional
+      description: "Warehouse table for rtp_dm_appointment_type_additional"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_appointment_type_grouping
+      description: "Warehouse table for rtp_dm_appointment_type_grouping"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_authorization_sub_status
+      description: "Warehouse table for rtp_dm_authorization_sub_status"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_bill
+      description: "Warehouse table for rtp_dm_bill"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_case_reason
+      description: "Warehouse table for rtp_dm_case_reason"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_case_status
+      description: "Warehouse table for rtp_dm_case_status"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_case_type
+      description: "Warehouse table for rtp_dm_case_type"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_charge
+      description: "Warehouse table for rtp_dm_charge"
+      columns:
+       - name: code
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_charge_category
+      description: "Warehouse table for rtp_dm_charge_category"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_claim_grouping_i00255
+      description: "Warehouse table for rtp_dm_claim_grouping_i00255_level"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_claim_status_level
+      description: "Warehouse table for rtp_dm_claim_status_level"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_company
+      description: "Warehouse table for rtp_dm_company"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_diagnosis
+      description: "Warehouse table for rtp_dm_diagnosis"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_contact
+      description: "Warehouse table for rtp_dm_contact"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_discharge_reason
+      description: "Warehouse table for rtp_dm_discharge_reason"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_discipline
+      description: "Warehouse table for rtp_dm_discipline"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_employer
+      description: "Warehouse table for rtp_dm_employer"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_escalation_target_i00255
+      description: "Warehouse table for rtp_dm_escalation_target_i00255"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_financial_class
+      description: "Warehouse table for rtp_dm_financial_class"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_follow
+      description: "Warehouse table for rtp_dm_follow"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_follow_category
+      description: "Warehouse table for rtp_dm_follow_category"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_follow_extended
+      description: "Warehouse table for rtp_dm_follow_extended"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_follow_source
+      description: "Warehouse table for rtp_dm_follow_source"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_frequency_type
+      description: "Warehouse table for rtp_dm_frequency_type"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_insurance
+      description: "Warehouse table for rtp_dm_insurance"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_insurance_category
+      description: "Warehouse table for rtp_dm_insurance_category"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_journey
+      description: "Warehouse table for rtp_dm_journey"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_journey_stage
+      description: "Warehouse table for rtp_dm_journey_stage"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_journey_type
+      description: "Warehouse table for rtp_dm_journey_type"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_ledger_entry
+      description: "Warehouse table for rtp_dm_ledger_entry"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_location
+      description: "Warehouse table for rtp_dm_location"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_location_category
+      description: "Warehouse table for rtp_dm_location_category"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_marketing_referral_category
+      description: "Warehouse table for rtp_dm_marketing_referral_category"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_patient
+      description: "Warehouse table for rtp_dm_patient"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_patient_status
+      description: "Warehouse table for rtp_dm_patient_status"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_payment
+      description: "Warehouse table for rtp_dm_payment"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_place_of_service
+      description: "Warehouse table for rtp_dm_place_of_service"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_dm_provider
+      description: "Warehouse table for rtp_dm_provider"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_provider_category
+      description: "Warehouse table for rtp_dm_provider_category"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_reason
+      description: "Warehouse table for rtp_dm_reason"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_reason_mapping
+      description: "Warehouse table for rtp_dm_reason_mapping"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_referral
+      description: "Warehouse table for rtp_dm_referral"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_referral_group
+      description: "Warehouse table for rtp_dm_referral_group"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_sex
+      description: "Warehouse table for rtp_dm_sex"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_specialty
+      description: "Warehouse table for rtp_dm_specialty"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_subscriber_relationship
+      description: "Warehouse table for rtp_dm_subscriber_relationship"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_suppress
+      description: "Warehouse table for rtp_dm_suppress"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_task
+      description: "Warehouse table for rtp_dm_task"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_template
+      description: "Warehouse table for rtp_dm_template"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_transfer
+      description: "Warehouse table for rtp_dm_transfer"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_dm_user
+      description: "Warehouse table for rtp_dm_user"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_appointment
+      description: "Warehouse table for rtp_ft_appointment"
+      tests:
+       - unique_composite_key_two_columns:
+              column1: id
+              column2: is_history_record
+                     
+    - name: rtp_ft_appointment_create
+      description: "Warehouse table for rtp_ft_appointment_create"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_appointment_cancel
+      description: "Warehouse table for rtp_ft_appointment_cancel"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_authorization
+      description: "Warehouse table for rtp_ft_authorization"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_authorization_detail
+      description: "Warehouse table for rtp_ft_authorization_detail"
+      tests:
+        - unique_composite_key_two_columns:
+            column1: id
+            column2: row_number
+                     
+    - name: rtp_ft_authorization_history
+      description: "Warehouse table for rtp_ft_authorization_history"
+      tests:
+        - unique_key_rtp_ft_authorization_history:
+            column1: guid
+            column2: action_datetime
+            column3: row_number
+                     
+    - name: rtp_ft_case
+      description: "Warehouse table for rtp_ft_case"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_claim
+      description: "Warehouse table for rtp_ft_claim"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_claim_history
+      description: "Warehouse table for rtp_ft_claim_history"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_end_of_day
+      description: "Warehouse table for rtp_ft_end_of_day"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_follow
+      description: "Warehouse table for rtp_ft_follow"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_ft_follow_reason
+      description: "Warehouse table for rtp_ft_follow_reason"
+      tests:
+        - dbt_expectations.expect_compound_columns_to_be_unique:
+            column_list: ["id", "guid", "row_number"]
+                                     
+    - name: rtp_ft_journey
+      description: "Warehouse table for rtp_ft_journey"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_journey_history
+      description: "Warehouse table for rtp_ft_journey_history"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_ledger
+      description: "Warehouse table for rtp_ft_ledger"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+    
+    - name:  rtp_ft_ledger_new
+      description: "Warehouse table for rtp_ft_ledger_new"
+      tests:
+      - unique_composite_key_two_columns:
+              column1: id
+              column2: row_number
+
+    - name:  rtp_ft_ledger_charge
+      description: "Warehouse table for rtp_ft_ledger_charge"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null
+
+    - name: rtp_ft_ledger_charge_diagnosis
+      description: "Warehouse table for rtp_ft_ledger_charge_diagnosis"
+
+    - name: rtp_ft_ledger_additional
+      description: "Warehouse table for rtp_ft_ledger_additional"
+                     
+    - name: rtp_ft_nps
+      description: "Warehouse table for rtp_ft_nps"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_patient_insurance
+      description: "Warehouse table for rtp_ft_patient_insurance"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+    
+    - name: rtp_ft_patient_credit_card
+      description: "Warehouse table for rtp_ft_patient_credit_card"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_provider_schedule
+      description: "Warehouse table for rtp_ft_provider_schedule"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_task
+      description: "Warehouse table for rtp_ft_task"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_ft_visit
+      description: "Warehouse table for rtp_ft_visit"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_lk_appointment_visit
+      description: "Warehouse table for rtp_lk_appointment_visit"  
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_appointment_resource
+      description: "Warehouse table for rtp_dm_appointment_resource"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_case_speciality
+      description: "Warehouse table for rtp_dm_case_speciality"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_copay_template
+      description: "Warehouse table for rtp_dm_copay_template"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_county_i00255
+      description: "Warehouse table for rtp_dm_county_i00255"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_follow_grouping_i00255
+      description: "Warehouse table for rtp_dm_follow_grouping"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_location_i00255
+      description: "Warehouse table for rtp_dm_location_i00255"
+      columns:
+       - name: code
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_medbridge_patient
+      description: "Warehouse table for rtp_dm_medbridge_patient"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_mips_reporting
+      description: "Warehouse table for rtp_dm_mips_reporting"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_provider_setup
+      description: "Warehouse table for rtp_dm_provider_setup"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_referral_notification
+      description: "Warehouse table for rtp_dm_referral_notification"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_remote_therapeutic_monitoring_enrollment_decline_reason
+      description: "Warehouse table for rtp_dm_remote_therapeutic_monitoring_enrollment_decline_reason"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_dm_verify_benefits_status
+      description: "Warehouse table for rtp_dm_verify_benefits_status"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_budget_goals_location
+      description: "Warehouse table for rtp_ft_budget_goals_location"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_budget_goals_provider
+      description: "Warehouse table for rtp_ft_budget_goals_provider"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_case_i00255
+      description: "Warehouse table for rtp_ft_case_i00255"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_contact
+      description: "Warehouse table for rtp_ft_contact"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_document
+      description: "Warehouse table for rtp_ft_document"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_outcomes_system
+      description: "Warehouse table for rtp_ft_outcomes_system"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_outcomes_system_score_summaries
+      description: "Warehouse table for rtp_ft_outcomes_system_score_summaries"
+      tests:
+        - unique_composite_key_two_columns:
+            column1: id
+            column2: row_number
+                     
+    - name:  rtp_ft_journey_i00255
+      description: "Warehouse table for rtp_ft_journey_i00255"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_mips
+      description: "Warehouse table for rtp_ft_mips"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_patient_payment_agreement
+      description: "Warehouse table for rtp_ft_patient_payment_agreement"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_patient_questionnaire
+      description: "Warehouse table for rtp_ft_patient_questionnaire"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_remote_therapeutic_monitoring_enrollment
+      description: "Warehouse table for rtp_ft_remote_therapeutic_monitoring_enrollment"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_survey_comment
+      description: "Warehouse table for rtp_ft_survey_comment"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_therapy_benefit_verification
+      description: "Warehouse table for rtp_ft_therapy_benefit_verification"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_visit_i00255
+      description: "Warehouse table for rtp_ft_visit_i00255"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_hris_system_location
+      description: "Warehouse table for rtp_ft_hris_system_location"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name:  rtp_ft_hris_system_provider
+      description: "Warehouse table for rtp_ft_hris_system_provider"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_lk_case_payor
+      description: "Warehouse table for rtp_lk_case_payor"
+      columns:
+       - name: case_guid
+         tests:
+          - unique
+          - not_null 
+                     
+    - name: rtp_lk_visit_payor
+      description: "Warehouse table for rtp_lk_visit_payor"
+      columns:
+       - name: visit_guid
+         tests:
+          - unique
+          - not_null 
+
+    - name: rtp_ft_past_medical_history
+      description: "Warehouse table for rtp_ft_past_medical_history"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not_null     
+
+    - name: rtp_ft_follow_history
+      description: "Warehouse table for rtp_ft_follow_history"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null     
+
+    - name: rtp_lk_charge_billbar
+      description: "Warehouse table for rtp_lk_charge_billbar"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null     
+
+    - name: rtp_dm_user_setup
+      description: "Warehouse table for rtp_dm_user_setup"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null     
+
+    - name: rtp_ft_billbar
+      description: "Warehouse table for rtp_ft_billbar"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null
+
+    - name: rtp_ft_billbar_close
+      description: "Warehouse table for rtp_ft_billbar_close"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null         
+
+    - name: rtp_dm_custom_table_value 
+      description: "Warehouse table for rtp_dm_custom_table_value"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null     
+
+    - name: rtp_dm_location_setup 
+      description: "Warehouse table for rtp_dm_location_setup"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null   
+
+    - name: rtp_ft_timebased_activity 
+      description: "Warehouse table for rtp_dm_location_setup"
+      tests:
+       - unique_composite_key_two_columns:
+              column1: id
+              column2: row_number    
+
+    - name: rtp_dm_follow_extended_mapping
+      description: "Warehouse table for rtp_dm_follow_extended_mapping"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null          
+
+    - name: rtp_dm_user_rights
+      description: "Warehouse table for rtp_dm_user_rights"
+      tests:
+       - unique_composite_key_two_columns:
+              column1: id
+              column2: row_number   
+
+    - name: rtp_ft_patient_intake
+      description: "Warehouse table for rtp_ft_patient_intake"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null   
+
+    - name: rtp_lk_case_intake
+      description: "Warehouse table for rtp_lk_case_intake"
+      tests:
+       - unique_composite_key_two_columns:
+              column1: id
+              column2: row_number        
+
+    - name: rtp_dm_intake_status
+      description: "Warehouse table for rtp_dm_intake_status"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null       
+
+    - name: rtp_dm_follow_grouping_secondary_i00255
+      description: "Warehouse table for rtp_dm_follow_grouping_secondary_i00255"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null     
+
+    - name: rtp_ft_pedi_cat_test_i00255
+      description: "Warehouse table for rtp_ft_pedi_cat_test_i00255"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null
+          
+    - name: nice_agent
+      description: "Warehouse table for NICE"
+          
+    - name: nice_agent_performance
+      description: "Warehouse table for NICE"
+          
+    - name: nice_agent_skill
+      description: "Warehouse table for NICE"
+          
+    - name: nice_campaign
+      description: "Warehouse table for NICE"
+          
+    - name: nice_contact
+      description: "Warehouse table for NICE"
+          
+    - name: nice_contact_tag
+      description: "Warehouse table for NICE"
+          
+    - name: nice_disposition
+      description: "Warehouse table for NICE"
+          
+    - name: nice_interaction_history
+      description: "Warehouse table for NICE"
+          
+    - name: nice_skill
+      description: "Warehouse table for NICE"
+          
+    - name: nice_skill_call_data
+      description: "Warehouse table for NICE"
+          
+    - name: nice_skill_disposition
+      description: "Warehouse table for NICE"
+          
+    - name: nice_skill_summary
+      description: "Warehouse table for NICE"
+          
+    - name: nice_sla_summary
+      description: "Warehouse table for NICE"
+          
+    - name: nice_state_history
+      description: "Warehouse table for NICE"
+          
+    - name: nice_team
+      description: "Warehouse table for NICE"
+          
+    - name: nice_wfm_data_adherence
+      description: "Warehouse table for NICE"
+          
+    - name: nice_wfm_data_contact
+      description: "Warehouse table for NICE"
+          
+    - name: nice_wfm_data_performance
+      description: "Warehouse table for NICE"
+          
+    - name: nice_wfm_data_scorecard
+      description: "Warehouse table for NICE"
+
+    - name: calendar_dim 
+      description: "Warehouse table created from a secure view to prevent from being materialized as table when using calendar data"
+
+    - name: public_holiday_calendar 
+      description: "Warehouse table created from a secure view to prevent from being materialized as table when using public holiday data"
+    
+    - name: ga_campaign_history
+      description: " View table for Google Ads's campaign_history view"
+
+    - name: ga_label
+      description: " View table for Google Ads's label view"
+
+    - name: ga_lead_form_submission_data
+      description: " View table for Google Ads's lead_form_submission_data view"
+
+    - name: ga_local_services_lead
+      description: " View table for Google Ads's local_services_lead view"
+
+    - name: ga_local_services_lead_conversations
+      description: " View table for Google Ads's local_services_lead_conversations view"
+
+    - name: ga_campaign_label_history
+      description: " View table for Google Ads's campaign_label_history view"
+
+    - name: ga_campaign_stats
+      description: " View table for Google Ads's campaign_stats view"
+
+    - name: rc_account_business_address
+      description: "Table for Ringcentral's account_business_address view"
+
+    - name: rc_caller_blocking_setting_greeting
+      description: "Table for Ringcentral's caller_blocking_setting_greeting view"
+
+    - name: rc_call_queue_member
+      description: "Table for Ringcentral's call_queue_member view"
+
+    - name: rc_call_recording_extension
+      description: "Table for Ringcentral's call_recording_extension view"
+
+    - name: rc_chat_member
+      description: "Table for Ringcentral's chat_member view"
+
+    - name: rc_extension_device_model_add_on
+      description: "Table for Ringcentral's extension_device_model_add_on view"
+
+    - name: rc_extension_device_phone_line
+      description: "Table for Ringcentral's extension_device_phone_line view"
+
+    - name: rc_extension_grant
+      description: "Table for Ringcentral's extension_grant view"
+
+    - name: rc_inbound_fax_notification_advanced_email
+      description: "Table for Ringcentral's inbound_fax_notification_advanced_email view"
+
+    - name: rc_included_permission
+      description: "Table for Ringcentral's included_permission view"
+
+    - name: rc_message
+      description: "Table for Ringcentral's message view"
+
+    - name: rc_state
+      description: "Table for Ringcentral's state view"
+
+    - name: rc_user_auth_profile
+      description: "Table for Ringcentral's user_auth_profile view"
+
+    - name: rc_user_auth_profile_scope
+      description: "Table for Ringcentral's user_auth_profile_scope view"
+
+    - name: rc_email_notification_sms_email
+      description: "Table for Ringcentral's email_notification_sms_email view"
+
+    - name: rc_extension_device_model_feature
+      description: "Table for Ringcentral's extension_device_model_feature view"
+
+    - name: rc_location
+      description: "Table for Ringcentral's location view"
+
+    - name: rc_service_provider_config
+      description: "Table for Ringcentral's service_provider_config view"
+
+    - name: rc_user_conference_setting
+      description: "Table for Ringcentral's user_conference_setting view"
+
+    - name: rc_user_template
+      description: "Table for Ringcentral's user_template view"
+
+    - name: rc_languages
+      description: "Table for Ringcentral's languages view"
+
+    - name: rc_caller_blocking_setting
+      description: "Table for Ringcentral's caller_blocking_setting view"
+
+    - name: rc_call_standard_greeting
+      description: "Table for Ringcentral's call_standard_greeting view"
+
+    - name: rc_company_directory_phone_number
+      description: "Table for Ringcentral's company_directory_phone_number view"
+
+    - name: rc_forwarding_number
+      description: "Table for Ringcentral's forwarding_number view"
+
+    - name: rc_ivr_prompt
+      description: "Table for Ringcentral's ivr_prompt view"
+
+    - name: rc_message_to
+      description: "Table for Ringcentral's message_to view"
+
+    - name: rc_timezone
+      description: "Table for Ringcentral's timezone view"
+
+    - name: rc_user_conference_setting_dial_in_phone_number
+      description: "Table for Ringcentral's user_conference_setting_dial_in_phone_number view"
+
+    - name: rc_user_call_handling_rule
+      description: "Table for Ringcentral's user_call_handling_rule view"
+
+    - name: rc_user_permission
+      description: "Table for Ringcentral's user_permission view"
+
+    - name: rc_user_video_configuration
+      description: "Table for Ringcentral's user_video_configuration view"
+
+    - name: rc_user_business_hour_range
+      description: "Table for Ringcentral's user_business_hour_range view"
+
+    - name: rc_user_feature
+      description: "Table for Ringcentral's user_feature view"
+
+    - name: rc_inbound_text_notification_advanced_email
+      description: "Table for Ringcentral's inbound_text_notification_advanced_email view"
+
+    - name: rc_meeting_setting
+      description: "Table for Ringcentral's meeting_setting view"
+
+    - name: rc_account
+      description: "Table for Ringcentral's account view"
+
+    - name: rc_account_assigned_role
+      description: "Table for Ringcentral's account_assigned_role view"
+
+    - name: rc_account_call_log_leg
+      description: "Table for Ringcentral's account_call_log_leg view"
+
+    - name: rc_blocked_and_allowed_number
+      description: "Table for Ringcentral's blocked_and_allowed_number view"
+
+    - name: rc_call_recording_setting
+      description: "Table for Ringcentral's call_recording_setting view"
+
+    - name: rc_chat
+      description: "Table for Ringcentral's chat view"
+
+    - name: rc_company_business_hour_range
+      description: "Table for Ringcentral's company_business_hour_range view"
+
+    - name: rc_country
+      description: "Table for Ringcentral's country view"
+
+    - name: rc_extension
+      description: "Table for Ringcentral's extension view"
+
+    - name: rc_forwarding_number_feature
+      description: "Table for Ringcentral's forwarding_number_feature view"
+
+    - name: rc_outbound_fax_notification_advanced_email
+      description: "Table for Ringcentral's outbound_fax_notification_advanced_email view"
+
+    - name: rc_permission_category
+      description: "Table for Ringcentral's permission_category view"
+
+    - name: rc_service_provider_config_authentication_scheme
+      description: "Table for Ringcentral's service_provider_config_authentication_scheme view"
+
+    - name: rc_company_phone_number
+      description: "Table for Ringcentral's company_phone_number view"
+
+    - name: rc_user_feature_param
+      description: "Table for Ringcentral's user_feature_param view"
+
+    - name: rc_company_directory
+      description: "Table for Ringcentral's company_directory view"
+
+    - name: rc_account_call_log
+      description: "Table for Ringcentral's account_call_log view"
+
+    - name: rc_call_queue
+      description: "Table for Ringcentral's call_queue view"
+
+    - name: rc_email_notification_email
+      description: "Table for Ringcentral's email_notification_email view"
+
+    - name: rc_emergency_location
+      description: "Table for Ringcentral's emergency_location view"
+
+    - name: rc_extension_device
+      description: "Table for Ringcentral's extension_device view"
+
+    - name: rc_user_notification_setting
+      description: "Table for Ringcentral's user_notification_setting view"
+
+    - name: rc_contact
+      description: "Table for Ringcentral's contact view"
+
+    - name: rc_message_attachment
+      description: "Table for Ringcentral's message_attachment view"
+
+    - name: rc_missed_call_notification_advanced_email
+      description: "Table for Ringcentral's missed_call_notification_advanced_email view"
+
+    - name: rc_service_provider_config_schema
+      description: "Table for Ringcentral's service_provider_config_schema view"
+
+    - name: rc_user_role_permission
+      description: "Table for Ringcentral's user_role_permission view"
+
+    - name: rc_voicemail_notification_advanced_email
+      description: "Table for Ringcentral's voicemail_notification_advanced_email view"
+
+    - name: rc_user_role
+      description: "Table for Ringcentral's user_role view"
+
+    - name: sp_sophos_training
+      description: " View table for Sophos training"
+
+    - name: sp_phishing_training
+      description: " View table for Sophos phishing training"
+
+    - name: wd_absence_input
+      description: " View table for Workday's absence_input view"
+
+    - name: wd_communication_usage
+      description: " View table for Workday's communication_usage view"
+
+    - name: wd_job_classification
+      description: " View table for Workday's job_classification view"
+
+    - name: wd_job_family_group
+      description: " View table for Workday's job_family_group view"
+
+    - name: wd_job_profile_classification
+      description: " View table for Workday's job_profile_classification view"
+
+    - name: wd_job_profile_pay_rate
+      description: " View table for Workday's job_profile_pay_rate view"
+
+    - name: wd_job_profile_restriction_job_family
+      description: " View table for Workday's job_profile_restriction_job_family view"
+
+    - name: wd_job_requisition_additional_location
+      description: " View table for Workday's job_requisition_additional_location view"
+
+    - name: wd_time_off_plan_balance_position
+      description: " View table for Workday's time_off_plan_balance_position view"
+
+    - name: wd_worker_position_compensation_history
+      description: " View table for Workday's worker_position_compensation_history view"
+
+    - name: wd_worker_position_manager
+      description: " View table for Workday's worker_position_manager view"
+
+    - name: wd_job_profile_worker_compensation
+      description: " View table for Workday's job_profile_worker_compensation view"
+
+    - name: wd_position_location
+      description: " View table for Workday's position_location view"
+
+    - name: wd_worker_position
+      description: " View table for Workday's worker_position view"
+
+    - name: wd_worker_secondary_termination_reason
+      description: " View table for Workday's worker_secondary_termination_reason view"
+
+    - name: wd_person_contact_email_address
+      description: " View table for Workday's person_contact_email_address view"
+
+    - name: wd_address
+      description: " View table for Workday's address view"
+
+    - name: wd_job_classification_group
+      description: " View table for Workday's job_classification_group view"
+
+    - name: wd_job_family_job_profile
+      description: " View table for Workday's job_family_job_profile view"
+
+    - name: wd_job_profile_compensation_grade_profile
+      description: " View table for Workday's job_profile_compensation_grade_profile view"
+
+    - name: wd_job_profile_exempt
+      description: " View table for Workday's job_profile_exempt view"
+
+    - name: wd_organization_role_worker
+      description: " View table for Workday's organization_role_worker view"
+
+    - name: wd_personal_information_history
+      description: " View table for Workday's personal_information_history view"
+
+    - name: wd_worker_position_job_classification
+      description: " View table for Workday's worker_position_job_classification view"
+
+    - name: wd_job_family_job_family_group
+      description: " View table for Workday's job_family_job_family_group view"
+
+    - name: wd_organization_hierarchy_detail
+      description: " View table for Workday's organization_hierarchy_detail view"
+
+    - name: wd_organization_role
+      description: " View table for Workday's organization_role view"
+
+    - name: wd_worker_event
+      description: " View table for Workday's worker_event view"
+
+    - name: wd_worker_position_compensation
+      description: " View table for Workday's worker_position_compensation view"
+
+    - name: wd_worker_position_end_employment_reason
+      description: " View table for Workday's worker_position_end_employment_reason view"
+
+    - name: wd_worker_position_job_classification_history
+      description: " View table for Workday's worker_position_job_classification_history view"
+
+    - name: wd_position_worker_type_restriction
+      description: " View table for Workday's position_worker_type_restriction view"
+
+    - name: wd_worker_position_organization_history
+      description: " View table for Workday's worker_position_organization_history view"
+
+    - name: wd_worker_position_history
+      description: " View table for Workday's worker_position_history view"
+
+    - name: wd_address_line
+      description: " View table for Workday's address_line view"
+
+    - name: wd_address_subregion
+      description: " View table for Workday's address_subregion view"
+
+    - name: wd_compensation_matrix
+      description: " View table for Workday's compensation_matrix view"
+
+    - name: wd_compensation_matrix_percent
+      description: " View table for Workday's compensation_matrix_percent view"
+
+    - name: wd_job_family
+      description: " View table for Workday's job_family view"
+
+    - name: wd_job_profile_restrict_to_country
+      description: " View table for Workday's job_profile_restrict_to_country view"
+
+    - name: wd_job_requisition
+      description: " View table for Workday's job_requisition view"
+
+    - name: wd_organization
+      description: " View table for Workday's organization view"
+
+    - name: wd_override_balance
+      description: " View table for Workday's override_balance view"
+
+    - name: wd_offer_accepted
+      description: " table for Workday's offer accepted"
+
+    - name: wd_person_contact_phone
+      description: " View table for Workday's person_contact_phone view"
+
+    - name: wd_person_contact_web_address
+      description: " View table for Workday's person_contact_web_address view"
+
+    - name: wd_personal_information_ethnicity
+      description: " View table for Workday's personal_information_ethnicity view"
+
+    - name: wd_person_name
+      description: " View table for Workday's person_name view"
+
+    - name: wd_position_job_family
+      description: " View table for Workday's position_job_family view"
+
+    - name: wd_position_job_profile
+      description: " View table for Workday's position_job_profile view"
+
+    - name: wd_position
+      description: " View table for Workday's position view"
+
+    - name: wd_person_identity_document
+      description: " View table for Workday's person_identity_document view"
+
+    - name: wd_worker_history
+      description: " View table for Workday's worker_history view"
+
+    - name: wd_worker_position_organization
+      description: " View table for Workday's worker_position_organization view"
+
+    - name: wd_job_profile
+      description: " View table for Workday's job_profile view"
+
+    - name: wd_military_service
+      description: " View table for Workday's military_service view"
+
+    - name: wd_organization_leader
+      description: " View table for Workday's organization_leader view"
+
+    - name: wd_personal_information
+      description: " View table for Workday's personal_information view"
+
+    - name: wd_scorecard_goal
+      description: " View table for Workday's scorecard_goal view"
+
+    - name: wd_worker_leave_status
+      description: " View table for Workday's worker_leave_status view"
+
+    - name: wd_organization_assignment
+      description: " View table for Workday's organization_assignment view"
+
+    - name: wd_person_disability
+      description: " View table for Workday's person_disability view"
+
+    - name: wd_scorecard
+      description: " View table for Workday's scorecard view"
+
+    - name: wd_time_off_plan_balance
+      description: " View table for Workday's time_off_plan_balance view"
+
+    - name: wd_worker
+      description: " View table for Workday's worker view"
+
+    - name: wd_position_organization
+      description: " View table for Workday's position_organization view"
+    
+    - name: wd_journal_entry_line_worktag
+      description: " View table for Workday Financial Management's journal_entry_line_worktag view"
+
+    - name: wd_journal_source
+      description: " View table for Workday Financial Management's journal source view"
+
+    - name: wd_currency
+      description: " View table for Workday Financial Management's currency view"
+
+    - name: wd_ledger_account
+      description: " View table for Workday Financial Management's ledger account view"
+
+    - name: wd_worktag
+      description: " View table for Workday Financial Management's worktag view"
+
+    - name: wd_journal_entry
+      description: " View table for Workday Financial Management's journal_entry view"
+
+    - name: wd_journal_entry_line
+      description: " View table for Workday Financial Management's journal_entry_line view"
+
+    - name: wd_hris_system__organization_overview
+      description: "Table for Workday Workday's hris_system__organization_overview view"
+
+    - name: wd_hris_system__position_overview
+      description: "Table for Workday Workday's hris_system__position_overview view"
+
+    - name: wd_hris_system__employee_overview
+      description: "Table for Workday Workday's hris_system__employee_overview view"
+
+    - name: wd_hris_system__job_overview
+      description: "Table for Workday Workday's hris_system__job_overview view"
+    
+    - name: future_starts
+      description: "Table for Workday Report's future_starts view"
+
+    - name: positions_open_job_requisitions
+      description: "Table for Workday Report's positions_open_job_requisitions view"
+    
+    - name: upcoming_active_agency_travelers
+      description: "Table for Workday Report's upcoming_active_agency_travelers view"
+
+    - name: wdap_fte_to_use
+      description: "Table for Workday Report's wdap_fte_to_use view"
+    
+    - name: hrbp_terminations
+      description: "Table for Workday Report's hrbp_terminations view"
+    
+    - name: completed_job_changes
+      description: "Table for Workday Report's completed_job_changes view"
+
+    - name: unit_budget
+      description: "Table for Adaptive's unit budget view"
+      
+    - name: zt_get_form_data
+      description: "Table for Zingtree's get_form_data view"
+
+    - name: zt_get_session_data_pure
+      description: "Table for Zingtree's get_session_data_pure view"
+
+    - name: ehr_system_table_update_schedule
+      description: "Dynamic Table for ehr_system_table_update_schedule_vw"
+
+    - name: wd_calculated_time_block
+      description: "Dynamic Table for wd_calculated_time_block_vw"
+
+    - name: dc_cpt_codes
+      description: "Dynamic Table for dc_cpt_codes_vw"
+
+    - name: dc_icd_10_codes
+      description: "Dynamic Table for dc_icd_10_codes_vw"
+
+    - name:  rtp_ft_aba_utilization_i00255
+      description: "Warehouse table for rtp_ft_aba_utilization_i00255"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null
+    
+    - name: wd_payroll
+      description: "Dynamic Table for wd_payroll"
+    
+    - name: wd_payroll_line
+      description: "Dynamic Table for wd_payroll_line"
+    
+    - name: wd_payroll_line_related_calculation
+      description: "Dynamic Table for wd_payroll_line_related_calculation"
+    
+    - name: wd_payroll_line_pay_component
+      description: "Dynamic Table for wd_payroll_line_pay_component"
+
+    - name: official_name_all_location
+      description: "table for office names of all locations"
+
+    - name: official_name_inactive_location
+      description: "inactive offive location names"
+
+    - name: official_name_inactive_location
+      description: "active office locatiion names"
+    
+    - name: bridge_other_contact
+      description: "Prompt table for bridge_other_contact"
+
+    - name: bridge_patient_alert_triggers
+      description: "Prompt table for bridge_patient_alert_triggers"
+
+    - name: bridge_tags
+      description: "Prompt table for bridge_tags"
+
+    - name: bridge_task_assignees
+      description: "Prompt table for bridge_task_assignees"
+
+    - name: bridge_task_followers
+      description: "Prompt table for bridge_task_followers"
+
+    - name: dim_adjustment_reasons
+      description: "Prompt table for dim_adjustment_reasons"
+
+    - name: dim_aging_bucket
+      description: "Prompt table for dim_aging_bucket"
+    
+    - name: dim_auth_detail
+      description: "Prompt table for dim_auth_detail"
+    
+    - name: dim_bodypart
+      description: "Prompt table for dim_bodypart"
+    
+    - name: dim_calendar
+      description: "Prompt table for dim_calendar"
+    
+    - name: dim_case_status
+      description: "Prompt table for dim_case_status"
+    
+    - name: dim_cpt_code_details
+      description: "Prompt table for dim_cpt_code_details"
+    
+    - name: dim_diagnosis
+      description: "Prompt table for dim_diagnosis"
+    
+    - name: dim_discharge_reason
+      description: "Prompt table for dim_discharge_reason"
+    
+    - name: dim_facility
+      description: "Prompt table for dim_facility"
+    
+    - name: dim_guarantors
+      description: "Prompt table for dim_guarantors"
+    
+    - name: dim_insurance_detail
+      description: "Prompt table for dim_insurance_detail"
+    
+    - name: dim_other_contact
+      description: "Prompt table for dim_other_contact"
+    
+    - name: dim_patient_alert_triggers
+      description: "Prompt table for dim_patient_alert_triggers"
+    
+    - name: dim_patient_alert_triggers_group
+      description: "Prompt table for dim_patient_alert_triggers_group"
+    
+    - name: dim_patient_insurance
+      description: "Prompt table for dim_patient_insurance"
+    
+    - name: dim_patients
+      description: "Prompt table for dim_patients"
+    
+    - name: dim_payers
+      description: "Prompt table for dim_payers"
+    
+    - name: dim_place_of_service
+      description: "Prompt table for dim_place_of_service"
+    
+    - name: dim_provider
+      description: "Prompt table for dim_provider"
+    
+    - name: dim_referral_source
+      description: "Prompt table for dim_referral_source"
+    
+    - name: dim_referring_provider
+      description: "Prompt table for dim_referring_provider"
+    
+    - name: dim_related_cause
+      description: "Prompt table for dim_related_cause"
+    
+    - name: dim_remark_codes
+      description: "Prompt table for dim_remark_codes"
+    
+    - name: dim_remittance_claim_status_codes
+      description: "Prompt table for dim_remittance_claim_status_codes"
+    
+    - name: dim_tags
+      description: "Prompt table for dim_tags"
+    
+    - name: dim_tag_group
+      description: "Prompt table for dim_tag_group"
+    
+    - name: dim_user
+      description: "Prompt table for dim_user"
+    
+    - name: dim_visit_source
+      description: "Prompt table for dim_visit_source"
+    
+    - name: dim_visit_type
+      description: "Prompt table for dim_visit_type"
+    
+    - name: fact_ar_details
+      description: "Prompt table for fact_ar_details"
+    
+    - name: fact_auth_detail_events
+      description: "Prompt table for fact_auth_detail_events"
+    
+    - name: fact_blocked_cpt_code_rules
+      description: "Prompt table for fact_blocked_cpt_code_rules"
+    
+    - name: fact_capacity
+      description: "Prompt table for fact_capacity"
+    
+    - name: fact_case
+      description: "Prompt table for fact_case"
+    
+    - name: fact_case_custom_input_details
+      description: "Prompt table for fact_case_custom_input_details"
+    
+    - name: fact_cash_allocation_details
+      description: "Prompt table for fact_cash_allocation_details"
+    
+    - name: fact_claim
+      description: "Prompt table for fact_claim"
+
+    - name: fact_closed_period_reporting_details
+      description: "Prompt table for fact_closed_period_reporting_details"
+    
+    - name: fact_code_utilization
+      description: "Prompt table for fact_code_utilization"
+    
+    - name: fact_daily_case_status_snapshot
+      description: "Prompt table for fact_daily_case_status_snapshot"
+    
+    - name: fact_daily_plan_of_care_compliance_snapshot
+      description: "Prompt table for fact_daily_plan_of_care_compliance_snapshot"
+    
+    - name: fact_deleted_visit_details
+      description: "Prompt table for fact_deleted_visit_details"
+    
+    - name: fact_document_details
+      description: "Prompt table for fact_document_details"
+    
+    - name: fact_flr_surveys
+      description: "Prompt table for fact_flr_surveys"
+    
+    - name: fact_individual_charges
+      description: "Prompt table for fact_individual_charges"
+    
+    - name: fact_insurance_collections
+      description: "Prompt table for fact_insurance_collections"
+    
+    - name: fact_notes_comments
+      description: "Prompt table for fact_notes_comments"
+    
+    - name: fact_online_reviews
+      description: "Prompt table for fact_online_reviews"
+    
+    - name: fact_online_scheduling
+      description: "Prompt table for fact_online_scheduling"
+    
+    - name: fact_patient_alerts
+      description: "Prompt table for fact_patient_alerts"
+    
+    - name: fact_patient_applied_amounts
+      description: "Prompt table for fact_patient_applied_amounts"
+    
+    - name: fact_patient_collections
+      description: "Prompt table for fact_patient_collections"
+    
+    - name: fact_patient_credits
+      description: "Prompt table for fact_patient_credits"
+    
+    - name: fact_patient_medicare_details
+      description: "Prompt table for fact_patient_medicare_details"
+    
+    - name: fact_patient_statement_generation_events
+      description: "Prompt table for fact_patient_statement_generation_events"
+    
+    - name: fact_rejections_failed_edit_details
+      description: "Prompt table for fact_rejections_failed_edit_details"
+    
+    - name: fact_remittance_claim_adjustments
+      description: "Prompt table for fact_remittance_claim_adjustments"
+    
+    - name: fact_revenue_by_cpt_codes
+      description: "Prompt table for fact_revenue_by_cpt_codes"
+
+    - name: fact_survey
+      description: "Prompt table for fact_survey"
+    
+    - name: fact_survey_facility_summary
+      description: "Prompt table for fact_survey_facility_summary"
+    
+    - name: fact_survey_provider_summary
+      description: "Prompt table for fact_survey_provider_summary"
+    
+    - name: fact_task_management_details
+      description: "Prompt table for fact_task_management_details"
+    
+    - name: fact_visit
+      description: "Prompt table for fact_visit"
+
+    - name: source_system_reference
+      description: "Reference table for all EMR source systems used in the data platform."
+      columns:
+        - name: source_system_code
+          tests:
+            - unique
+            - not_null
+
+        - name: source_system_name
+          tests:
+            - not_null
+            - accepted_values:
+                values: ['Prompt', 'RainTree']
+    
+    - name: dim_censustract
+      description: "Analytics dimension table for census tract level geography ids (meant for PowerBI data modeling)"
+      
+    - name: dim_blockgroup
+      description: "Analytics dimension table for block group level geography ids (meant for PowerBI data modeling)"
+
+    - name: referral_source_and_volume
+      description: "Dynamic table for Trilliant referral sources and volume"
+    
+    - name: market_demographics
+      description: "Dynamic table for ESRI market demographics by census track"
+    
+    - name: salesforce_account
+      description: "Dynamic table for Salesforce Account"
+    
+    - name: salesforce_contact
+      description: "Dynamic table for Salesforce Contact"
+
+    - name: physician_groups_overview
+      description: "Dynamic table for Definitive Healthcare Physician Groups Overview"
+    
+    - name: physician_groups_practice_locations
+      description: "Dynamic table for Definitive Healthcare Physician Groups Practice Locations"
+    
+    - name: physicians_overview
+      description: "Dynamic table for Definitive Healthcare Physicians_Overview"
+    
+    - name: rtp_ft_aiscribe_data
+      description: "Warehouse table for rtp_ft_aiscribe_data"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not_null
+
+    - name: rtp_ft_visit_goal
+      description: "Warehouse table for rtp_ft_visit_goal"
+      tests:
+       - unique_composite_key_two_columns:
+              column1: id
+              column2: row_number
+    
+    - name: rtp_ft_long_term_goal
+      description: "Warehouse table for rtp_ft_long_term_goal"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not null
+    
+    - name: rtp_ft_long_term_goal_text
+      description: "Warehouse table for rtp_ft_long_term_goal_text"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not null
+    
+    - name: rtp_ft_servicebased_activity 
+      description: "Warehouse table for rtp_ft_servicebased_activity"
+      tests:
+       - unique_composite_key_two_columns:
+              column1: id
+              column2: row_number
+    
+    - name: rtp_lk_charge_authorization
+      description: "Warehouse table for rtp_lk_charge_authorization"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not null
+
+    - name: rtp_ft_visit_functional_status 
+      description: "Warehouse table for rtp_ft_visit_functional_status"
+      tests:
+       - unique_composite_key_two_columns:
+              column1: id
+              column2: row_number
+    
+    - name: rtp_ft_visit_pain_rating
+      description: "Warehouse table for rtp_ft_visit_pain_rating"
+      tests:
+       - unique_composite_key_two_columns:
+              column1: id
+              column2: row_number
+    
+    - name: rtp_ft_credentialing
+      description: "Warehouse table for rtp_ft_credentialing"
+      columns:
+       - name: guid
+         tests:
+          - unique
+          - not null
+    
+    - name: rtp_ft_credentialing_tracking
+      description: "Warehouse table for rtp_ft_credentialing_tracking"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not null
+    
+    - name: rtp_dm_credentialing_type
+      description: "Warehouse table for rtp_dm_credentialing_type"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not null
+    
+    - name: rtp_dm_credentialing_status
+      description: "Warehouse table for rtp_dm_credentialing_status"
+      columns:
+       - name: id
+         tests:
+          - unique
+          - not null
+    
+    - name: sales_activity_intake
+      description: "Warehouse table for sales_activity_intake"

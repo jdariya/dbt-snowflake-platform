@@ -1,0 +1,14 @@
+{{config(materialized='table')}}
+SELECT 
+    ID,
+    PROVIDER_GUID,
+    IS_REVIEW_REQUIRED,
+    REVIEW_BY_PROVIDER_CODE,
+    IS_COSIGN_REQUIRED,
+    COSIGN_BY_PROVIDER_CODE,
+    COSIGN_BY_GROUP_CODE,
+    IS_VALID_COSIGNER,
+    IS_VALID_BILLING_PROVIDER,
+    IS_POSTING_REVIEW_REQUIRED
+FROM {{ref('rtp_dm_provider_setup_condensed')}}
+WHERE op IN ('i', 'u')

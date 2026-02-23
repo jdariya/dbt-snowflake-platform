@@ -1,0 +1,753 @@
+models:
+    - name: org_outcomes_system_export_vw
+      description: "Staging view for org outcomes_system export"
+    - name: ehr_system_copy_history_vw
+      description: "Staging view for ehr_system_copy_history"
+    - name: ehr_system_table_update_schedule_vw
+      description: "Staging view for ehr_system_table_update_schedule"
+    - name: rtp_dm_adjustment_condensed
+      description: "Staging view for rtp_dm_adjustment" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name: rtp_dm_adjustment_bad_debt_grouping_i00255_condensed
+      description: "Staging view for rtp_dm_adjustment_bad_debt_grouping_i00255" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_appointment_cancel_condensed
+      description: "Staging view for rtp_dm_appointment_cancel"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value:  5
+    - name: rtp_dm_appointment_flag_condensed
+      description: "Staging view for rtp_dm_appointment_flag" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_appointment_status_condensed
+      description: "Staging view for rtp_dm_appointment_status" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_appointment_type_condensed
+      description: "Staging view for rtp_dm_appointment_type" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 9
+    - name: rtp_dm_appointment_type_additional_condensed
+      description: "Staging view for rtp_dm_appointment_type_additional"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_appointment_type_grouping_condensed
+      description: "Staging view for rtp_dm_appointment_type_grouping" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_authorization_sub_status_condensed
+      description: "Staging view for rtp_dm_authorization_sub_status" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_bill_condensed
+      description: "Staging view for rtp_dm_bill" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_case_reason_condensed
+      description: "Staging view for rtp_dm_case_reason" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name: rtp_dm_case_status_condensed
+      description: "Staging view for rtp_dm_case_status"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value:  5
+    - name: rtp_dm_case_type_condensed
+      description: "Staging view for rtp_dm_case_type"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value:  6
+    - name: rtp_dm_charge_condensed
+      description: "Staging view for rtp_dm_charge" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name: rtp_dm_charge_category_condensed
+      description: "Staging view for rtp_dm_charge_category" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_claim_grouping_i00255_condensed
+      description: "Staging view for rtp_dm_claim_grouping_i00255_level" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 7
+    - name: rtp_dm_claim_status_level_condensed
+      description: "Staging view for rtp_dm_claim_status_level" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_company_condensed
+      description: "Staging view for rtp_dm_company" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 10
+    - name: rtp_dm_diagnosis_condensed
+      description: "Staging view for rtp_dm_diagnosis" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name: rtp_dm_contact_condensed
+      description: "Staging view for rtp_dm_contact" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_discharge_reason_condensed
+      description: "Staging view for rtp_dm_discharge_reason"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value:  6
+    - name: rtp_dm_discipline_condensed
+      description: "Staging view for rtp_dm_discipline" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_employer_condensed
+      description: "Staging view for rtp_dm_employer" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 14
+    - name: rtp_dm_escalation_target_i00255_condensed
+      description: "Staging view for rtp_dm_escalation_target_i00255" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 8
+    - name: rtp_dm_financial_class_condensed
+      description: "Staging view for rtp_dm_financial_class" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_follow_condensed
+      description: "Staging view for rtp_dm_follow" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 7
+    - name: rtp_dm_follow_category_condensed
+      description: "Staging view for rtp_dm_follow_category" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_follow_extended_condensed
+      description: "Staging view for rtp_dm_follow_extended" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_follow_source_condensed
+      description: "Staging view for rtp_dm_follow_source" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_frequency_type_condensed
+      description: "Staging view for rtp_dm_frequency_type" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_insurance_condensed
+      description: "Staging view for rtp_dm_insurance" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 19
+    - name: rtp_dm_insurance_category_condensed
+      description: "Staging view for rtp_dm_insurance_category" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_journey_condensed
+      description: "Staging view for rtp_dm_journey" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_journey_stage_condensed
+      description: "Staging view for rtp_dm_journey_stage" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name: rtp_dm_journey_type_condensed
+      description: "Staging view for rtp_dm_journey_type" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_ledger_entry_condensed
+      description: "Staging view for rtp_dm_ledger_entry" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_location_condensed
+      description: "Staging view for rtp_dm_location" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 15
+    - name: rtp_dm_location_category_condensed
+      description: "Staging view for rtp_dm_location_category" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_marketing_referral_category_condensed
+      description: "Staging view for rtp_dm_marketing_referral_category" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_patient_condensed
+      description: "Staging view for rtp_dm_patient" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 47
+    - name: rtp_dm_patient_status_condensed
+      description: "Staging view for rtp_dm_patient_status" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_payment_condensed
+      description: "Staging view for rtp_dm_payment" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_place_of_service_condensed
+      description: "Staging view for rtp_dm_place_of_service" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_provider_condensed
+      description: "Staging view for rtp_dm_provider" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 29
+    - name: rtp_dm_provider_category_condensed
+      description: "Staging view for rtp_dm_provider_category" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_reason_condensed
+      description: "Staging view for rtp_dm_reason" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_reason_mapping_condensed
+      description: "Staging view for rtp_dm_reason_mapping" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 7
+    - name: rtp_dm_referral_condensed
+      description: "Staging view for rtp_dm_referral" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 29
+    - name: rtp_dm_referral_group_condensed
+      description: "Staging view for rtp_dm_referral_group" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 10
+    - name: rtp_dm_sex_condensed
+      description: "Staging view for rtp_dm_sex" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_specialty_condensed
+      description: "Staging view for rtp_dm_specialty" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_subscriber_relationship_condensed
+      description: "Staging view for rtp_dm_subscriber_relationship" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_suppress_condensed
+      description: "Staging view for rtp_dm_suppress" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_task_condensed
+      description: "Staging view for rtp_dm_task" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_template_condensed
+      description: "Staging view for rtp_dm_template" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_transfer_condensed
+      description: "Staging view for rtp_dm_transfer" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name: rtp_dm_user_condensed
+      description: "Staging view for rtp_dm_user" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 12
+    - name: rtp_ft_appointment_condensed
+      description: "Staging view for rtp_ft_appointment" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 24
+    - name: rtp_ft_appointment_create_condensed
+      description: "Staging view for rtp_ft_appointment_create" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name: rtp_ft_appointment_cancel_condensed
+      description: "Staging view for rtp_ft_appointment_cancel" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name: rtp_ft_authorization_condensed
+      description: "Staging view for rtp_ft_authorization" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 34
+    - name: rtp_ft_authorization_detail_condensed
+      description: "Staging view for rtp_ft_authorization_detail" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 15
+    - name: rtp_ft_authorization_history_condensed
+      description: "Staging view for rtp_ft_authorization_history" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 8
+    - name: rtp_ft_case_condensed
+      description: "Staging view for rtp_ft_case" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 45
+    - name: rtp_ft_claim_condensed
+      description: "Staging view for rtp_ft_claim" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 30
+    - name: rtp_ft_claim_history_condensed
+      description: "Staging view for rtp_ft_claim_history"
+      tests: 
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value:  41
+    - name: rtp_ft_end_of_day_condensed
+      description: "Staging view for rtp_ft_end_of_day" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 32
+    - name: rtp_ft_follow_condensed
+      description: "Staging view for rtp_ft_follow" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 39
+    - name: rtp_ft_journey_condensed
+      description: "Staging view for rtp_ft_journey" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 26
+    - name: rtp_ft_journey_history_condensed
+      description: "Staging view for rtp_ft_journey_history" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 14
+    - name: rtp_ft_ledger_condensed
+      description: "Staging view for rtp_ft_ledger" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 67
+    - name: rtp_ft_nps_condensed
+      description: "Staging view for rtp_ft_nps" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 15
+    - name: rtp_ft_patient_insurance_condensed
+      description: "Staging view for rtp_ft_patient_insurance" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 37
+    - name: rtp_ft_provider_schedule_condensed
+      description: "Staging view for rtp_ft_provider_schedule" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 11
+    - name: rtp_ft_task_condensed
+      description: "Staging view for rtp_ft_task" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 22
+    - name: rtp_ft_visit_condensed
+      description: "Staging view for rtp_ft_visit" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 75
+    - name: rtp_lk_appointment_visit_condensed
+      description: "Staging view for rtp_lk_appointment_visit" 
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5  
+    - name:  rtp_dm_appointment_resource_condensed
+      description: "Staging view for rtp_dm_appointment_resource"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 7
+    - name:  rtp_dm_case_speciality_condensed
+      description: "Staging view for rtp_dm_case_speciality"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name:  rtp_dm_copay_template_condensed
+      description: "Staging view for rtp_dm_copay_template"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name:  rtp_dm_county_i00255_condensed
+      description: "Staging view for rtp_dm_county_i00255"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name:  rtp_dm_follow_grouping_i00255_condensed
+      description: "Staging view for rtp_dm_follow_grouping"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name:  rtp_dm_location_i00255_condensed
+      description: "Staging view for rtp_dm_location_i00255"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 14
+    - name:  rtp_dm_medbridge_patient_condensed
+      description: "Staging view for rtp_dm_medbridge_patient"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name:  rtp_dm_mips_reporting_condensed
+      description: "Staging view for rtp_dm_mips_reporting"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name:  rtp_dm_provider_setup_condensed
+      description: "Staging view for rtp_dm_provider_setup"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 12
+    - name:  rtp_dm_referral_notification_condensed
+      description: "Staging view for rtp_dm_referral_notification"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name:  rtp_dm_remote_therapeutic_monitoring_enrollment_decline_reason_condensed
+      description: "Staging view for rtp_dm_remote_therapeutic_monitoring_enrollment_decline_reason"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name:  rtp_dm_verify_benefits_status_condensed
+      description: "Staging view for rtp_dm_verify_benefits_status"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name:  rtp_ft_budget_goals_location_condensed
+      description: "Staging view for rtp_ft_budget_goals_location"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 12
+    - name:  rtp_ft_budget_goals_provider_condensed
+      description: "Staging view for rtp_ft_budget_goals_provider"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 12
+    - name:  rtp_ft_case_i00255_condensed
+      description: "Staging view for rtp_ft_case_i00255"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 10
+    - name:  rtp_ft_contact_condensed
+      description: "Staging view for rtp_ft_contact"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 28
+    - name:  rtp_ft_document_condensed
+      description: "Staging view for rtp_ft_document"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 17
+    - name:  rtp_ft_outcomes_system_condensed
+      description: "Staging view for rtp_ft_outcomes_system"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 32
+    - name:  rtp_ft_outcomes_system_score_summaries_condensed
+      description: "Staging view for rtp_ft_outcomes_system_score_summaries"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 9
+    - name:  rtp_ft_journey_i00255_condensed
+      description: "Staging view for rtp_ft_journey_i00255"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name:  rtp_ft_mips_condensed
+      description: "Staging view for rtp_ft_mips"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 15
+    - name:  rtp_ft_patient_payment_agreement_condensed
+      description: "Staging view for rtp_ft_patient_payment_agreement"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 71
+    - name:  rtp_ft_patient_questionnaire_condensed
+      description: "Staging view for rtp_ft_patient_questionnaire"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 12
+    - name:  rtp_ft_remote_therapeutic_monitoring_enrollment_condensed
+      description: "Staging view for rtp_ft_remote_therapeutic_monitoring_enrollment"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 18
+    - name:  rtp_ft_survey_comment_condensed
+      description: "Staging view for rtp_ft_survey_comment"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    - name:  rtp_ft_therapy_benefit_verification_condensed
+      description: "Staging view for rtp_ft_therapy_benefit_verification"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 50
+    - name:  rtp_ft_visit_i00255_condensed
+      description: "Staging view for rtp_ft_visit_i00255"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 8
+    - name:  rtp_ft_hris_system_location_condensed
+      description: "Staging view for rtp_ft_hris_system_location"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name:  rtp_ft_hris_system_provider_condensed
+      description: "Staging view for rtp_ft_hris_system_provider"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name: rtp_lk_case_payor_condensed
+      description: "Staging view for rtp_lk_case_payor"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name: rtp_lk_visit_payor_condensed
+      description: "Staging view for rtp_lk_visit_payor"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name: rtp_dm_user_setup_condensed
+      description: "Staging view for rtp_dm_user_setup"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+    - name: rtp_ft_billbar_condensed
+      description: "Staging view for rtp_ft_billbar"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 23
+    - name: rtp_ft_follow_history_condensed
+      description: "Staging view for rtp_ft_follow_history"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 12
+    - name: rtp_lk_charge_billbar_condensed
+      description: "Staging view for rtp_lk_charge_billbar"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+
+    - name: rtp_dm_custom_table_value_condensed
+      description: "Staging view for rtp_dm_custom_table_value"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 14
+    
+    - name: rtp_dm_location_setup_condensed
+      description: "Staging view for rtp_dm_location_setup"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 11
+
+    - name: rtp_ft_emr_i00255_condensed
+      description: "Staging view for rtp_ft_emr_i00255"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 21
+    
+    - name: rtp_ft_ledger_additional_condensed
+      description: "Staging view for rtp_ft_ledger_additional"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 20
+    
+    - name: rtp_ft_ledger_charge_condensed
+      description: "Staging view for rtp_ft_ledger_charge"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 25
+    
+    - name: rtp_ft_ledger_charge_diagnosis_condensed
+      description: "Staging view for rtp_ft_ledger_charge_diagnosis"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 17
+    
+    - name: rtp_ft_ledger_new_condensed
+      description: "Staging view for rtp_ft_ledger_new"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 34
+    
+    - name: rtp_ft_timebased_activity_condensed
+      description: "Staging view for rtp_ft_timebased_activity"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 9
+
+    - name: rtp_dm_follow_extended_mapping_condensed
+      description: "Staging view for rtp_dm_follow_extended_mapping"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+
+    - name: rtp_dm_user_rights_condensed
+      description: "Staging view for rtp_dm_user_rights"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 7
+
+    - name: rtp_ft_patient_intake_condensed
+      description: "Staging view for rtp_ft_patient_intake"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 13
+
+    - name: rtp_lk_case_intake_condensed
+      description: "Staging view for rtp_lk_case_intake"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+
+    - name: rtp_dm_intake_status_condensed
+      description: "Staging view for rtp_dm_intake_status"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+
+    - name: rtp_dm_follow_grouping_secondary_i00255_condensed
+      description: "Staging view for rtp_dm_follow_grouping_secondary_i00255"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+
+    - name: rtp_ft_pedi_cat_test_i00255_condensed
+      description: "Staging view for rtp_ft_pedi_cat_test_i00255"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 35
+    
+    - name: rtp_ft_billbar_close_condensed
+      description: "Staging view for rtp_ft_billbar_close"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 6
+
+    - name: rtp_ft_follow_reason_condensed
+      description: "Staging view for rtp_ft_follow_reason"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 7
+
+    - name: rtp_ft_patient_credit_card_condensed
+      description: "Staging view for rtp_ft_patient_credit_card"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 10
+
+    - name: rtp_ft_aba_utilization_i00255_condensed
+      description: "Staging view for rtp_ft_aba_utilization_i00255"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 159
+    
+    - name: rtp_ft_aiscribe_data_condensed
+      description: "Staging view for rtp_ft_aiscribe_data"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 9
+    
+    - name: rtp_ft_visit_goal_condensed
+      description: "Staging view for rtp_ft_visit_goal"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 10
+    
+    - name: rtp_ft_long_term_goal_condensed
+      description: "Staging view for rtp_ft_long_term_goal"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 17
+    
+    - name: rtp_ft_long_term_goal_text_condensed
+      description: "Staging view for rtp_ft_long_term_goal_text"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    
+    - name: rtp_ft_servicebased_activity_condensed
+      description: "Staging view for rtp_ft_servicebased_activity"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 13
+    
+    - name: rtp_lk_charge_authorization_condensed
+      description: "Staging view for rtp_lk_charge_authorization"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5
+    
+    - name: rtp_ft_visit_functional_status_condensed
+      description: "Staging view for rtp_ft_visit_functional_status"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 10
+    
+    - name: rtp_ft_visit_pain_rating_condensed
+      description: "Staging view for rtp_ft_pain_rating_status"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 8
+    
+    - name: rtp_ft_credentialing_condensed
+      description: "Staging view for rtp_ft_credentialing"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 20
+
+    - name: rtp_ft_credentialing_tracking_condensed
+      description: "Staging view for rtp_ft_credentialing_tracking"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 12
+    
+    - name: rtp_dm_credentialing_type_condensed
+      description: "Staging view for rtp_dm_credentialing_type"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 8
+    
+    - name: rtp_dm_credentialing_status_condensed
+      description: "Staging view for rtp_dm_credentialing_status"
+      tests:
+        - dbt_expectations.expect_table_column_count_to_equal:
+            value: 5

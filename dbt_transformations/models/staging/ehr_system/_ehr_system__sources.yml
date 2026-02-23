@@ -1,0 +1,495 @@
+sources:
+
+  - name: EHR_SYSTEM
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from Azure Blob Storage/Analytic/Raintree
+    
+    tables:
+      - name: RBI_INSURANCE
+        identifier: RBI_INSURANCE
+
+      - name: RBI_REFERRAL
+        identifier: RBI_REFERRAL 
+
+      - name: RBI_TABLEC_CUSTOM
+        identifier: RBI_TABLEC_CUSTOM   
+
+      - name: RBI_SCHEDULER
+        identifier: RBI_SCHEDULER      
+
+      - name: RBI_PATIENT
+        identifier: RBI_PATIENT
+
+      - name: RBI_EMR_CUSTOM
+        identifier: RBI_EMR_CUSTOM
+
+      - name: VISIT_LTNOT
+        identifier: VISIT_LTNOT
+      
+      - name: TESTS_T1148
+        identifier: TESTS_T1148
+
+      - name: ORG_CASE_DATA_EXPORT
+        identifier: ORG_CASE_DATA_EXPORT
+              
+      - name: ORG_OUTCOMES_SYSTEM_EXPORT
+        identifier: ORG_OUTCOMES_SYSTEM_EXPORT        
+
+      - name: ORG_LOCATIONS_REPORT_EXPORT
+        identifier: ORG_LOCATIONS_REPORT_EXPORT
+
+      - name: RBI_PROVIDER
+        identifier: RBI_PROVIDER   
+
+      - name: ACTIVE_SCHEDULES
+        identifier: ACTIVE_SCHEDULES   
+
+      - name: DEMO_DEMO
+        identifier: DEMO_DEMO   
+
+      - name: RBI_VISIT
+        identifier: RBI_VISIT   
+
+      - name: RTP_DM_ADJUSTMENT
+        identifier: RTP_DM_ADJUSTMENT
+
+      - name: RTP_DM_APPOINTMENT_CANCEL
+        identifier: RTP_DM_APPOINTMENT_CANCEL
+
+      - name: RTP_DM_APPOINTMENT_FLAG
+        identifier: RTP_DM_APPOINTMENT_FLAG
+
+      - name: RTP_DM_APPOINTMENT_STATUS
+        identifier: RTP_DM_APPOINTMENT_STATUS
+
+      - name: RTP_DM_APPOINTMENT_TYPE
+        identifier: RTP_DM_APPOINTMENT_TYPE
+
+      - name: RTP_DM_APPOINTMENT_TYPE_ADDITIONAL
+        identifier: RTP_DM_APPOINTMENT_TYPE_ADDITIONAL
+
+      - name: RTP_DM_APPOINTMENT_TYPE_GROUPING
+        identifier: RTP_DM_APPOINTMENT_TYPE_GROUPING
+
+      - name: RTP_DM_AUTHORIZATION_SUB_STATUS
+        identifier: RTP_DM_AUTHORIZATION_SUB_STATUS
+
+      - name: RTP_DM_BILL
+        identifier: RTP_DM_BILL
+
+      - name: RTP_DM_CASE_REASON
+        identifier: RTP_DM_CASE_REASON
+
+      - name: RTP_DM_CASE_STATUS
+        identifier: RTP_DM_CASE_STATUS
+
+      - name: RTP_DM_CASE_TYPE
+        identifier: RTP_DM_CASE_TYPE
+
+      - name: RTP_DM_CHARGE
+        identifier: RTP_DM_CHARGE
+
+      - name: RTP_DM_CHARGE_CATEGORY
+        identifier: RTP_DM_CHARGE_CATEGORY
+        
+      - name: RTP_DM_CLAIM_STATUS_LEVEL
+        identifier: RTP_DM_CLAIM_STATUS_LEVEL
+        
+      - name: RTP_DM_COMPANY
+        identifier: RTP_DM_COMPANY
+        
+      - name: RTP_DM_DIAGNOSIS
+        identifier: RTP_DM_DIAGNOSIS
+        
+      - name: RTP_DM_DISCHARGE_REASON
+        identifier: RTP_DM_DISCHARGE_REASON
+        
+      - name: RTP_DM_DISCIPLINE
+        identifier: RTP_DM_DISCIPLINE
+        
+      - name: RTP_DM_EMPLOYER
+        identifier: RTP_DM_EMPLOYER
+        
+      - name: RTP_DM_FINANCIAL_CLASS
+        identifier: RTP_DM_FINANCIAL_CLASS
+        
+      - name: RTP_DM_FOLLOW
+        identifier: RTP_DM_FOLLOW
+         
+      - name: RTP_DM_FOLLOW_CATEGORY
+        identifier: RTP_DM_FOLLOW_CATEGORY
+        
+      - name: RTP_DM_FOLLOW_EXTENDED
+        identifier: RTP_DM_FOLLOW_EXTENDED
+        
+      - name: RTP_DM_FOLLOW_SOURCE
+        identifier: RTP_DM_FOLLOW_SOURCE     
+
+      - name: RTP_DM_FREQUENCY_TYPE
+        identifier: RTP_DM_FREQUENCY_TYPE
+
+      - name: RTP_DM_INSURANCE
+        identifier: RTP_DM_INSURANCE
+
+      - name: RTP_DM_INSURANCE_CATEGORY
+        identifier: RTP_DM_INSURANCE_CATEGORY
+
+      - name: RTP_DM_JOURNEY
+        identifier: RTP_DM_JOURNEY
+
+      - name: RTP_DM_JOURNEY_STAGE
+        identifier: RTP_DM_JOURNEY_STAGE
+
+      - name: RTP_DM_JOURNEY_TYPE
+        identifier: RTP_DM_JOURNEY_TYPE
+
+      - name: RTP_DM_LEDGER_ENTRY
+        identifier: RTP_DM_LEDGER_ENTRY
+
+      - name: RTP_DM_LOCATION
+        identifier: RTP_DM_LOCATION
+
+      - name: RTP_DM_LOCATION_CATEGORY
+        identifier: RTP_DM_LOCATION_CATEGORY
+
+      - name: RTP_DM_MARKETING_REFERRAL_CATEGORY
+        identifier: RTP_DM_MARKETING_REFERRAL_CATEGORY
+
+      - name: RTP_DM_PATIENT
+        identifier: RTP_DM_PATIENT
+
+      - name: RTP_DM_PATIENT_STATUS
+        identifier: RTP_DM_PATIENT_STATUS
+
+      - name: RTP_DM_PAYMENT
+        identifier: RTP_DM_PAYMENT
+
+      - name: RTP_DM_PLACE_OF_SERVICE
+        identifier: RTP_DM_PLACE_OF_SERVICE
+
+      - name: RTP_DM_PROVIDER
+        identifier: RTP_DM_PROVIDER
+
+      - name: RTP_DM_PROVIDER_CATEGORY
+        identifier: RTP_DM_PROVIDER_CATEGORY
+
+      - name: RTP_DM_REASON
+        identifier: RTP_DM_REASON
+
+      - name: RTP_DM_REASON_MAPPING
+        identifier: RTP_DM_REASON_MAPPING
+
+      - name: RTP_DM_REFERRAL
+        identifier: RTP_DM_REFERRAL
+
+      - name: RTP_DM_REFERRAL_GROUP
+        identifier: RTP_DM_REFERRAL_GROUP
+
+      - name: RTP_DM_SEX
+        identifier: RTP_DM_SEX
+
+      - name: RTP_DM_SPECIALTY
+        identifier: RTP_DM_SPECIALTY
+
+      - name: RTP_DM_SUBSCRIBER_RELATIONSHIP
+        identifier: RTP_DM_SUBSCRIBER_RELATIONSHIP
+
+      - name: RTP_DM_SUPPRESS
+        identifier: RTP_DM_SUPPRESS
+
+      - name: RTP_DM_TASK
+        identifier: RTP_DM_TASK
+
+      - name: RTP_DM_TEMPLATE
+        identifier: RTP_DM_TEMPLATE
+
+      - name: RTP_DM_TRANSFER
+        identifier: RTP_DM_TRANSFER
+
+      - name: RTP_DM_USER
+        identifier: RTP_DM_USER
+        
+      - name: RTP_FT_APPOINTMENT
+        identifier: RTP_FT_APPOINTMENT
+
+      - name: RTP_FT_APPOINTMENT_CREATE
+        identifier: RTP_FT_APPOINTMENT_CREATE
+
+      - name: RTP_FT_APPOINTMENT_CANCEL
+        identifier: RTP_FT_APPOINTMENT_CANCEL
+
+      - name: RTP_FT_AUTHORIZATION
+        identifier: RTP_FT_AUTHORIZATION
+        
+      - name: RTP_FT_CASE
+        identifier: RTP_FT_CASE
+
+      - name: RTP_FT_CLAIM
+        identifier: RTP_FT_CLAIM
+
+      - name: RTP_FT_CLAIM_HISTORY
+        identifier: RTP_FT_CLAIM_HISTORY
+
+      - name: RTP_FT_END_OF_DAY
+        identifier: RTP_FT_END_OF_DAY
+
+      - name: RTP_FT_FOLLOW
+        identifier: RTP_FT_FOLLOW
+
+      - name: RTP_FT_JOURNEY
+        identifier: RTP_FT_JOURNEY
+
+      - name: RTP_FT_JOURNEY_HISTORY
+        identifier: RTP_FT_JOURNEY_HISTORY
+
+      - name: RTP_FT_LEDGER
+        identifier: RTP_FT_LEDGER
+        
+      - name: RTP_FT_NPS
+        identifier: RTP_FT_NPS
+
+      - name: RTP_FT_PATIENT_INSURANCE
+        identifier: RTP_FT_PATIENT_INSURANCE
+
+      - name: RTP_FT_PROVIDER_SCHEDULE
+        identifier: RTP_FT_PROVIDER_SCHEDULE
+
+      - name: RTP_FT_TASK
+        identifier: RTP_FT_TASK
+
+      - name: RTP_FT_VISIT
+        identifier: RTP_FT_VISIT
+
+      - name: RTP_LK_APPOINTMENT_VISIT
+        identifier: RTP_LK_APPOINTMENT_VISIT
+        
+      - name: RTP_LK_CASE_PAYOR
+        identifier: RTP_LK_CASE_PAYOR
+      
+      - name: RTP_LK_VISIT_PAYOR
+        identifier: RTP_LK_VISIT_PAYOR
+
+      - name: RTP_DM_ADJUSTMENT_BAD_DEBT_GROUPING_I00255
+        identifier: RTP_DM_ADJUSTMENT_BAD_DEBT_GROUPING_I00255
+
+      - name: RTP_DM_APPOINTMENT_RESOURCE
+        identifier: RTP_DM_APPOINTMENT_RESOURCE
+
+      - name: RTP_DM_CASE_SPECIALITY
+        identifier: RTP_DM_CASE_SPECIALITY
+
+      - name: RTP_DM_CLAIM_GROUPING_I00255
+        identifier: RTP_DM_CLAIM_GROUPING_I00255
+
+      - name: RTP_DM_CONTACT
+        identifier: RTP_DM_CONTACT
+
+      - name: RTP_DM_COPAY_TEMPLATE
+        identifier: RTP_DM_COPAY_TEMPLATE
+
+      - name: RTP_DM_COUNTY_I00255
+        identifier: RTP_DM_COUNTY_I00255
+      
+      - name: RTP_DM_CUSTOMER
+        identifier: RTP_DM_CUSTOMER
+
+      - name: RTP_DM_ESCALATION_TARGET_I00255
+        identifier: RTP_DM_ESCALATION_TARGET_I00255
+
+      - name: RTP_DM_FOLLOW_GROUPING_I00255
+        identifier: RTP_DM_FOLLOW_GROUPING_I00255
+
+      - name: RTP_DM_LOCATION_I00255
+        identifier: RTP_DM_LOCATION_I00255
+
+      - name: RTP_DM_MEDBRIDGE_PATIENT
+        identifier: RTP_DM_MEDBRIDGE_PATIENT
+
+      - name: RTP_DM_MIPS_REPORTING
+        identifier: RTP_DM_MIPS_REPORTING
+
+      - name: RTP_DM_PROVIDER_SETUP
+        identifier: RTP_DM_PROVIDER_SETUP
+
+      - name: RTP_DM_REFERRAL_NOTIFICATION
+        identifier: RTP_DM_REFERRAL_NOTIFICATION
+
+      - name: RTP_DM_REMOTE_THERAPEUTIC_MONITORING_ENROLLMENT_DECLINE_REASON
+        identifier: RTP_DM_REMOTE_THERAPEUTIC_MONITORING_ENROLLMENT_DECLINE_REASON
+
+      - name: RTP_DM_VERIFY_BENEFITS_STATUS
+        identifier: RTP_DM_VERIFY_BENEFITS_STATUS
+
+      - name: RTP_FT_APPOINTMENT_RESOURCE
+        identifier: RTP_FT_APPOINTMENT_RESOURCE
+      
+      - name: RTP_FT_AUTHORIZATION_DETAIL
+        identifier: RTP_FT_AUTHORIZATION_DETAIL
+      
+      - name: RTP_FT_AUTHORIZATION_HISTORY
+        identifier: RTP_FT_AUTHORIZATION_HISTORY
+
+      - name: RTP_FT_BUDGET_GOALS_LOCATION
+        identifier: RTP_FT_BUDGET_GOALS_LOCATION
+
+      - name: RTP_FT_BUDGET_GOALS_PROVIDER
+        identifier: RTP_FT_BUDGET_GOALS_PROVIDER
+
+      - name: RTP_FT_CASE_I00255
+        identifier: RTP_FT_CASE_I00255
+
+      - name: RTP_FT_CONTACT
+        identifier: RTP_FT_CONTACT
+
+      - name: RTP_FT_DOCUMENT
+        identifier: RTP_FT_DOCUMENT
+
+      - name: RTP_FT_OUTCOMES_SYSTEM
+        identifier: RTP_FT_OUTCOMES_SYSTEM
+
+      - name: RTP_FT_OUTCOMES_SYSTEM_SCORE_SUMMARIES
+        identifier: RTP_FT_OUTCOMES_SYSTEM_SCORE_SUMMARIES
+
+      - name: RTP_FT_JOURNEY_I00255
+        identifier: RTP_FT_JOURNEY_I00255
+        
+      - name: RTP_FT_MIPS
+        identifier: RTP_FT_MIPS
+      
+      - name: RTP_FT_PAST_MEDICAL_HISTORY
+        identifier: RTP_FT_PAST_MEDICAL_HISTORY
+
+      - name: RTP_FT_PATIENT_PAYMENT_AGREEMENT
+        identifier: RTP_FT_PATIENT_PAYMENT_AGREEMENT
+
+      - name: RTP_FT_PATIENT_QUESTIONNAIRE
+        identifier: RTP_FT_PATIENT_QUESTIONNAIRE
+
+      - name: RTP_FT_REMOTE_THERAPEUTIC_MONITORING_ENROLLMENT
+        identifier: RTP_FT_REMOTE_THERAPEUTIC_MONITORING_ENROLLMENT
+
+      - name: RTP_FT_SURVEY_COMMENT
+        identifier: RTP_FT_SURVEY_COMMENT
+
+      - name: RTP_FT_THERAPY_BENEFIT_VERIFICATION
+        identifier: RTP_FT_THERAPY_BENEFIT_VERIFICATION
+
+      - name: RTP_FT_VISIT_I00255
+        identifier: RTP_FT_VISIT_I00255
+
+      - name: RTP_FT_HRIS_SYSTEM_LOCATION
+        identifier: RTP_FT_HRIS_SYSTEM_LOCATION
+        
+      - name: RTP_FT_HRIS_SYSTEM_PROVIDER
+        identifier: RTP_FT_HRIS_SYSTEM_PROVIDER
+
+      - name: RTP_DM_USER_SETUP
+        identifier: RTP_DM_USER_SETUP        
+
+      - name: RTP_FT_BILLBAR
+        identifier: RTP_FT_BILLBAR     
+
+      - name: RTP_FT_FOLLOW_HISTORY
+        identifier: RTP_FT_FOLLOW_HISTORY        
+            
+      - name: RTP_LK_CHARGE_BILLBAR
+        identifier: RTP_LK_CHARGE_BILLBAR
+
+      - name: RTP_DM_CUSTOM_TABLE_VALUE
+        identifier: RTP_DM_CUSTOM_TABLE_VALUE  
+
+      - name: RTP_DM_LOCATION_SETUP
+        identifier: RTP_DM_LOCATION_SETUP
+      
+      - name: RTP_FT_EMR_I00255
+        identifier: RTP_FT_EMR_I00255
+
+      - name: RTP_FT_LEDGER_ADDITIONAL
+        identifier: RTP_FT_LEDGER_ADDITIONAL
+      
+      - name: RTP_FT_LEDGER_CHARGE
+        identifier: RTP_FT_LEDGER_CHARGE
+      
+      - name: RTP_FT_LEDGER_CHARGE_DIAGNOSIS
+        identifier: RTP_FT_LEDGER_CHARGE_DIAGNOSIS
+
+      - name: RTP_FT_LEDGER_NEW
+        identifier: RTP_FT_LEDGER_NEW
+      
+      - name: RTP_FT_TIMEBASED_ACTIVITY
+        identifier: RTP_FT_TIMEBASED_ACTIVITY
+
+      - name: RTP_DM_FOLLOW_EXTENDED_MAPPING
+        identifier: RTP_DM_FOLLOW_EXTENDED_MAPPING
+
+      - name: RTP_DM_USER_RIGHTS
+        identifier: RTP_DM_USER_RIGHTS
+      
+      - name: RTP_FT_PATIENT_INTAKE
+        identifier: RTP_FT_PATIENT_INTAKE
+
+      - name: RTP_DM_INTAKE_STATUS
+        identifier: RTP_DM_INTAKE_STATUS
+
+      - name: RTP_LK_CASE_INTAKE
+        identifier: RTP_LK_CASE_INTAKE
+      
+      - name: RTP_DM_FOLLOW_GROUPING_SECONDARY_I00255
+        identifier: RTP_DM_FOLLOW_GROUPING_SECONDARY_I00255
+
+      - name: RTP_FT_PEDI_CAT_TEST_I00255
+        identifier: RTP_FT_PEDI_CAT_TEST_I00255
+
+      - name: RTP_FT_BILLBAR_CLOSE
+        identifier: RTP_FT_BILLBAR_CLOSE
+
+      - name: RTP_FT_FOLLOW_REASON
+        identifier: RTP_FT_FOLLOW_REASON
+
+      - name: RTP_FT_PATIENT_CREDIT_CARD
+        identifier: RTP_FT_PATIENT_CREDIT_CARD
+
+      - name: EHR_SYSTEM_TABLE_UPDATE_SCHEDULE
+        identifier: EHR_SYSTEM_TABLE_UPDATE_SCHEDULE
+
+      - name: EHR_SYSTEM_COPY_HISTORY
+        identifier: EHR_SYSTEM_COPY_HISTORY
+
+      - name: RTP_FT_ABA_UTILIZATION_I00255
+        identifier: RTP_FT_ABA_UTILIZATION_I00255
+      
+      - name: RTP_FT_AISCRIBE_DATA
+        identifier: RTP_FT_AISCRIBE_DATA
+      
+      - name: RTP_FT_VISIT_GOAL
+        identifier: RTP_FT_VISIT_GOAL
+      
+      - name: RTP_FT_LONG_TERM_GOAL
+        identifier: RTP_FT_LONG_TERM_GOAL
+      
+      - name: RTP_FT_LONG_TERM_GOAL_TEXT
+        identifier: RTP_FT_LONG_TERM_GOAL_TEXT
+      
+      - name: RTP_FT_SERVICEBASED_ACTIVITY
+        identifier: RTP_FT_SERVICEBASED_ACTIVITY
+      
+      - name: RTP_LK_CHARGE_AUTHORIZATION
+        identifier: RTP_LK_CHARGE_AUTHORIZATION
+      
+      - name: RTP_FT_VISIT_FUNCTIONAL_STATUS
+        identifier: RTP_FT_VISIT_FUNCTIONAL_STATUS
+      
+      - name: RTP_FT_VISIT_PAIN_RATING
+        identifier: RTP_FT_VISIT_PAIN_RATING
+      
+      - name: RTP_FT_CREDENTIALING
+        identifier: RTP_FT_CREDENTIALING
+      
+      - name: RTP_FT_CREDENTIALING_TRACKING
+        identifier: RTP_FT_CREDENTIALING_TRACKING
+      
+      - name: RTP_DM_CREDENTIALING_TYPE
+        identifier: RTP_DM_CREDENTIALING_TYPE
+      
+      - name: RTP_DM_CREDENTIALING_STATUS
+        identifier: RTP_DM_CREDENTIALING_STATUS

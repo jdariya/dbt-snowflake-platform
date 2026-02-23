@@ -1,0 +1,73 @@
+trigger:
+  branches:
+    include: [dev, qa, main]
+  paths:
+    include: ['streamlit_apps/*']
+
+variables:
+  - group: SnowflakeStreamlitVariables
+  - name: PYTHON_VERSION
+    value: '3.10'
+  - name: APP_NAME
+    value: 'sales_activity_intake'
+  - name: APP_ROOT_LOCATION
+    value: 'streamlit_apps/sales_apps/sales_activity_intake'
+
+stages:
+- stage: Build
+  displayName: 'Build & Package App'
+  jobs:
+  - job: Build
+    pool: { vmImage: 'ubuntu-latest' }
+    steps:
+    - task: UsePythonVersion@0
+      inputs: { versionSpec: '$(PYTHON_VERSION)' }
+    - script: zip -r $(Build.ArtifactStagingDirectory)/$(APP_NAME).zip $(APP_ROOT_LOCATION)
+      displayName: 'Create Application Zip Package'
+    - task: PublishBuildArtifacts@1
+      inputs: { PathtoPublish: '$(Build.ArtifactStagingDirectory)', ArtifactName: 'streamlit_app' }
+
+- stage: Deploy_DEV
+  displayName: 'Deploy to DEV'
+  dependsOn: Build
+  condition: and(succeeded(), eq(variables['Build.SourceBranchName'], 'dev'))
+  jobs:
+  - deployment: DeployDEV
+    environment: 'SnowflakeStreamlitDEV'
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - template: templates/deploy-streamlit-template.yml
+            parameters:
+              environmentName: 'DEV'
+
+- stage: Deploy_QA
+  displayName: 'Deploy to QA'
+  dependsOn: Build
+  condition: and(succeeded(), eq(variables['Build.SourceBranchName'], 'qa'))
+  jobs:
+  - deployment: DeployQA
+    environment: 'SnowflakeStreamlitQA'
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - template: templates/deploy-streamlit-template.yml
+            parameters:
+              environmentName: 'QA'
+
+- stage: Deploy_PROD
+  displayName: 'Deploy to PROD'
+  dependsOn: Build
+  condition: and(succeeded(), eq(variables['Build.SourceBranchName'], 'main'))
+  jobs:
+  - deployment: DeployPROD
+    environment: 'SnowflakeStreamlitPROD'
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - template: templates/deploy-streamlit-template.yml
+            parameters:
+              environmentName: 'PROD'

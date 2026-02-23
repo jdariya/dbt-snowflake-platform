@@ -1,0 +1,5 @@
+version: 2
+ 
+models:
+  - name: sales_activity_intake_vw
+    description: "Staging view for Sales Activity Intake Data"

@@ -1,0 +1,10 @@
+{{ config(alias='RC_MISSED_CALL_NOTIFICATION_ADVANCED_EMAIL') }}
+
+WITH stage_data AS (
+    SELECT
+        *
+    FROM
+    {{source('TELEPHONY_SYSTEM', 'MISSED_CALL_NOTIFICATION_ADVANCED_EMAIL')}}
+)
+
+SELECT * FROM stage_data

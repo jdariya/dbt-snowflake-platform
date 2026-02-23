@@ -1,0 +1,22 @@
+{{config(materialized='table')}}
+SELECT 
+    IS_OSTEOARTHRITIS,
+    IS_OSTEOPOROSIS,
+    IS_USING_MOBILITY_EQUIPMENT,
+    IS_SMOKER,
+    PROVIDER_CODE,
+    DATETIME,
+    CASE_NUMBER,
+    IS_DEPRESSION,
+    TEMPLATE_CODE,
+    CREATE_USER_CODE,
+    CREATE_DATETIME,
+    ID,
+    GUID,
+    PATIENT_CODE,
+    IS_CHRONIC_NECK_PAIN,
+    IS_CLOSED_HEAD_INJURY,
+    IS_LIVING_ALONE,
+    IS_CHRONIC_BACK_PAIN
+FROM {{ref('rtp_ft_past_medical_history_condensed')}}
+WHERE op IN ('i', 'u')

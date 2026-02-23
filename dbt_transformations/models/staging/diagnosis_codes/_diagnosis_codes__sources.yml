@@ -1,0 +1,12 @@
+sources:
+
+  - name: DIAGNOSIS_CODES
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data for Diagnosis Codes
+
+    tables:     
+      - name: CPT_CODES_SHEET_1
+        identifier: CPT_CODES_SHEET_1
+
+      - name: ICD_10_CODES_1_SHEET_1
+        identifier: ICD_10_CODES_1_SHEET_1

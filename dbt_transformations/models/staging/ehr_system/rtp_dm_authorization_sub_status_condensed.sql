@@ -1,0 +1,1 @@
+{{create_incremental('EHR_SYSTEM', 'RTP_DM_AUTHORIZATION_SUB_STATUS', 'ID')}}

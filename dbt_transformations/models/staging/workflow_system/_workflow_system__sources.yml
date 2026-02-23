@@ -1,0 +1,12 @@
+sources:
+
+  - name: WORKFLOW_SYSTEM
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from Zingtree's Source
+
+    tables:
+      - name: GET_FORM_DATA
+        identifier: GET_FORM_DATA
+
+      - name: GET_SESSION_DATA_PURE
+        identifier: GET_SESSION_DATA_PURE

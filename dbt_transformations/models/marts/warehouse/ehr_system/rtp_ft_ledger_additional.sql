@@ -1,0 +1,23 @@
+{{config(materialized='table')}}
+
+SELECT 
+    ID,
+    GUID,
+    TRANSFER_CODE,
+    PAYMENT_CHECK_NUMBER,
+    PAYMENT_CODE,
+    DEPOSIT_LOCATION_CODE,
+    IS_COPAY_TRANSFER,
+    COMPANY_CODE,
+    PAYMENT_BANK_REFERENCE,
+    ADJUSTMENT_CODE,
+    USER_CODE,
+    ENTRY_SOURCE_CODE,
+    ENTRY_STATUS_CODE,
+    CHECK_ISSUE_DATE,
+    SEQUENCE_NUMBER,
+    DESCRIPTION,
+    PAYMENT_RECEIPT_ID,
+    PAYMENT_BATCH_CONTROL_ID
+FROM {{ref('rtp_ft_ledger_additional_condensed')}}
+WHERE op IN ('i', 'u')

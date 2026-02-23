@@ -1,0 +1,1 @@
+{{create_history_table('EHR_SYSTEM', 'RTP_DM_PLACE_OF_SERVICE', 'ID')}}

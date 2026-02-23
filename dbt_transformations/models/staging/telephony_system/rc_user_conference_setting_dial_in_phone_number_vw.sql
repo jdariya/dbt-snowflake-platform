@@ -1,0 +1,10 @@
+{{ config(alias='RC_USER_CONFERENCE_SETTING_DIAL_IN_PHONE_NUMBER') }}
+
+WITH stage_data AS (
+    SELECT
+        *
+    FROM
+    {{source('TELEPHONY_SYSTEM', 'USER_CONFERENCE_SETTING_DIAL_IN_PHONE_NUMBER')}}
+)
+
+SELECT * FROM stage_data

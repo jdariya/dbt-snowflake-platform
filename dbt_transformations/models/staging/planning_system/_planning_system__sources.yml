@@ -1,0 +1,23 @@
+sources:
+
+  - name: PLANNING_SYSTEM
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from Azure Blob Storage/Analytic/Raintree
+    
+    tables:
+      - name: PLANNING_SYSTEM_BUDGET
+        identifier: PLANNING_SYSTEM_BUDGET
+      - name: PLANNING_SYSTEM_WEEKLY
+        identifier: PLANNING_SYSTEM_WEEKLY
+      - name: PLANNING_SYSTEM_LEVEL_MAP
+        identifier: PLANNING_SYSTEM_LEVEL_MAP
+      - name: INCOME_STATEMENT_INCOME
+        identifier: INCOME_STATEMENT_INCOME      
+      - name: INCOME_STATEMENT_EXPENSES
+        identifier: INCOME_STATEMENT_EXPENSES
+      - name: CLINICAL_FTE_BUDGET
+        identifier: CLINICAL_FTE_BUDGET
+      - name: PRODUCTIVITY_TARGETS
+        identifier: PRODUCTIVITY_TARGETS
+      - name: PLANNING_SYSTEM_WEEKLY_BUDGETS_DATA_2025
+        identifier: PLANNING_SYSTEM_WEEKLY_BUDGETS_DATA_2025

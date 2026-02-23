@@ -1,0 +1,11 @@
+version: 2
+ 
+models:
+  - name: physician_groups_overview_vw
+    description: "Staging view for Definitive Healthcare phsician groups overview"
+  
+  - name: physician_groups_practice_locations_vw
+    description: "Staging view for Definitive Healthcare physician groups practice locations"
+  
+  - name: physicians_overview_vw
+    description: "Staging view for Definitive Healthcare physicians overview"

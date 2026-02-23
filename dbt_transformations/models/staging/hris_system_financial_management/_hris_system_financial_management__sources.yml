@@ -1,0 +1,27 @@
+sources:
+
+  - name: HRIS_SYSTEM_FINANCIAL_MANAGEMENT
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from hris_system_financial_management's Source
+
+    tables:
+      - name: JOURNAL_ENTRY_LINE_WORKTAG
+        identifier: JOURNAL_ENTRY_LINE_WORKTAG
+
+      - name: WORKTAG
+        identifier: WORKTAG
+
+      - name: JOURNAL_ENTRY
+        identifier: JOURNAL_ENTRY
+
+      - name: JOURNAL_ENTRY_LINE
+        identifier: JOURNAL_ENTRY_LINE
+
+      - name: LEDGER_ACCOUNT
+        identifier: LEDGER_ACCOUNT
+
+      - name: CURRENCY
+        identifier: CURRENCY
+
+      - name: JOURNAL_SOURCE
+        identifier: JOURNAL_SOURCE

@@ -1,0 +1,18 @@
+sources:
+
+  - name: HRIS_SYSTEM_HRIS_SYSTEM
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from hris_system_hris_system's Source
+
+    tables:
+      - name: HRIS_SYSTEM__ORGANIZATION_OVERVIEW
+        identifier: HRIS_SYSTEM__ORGANIZATION_OVERVIEW
+
+      - name: HRIS_SYSTEM__POSITION_OVERVIEW
+        identifier: HRIS_SYSTEM__POSITION_OVERVIEW
+
+      - name: HRIS_SYSTEM__EMPLOYEE_OVERVIEW
+        identifier: HRIS_SYSTEM__EMPLOYEE_OVERVIEW
+
+      - name: HRIS_SYSTEM__JOB_OVERVIEW
+        identifier: HRIS_SYSTEM__JOB_OVERVIEW

@@ -1,0 +1,27 @@
+models:
+    - name: new_patient_budget_vw
+      description: "Staging view for planning_system_budget.parquet"
+    - name: visit_budget_vw
+      description: "Staging view for planning_system_budget.parquet"
+    - name: unit_budget_vw
+      description: "Staging view for planning_system_budget.parquet"
+    - name: actuals_budget_vw
+      description: "Staging view for planning_system_budget.parquet"    
+    - name: level_map_vw
+      description: "Clinic/Level code to name map for planning_system_level_map.parquet"
+    - name: income_statement_vw
+      description: "Clinic/Level code to name map for income_statement_by_clinics.parquet and income_statement_by_clinics_expenses.parquet"
+    - name: clinical_fte_budget_vw
+      description: "Staging view for clinical_fte_budget.parquet"
+    - name: clinical_fte_budget_job_family_vw
+      description: "Staging view for clinical_fte_budget.parquet with job family"
+    - name: productivity_targets_vw
+      description: "Staging view for productivity_targets.parquet"
+    - name: weekly_budgets_vw
+      description: "Staging view for weekly_budgets.parquet"
+    - name: new_patient_budget_weekly_vw
+      description: "Staging view for wekly new patient budgets on planning_system_weekly_budgets.parquet"
+    - name: visit_budget_weekly_vw
+      description: "Staging view for weekly visit budgets on planning_system_weekly_budgets.parquet"
+    - name: unit_budget_weekly_vw
+      description: "Staging view for weekly unit budgets on planning_system_weekly_budgets.parquet"

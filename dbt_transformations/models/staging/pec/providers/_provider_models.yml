@@ -1,0 +1,5 @@
+models:
+  - name: provider
+    description: "Dynamic table for clinic information"
+  - name: clinic_complete_services
+    description: "table of complete services for clinic"

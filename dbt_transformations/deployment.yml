@@ -1,0 +1,106 @@
+jobs:
+# Give each job a unique name. The name will be displayed in the Fivetran dashboard once your jobs are imported.
+# Job names must be unique.
+ - name: run all models without refresh
+   schedule: 0 0 1 1 * # Jan 1st, yearly (we will disable in Fivetran and manually execute)
+   steps:
+     - name: run all models without refresh
+       command: dbt run --exclude "models/marts/warehouse/ehr_system" "models/staging/ehr_system" 
+
+ - name: run all models full refresh
+   schedule: 0 0 1 1 * # Jan 1st, yearly (we will disable in Fivetran and manually execute)
+   steps:
+     - name: run all models full refresh
+       command: dbt run --full-refresh --exclude "models/marts/warehouse/ehr_system" "models/staging/ehr_system" 
+
+ - name: run all tests
+   schedule: 0 0 * * *
+   steps:
+     - name: run all tests
+       command: dbt test
+
+#  - name: run ehr_system models
+#    schedule: 0 7 * * * # Should run every day -- 3:30am UTC converts to 6:30am (30 3 * * 1-5) EST (Temp change 3/28/2024 -- 0 7 * * * 10am est )
+#    steps: 
+#     - name: run ehr_system models
+#       command: dbt run --select "models/staging/ehr_system" "models/marts/warehouse/ehr_system"
+
+#  - name: run ehr_system models full refresh
+#    schedule: 0 7 * * * # Should run every day -- 3:30am UTC converts to 6:30am EST (Temp change 3/28/2024 -- 0 7 * * * 10am est )
+#    steps: 
+#     - name: run ehr_system models
+#       command: dbt run --select "models/staging/ehr_system" "models/marts/warehouse/ehr_system"  --full-refresh
+  
+#  - name: run presentation ehr_system models full refresh
+#    schedule: 0 7 * * * # Should run every day -- 3:30am UTC converts to 6:30am EST (Temp change 3/28/2024 -- 0 7 * * * 10am est )
+#    steps: 
+#     - name: run presentation ehr_system models full refresh
+#       command: dbt run --select "models/marts/presentation/ehr_system"  --full-refresh
+
+ - name: run hris_system
+   schedule: 0 3 * * *
+   steps:
+     - name: run all hris_system models
+       command: dbt run --select "hris_system"
+
+ - name: run calendar data full refresh 
+   schedule: 0 0 1 1 * # Jan 1st, yearly (A way to make sure our calendar data is updated)
+   steps:
+     - name: run calendar data full refresh
+       command: dbt run --full-refresh --select calendar_dim   
+  
+ - name: run public holiday data full refresh 
+   schedule: 0 0 1 1 * # Jan 1st, yearly (A way to make sure our calendar data is updated)
+   steps:
+     - name: run public holiday data full refresh
+       command: dbt run --full-refresh --select public_holiday_calendar
+  
+ - name: run telephony_system models 
+   schedule: 0 7 * * *
+   steps: 
+     - name: run telephony_system models
+       command: dbt run --select "models/staging/telephony_system" "models/marts/warehouse/telephony_system"
+ 
+ - name: run hris_system_hris_system models
+   schedule: 0 7 * * *
+   steps: 
+     - name: run hris_system_hris_system models
+       command: dbt run --select "models/staging/hris_system_hris_system" "models/marts/warehouse/hris_system_hris_system"
+
+#Temporarily use to refresh a model that's waiting for ehr_system to fix
+ - name: run ledger_charge_cpt_visit_detail full refresh 
+   schedule: 0 0 1 1 * # Jan 1st, yearly (A way to make sure our calendar data is updated)
+   steps:
+     - name: run ledger_charge_cpt_visit_detail full refresh 
+       command: dbt run --full-refresh --select ledger_charge_cpt_visit_detail
+
+ - name: run ledger_charge_visit_agg full refresh 
+   schedule: 0 0 1 1 * # Jan 1st, yearly (A way to make sure our calendar data is updated)
+   steps:
+     - name: run ledger_charge_visit_agg full refresh 
+       command: dbt run --full-refresh --select ledger_charge_visit_agg
+
+ - name: run appointment_visits full refresh
+   schedule: 0 0 1 1 * # Jan 1st, yearly (will be turned off after manual run)
+   steps: 
+     - name: run appointment_visits full refresh
+       command: dbt run --full-refresh --select appointment_visits
+
+ - name: run org_location_crosswalk full refresh 
+   schedule: 0 0 1 1 * # Jan 1st, yearly (A way to make sure our calendar data is updated)
+   steps:
+     - name: run org_location_crosswalk full refresh 
+       command: dbt run --full-refresh --select org_location_crosswalk
+
+ - name: run dummy_discharge_appts full refresh 
+   schedule: 0 0 1 1 * # Jan 1st, yearly (A way to make sure our calendar data is updated)
+   steps:
+     - name: run dummy_discharge_appts full refresh 
+       command: dbt run --full-refresh --select dummy_discharge_appts
+
+ - name: run case_data
+   schedule: 30 1 * * * # Every day at 4:30am
+   steps:
+     - name: run case_data
+       command: dbt run --full-refresh --select case_data
+       

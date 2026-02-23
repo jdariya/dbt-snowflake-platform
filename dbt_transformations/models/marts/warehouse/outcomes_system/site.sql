@@ -1,0 +1,42 @@
+{{ config(alias='OUTCOMES_SYSTEM_SITE') }}
+
+WITH transform_data AS (
+    SELECT  
+        ID,
+        ORGANIZATIONID,
+        EXTERNALID,
+        ALIAS,
+        NAME,
+        ADDRESS1,
+        ADDRESS2,
+        CITY,
+        STATE,
+        POSTALCODE,
+        COUNTRY,
+        PHONE,
+        CONTACTNAME,
+        EMAIL,
+        PRACID,
+        PTPNID,
+        REPLYEMAILADDRESS,
+        REPLYEMAILDISPLAY,
+        CUSTOMMESSAGE,
+        CUSTOMSUBJECT,
+        CUSTOMINTAKEMESSAGE,
+        CUSTOMINTAKESUBJECT,
+        CREATEDTIME,
+        ENABLED,
+        PATIENTAUTOEMAILSTATUS,
+        PRACTICETYPE,
+        PRACTICETYPEOTHER,
+        REID,
+        COUNTY,
+        PATIENTAUTOEMAILSTATUSREMINDERINTERVAL,
+        PATIENTAUTOEMAILSTATUSFIRSTREMINDERINTERVAL,
+        PATIENTREVIEWURL,
+        ALLOWLOCALPATIENTREVIEWS
+    FROM
+    {{ ref('site_vw') }}
+)
+
+SELECT * FROM transform_data

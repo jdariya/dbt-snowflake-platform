@@ -1,0 +1,73 @@
+WITH check_data_change AS (
+  SELECT
+    *,
+    ROW_NUMBER() OVER (PARTITION BY LEGAL_FIRST_NAME, EMAIL ORDER BY _FIVETRAN_SYNCED DESC) AS rn,
+  FROM {{ ref('wd_offer_accepted_inc') }}
+),
+recent_data AS (
+    SELECT
+        rd1._FIVETRAN_ID,
+        rd1.LEGAL_FIRST_NAME,
+        rd1.EMAIL ,
+        rd1.PROPOSED_START_DATE_FROM_OFFER AS current_offer_start_date,
+        rd2.PROPOSED_START_DATE_FROM_OFFER AS previous_offer_start_date
+    FROM
+        check_data_change  rd1
+    LEFT JOIN
+        check_data_change  rd2
+    ON
+        rd1.LEGAL_FIRST_NAME= rd2.LEGAL_FIRST_NAME
+        AND rd1.EMAIL = rd2.EMAIL
+        AND rd1.rn= rd2.rn + 1
+    WHERE
+        rd2.PROPOSED_START_DATE_FROM_OFFER IS NOT NULL
+        AND rd1.PROPOSED_START_DATE_FROM_OFFER != rd2.PROPOSED_START_DATE_FROM_OFFER
+),
+recent_data_status AS (
+        SELECT
+        rd1._FIVETRAN_ID,
+        rd1.LEGAL_FIRST_NAME,
+        rd1.EMAIL ,
+        rd1.CURRENT_LICENSURE_STATUS AS most_recent_licensure_status,
+        rd2.CURRENT_LICENSURE_STATUS AS previous_licensure_status
+    FROM
+        check_data_change  rd1
+    LEFT JOIN
+        check_data_change  rd2
+    ON
+        rd1.LEGAL_FIRST_NAME= rd2.LEGAL_FIRST_NAME
+        AND rd1.EMAIL = rd2.EMAIL
+        AND rd1.rn= rd2.rn + 1
+    WHERE
+        rd2.CURRENT_LICENSURE_STATUS IS NOT NULL
+        AND rd1.CURRENT_LICENSURE_STATUS != rd2.CURRENT_LICENSURE_STATUS
+)
+
+SELECT
+  cd._FIVETRAN_ID,
+  _FIVETRAN_SYNCED,
+  cd.EMAIL,
+  MULTI_STATE_CREDENTIALING_Y_N_ ,
+  PRIMARY_RECRUITER,
+  LEGAL_LAST_NAME,
+  PROPOSED_START_DATE_FROM_OFFER,
+  PRIMARY_LOCATION_STATE,
+  PRIMARY_LOCATION,
+  MANAGER,
+  PROPOSED_LICENSURE_STATUS_AT_HIRE,
+  JOB_REQUISITION,
+  PHONE,
+  CANDIDATE_STAGE,
+  PREFERRED_NAME,
+  CURRENT_LICENSURE_STATUS,
+  cd.LEGAL_FIRST_NAME,
+  JOB_PROFILE,
+  DATE_BACKGROUND_INITIATED,
+  _FIVETRAN_DELETED,
+  START_DATE_FROM_HIRE_EVENT_IF_APPLICABLE_ ,
+  LISTED_STATES_IF_APPLICABLE_ ,
+  CASE WHEN rs.previous_licensure_status IS NOT NULL THEN TRUE ELSE FALSE END AS IS_LICENSURE_STATUS_CHANGED,
+  CASE WHEN rd.previous_offer_start_date IS NOT NULL THEN TRUE ELSE FALSE END AS IS_PROPOSED_DATE_CHANGED
+FROM check_data_change cd
+left JOIN recent_data_status rs ON cd._FIVETRAN_ID = rs._FIVETRAN_ID
+left JOIN recent_data rd ON cd._FIVETRAN_ID = rd._FIVETRAN_ID

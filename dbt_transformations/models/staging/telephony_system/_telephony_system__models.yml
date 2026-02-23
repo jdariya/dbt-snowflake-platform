@@ -1,0 +1,195 @@
+models:
+    - name: rc_account_business_address_vw
+      description: "Staging view for account_business_address"
+
+    - name: rc_caller_blocking_setting_greeting_vw
+      description: "Staging view for caller_blocking_setting_greeting"
+
+    - name: rc_call_queue_member_vw
+      description: "Staging view for call_queue_member"
+
+    - name: rc_call_recording_extension_vw
+      description: "Staging view for call_recording_extension"
+
+    - name: rc_chat_member_vw
+      description: "Staging view for chat_member"
+
+    - name: rc_extension_device_model_add_on_vw
+      description: "Staging view for extension_device_model_add_on"
+
+    - name: rc_extension_device_phone_line_vw
+      description: "Staging view for extension_device_phone_line"
+
+    - name: rc_extension_grant_vw
+      description: "Staging view for extension_grant"
+
+    - name: rc_inbound_fax_notification_advanced_email_vw
+      description: "Staging view for inbound_fax_notification_advanced_email"
+
+    - name: rc_included_permission_vw
+      description: "Staging view for included_permission"
+
+    - name: rc_message_vw
+      description: "Staging view for message"
+
+    - name: rc_state_vw
+      description: "Staging view for state"
+
+    - name: rc_user_auth_profile_vw
+      description: "Staging view for user_auth_profile"
+
+    - name: rc_user_auth_profile_scope_vw
+      description: "Staging view for user_auth_profile_scope"
+
+    - name: rc_email_notification_sms_email_vw
+      description: "Staging view for email_notification_sms_email"
+
+    - name: rc_extension_device_model_feature_vw
+      description: "Staging view for extension_device_model_feature"
+
+    - name: rc_location_vw
+      description: "Staging view for location"
+
+    - name: rc_service_provider_config_vw
+      description: "Staging view for service_provider_config"
+
+    - name: rc_user_conference_setting_vw
+      description: "Staging view for user_conference_setting"
+
+    - name: rc_user_template_vw
+      description: "Staging view for user_template"
+
+    - name: rc_languages_vw
+      description: "Staging view for languages"
+
+    - name: rc_caller_blocking_setting_vw
+      description: "Staging view for caller_blocking_setting"
+
+    - name: rc_call_standard_greeting_vw
+      description: "Staging view for call_standard_greeting"
+
+    - name: rc_company_directory_phone_number_vw
+      description: "Staging view for company_directory_phone_number"
+
+    - name: rc_forwarding_number_vw
+      description: "Staging view for forwarding_number"
+
+    - name: rc_ivr_prompt_vw
+      description: "Staging view for ivr_prompt"
+
+    - name: rc_message_to_vw
+      description: "Staging view for message_to"
+
+    - name: rc_timezone_vw
+      description: "Staging view for timezone"
+
+    - name: rc_user_conference_setting_dial_in_phone_number_vw
+      description: "Staging view for user_conference_setting_dial_in_phone_number"
+
+    - name: rc_user_call_handling_rule_vw
+      description: "Staging view for user_call_handling_rule"
+
+    - name: rc_user_permission_vw
+      description: "Staging view for user_permission"
+
+    - name: rc_user_video_configuration_vw
+      description: "Staging view for user_video_configuration"
+
+    - name: rc_user_business_hour_range_vw
+      description: "Staging view for user_business_hour_range"
+
+    - name: rc_user_feature_vw
+      description: "Staging view for user_feature"
+
+    - name: rc_inbound_text_notification_advanced_email_vw
+      description: "Staging view for inbound_text_notification_advanced_email"
+
+    - name: rc_meeting_setting_vw
+      description: "Staging view for meeting_setting"
+
+    - name: rc_account_vw
+      description: "Staging view for account"
+
+    - name: rc_account_assigned_role_vw
+      description: "Staging view for account_assigned_role"
+
+    - name: rc_account_call_log_leg_vw
+      description: "Staging view for account_call_log_leg"
+
+    - name: rc_blocked_and_allowed_number_vw
+      description: "Staging view for blocked_and_allowed_number"
+
+    - name: rc_call_recording_setting_vw
+      description: "Staging view for call_recording_setting"
+
+    - name: rc_chat_vw
+      description: "Staging view for chat"
+
+    - name: rc_company_business_hour_range_vw
+      description: "Staging view for company_business_hour_range"
+
+    - name: rc_country_vw
+      description: "Staging view for country"
+
+    - name: rc_extension_vw
+      description: "Staging view for extension"
+
+    - name: rc_forwarding_number_feature_vw
+      description: "Staging view for forwarding_number_feature"
+
+    - name: rc_outbound_fax_notification_advanced_email_vw
+      description: "Staging view for outbound_fax_notification_advanced_email"
+
+    - name: rc_permission_category_vw
+      description: "Staging view for permission_category"
+
+    - name: rc_service_provider_config_authentication_scheme_vw
+      description: "Staging view for service_provider_config_authentication_scheme"
+
+    - name: rc_company_phone_number_vw
+      description: "Staging view for company_phone_number"
+
+    - name: rc_user_feature_param_vw
+      description: "Staging view for user_feature_param"
+
+    - name: rc_company_directory_vw
+      description: "Staging view for company_directory"
+
+    - name: rc_account_call_log_vw
+      description: "Staging view for account_call_log"
+
+    - name: rc_call_queue_vw
+      description: "Staging view for call_queue"
+
+    - name: rc_email_notification_email_vw
+      description: "Staging view for email_notification_email"
+
+    - name: rc_emergency_location_vw
+      description: "Staging view for emergency_location"
+
+    - name: rc_extension_device_vw
+      description: "Staging view for extension_device"
+
+    - name: rc_user_notification_setting_vw
+      description: "Staging view for user_notification_setting"
+
+    - name: rc_contact_vw
+      description: "Staging view for contact"
+
+    - name: rc_message_attachment_vw
+      description: "Staging view for message_attachment"
+
+    - name: rc_missed_call_notification_advanced_email_vw
+      description: "Staging view for missed_call_notification_advanced_email"
+
+    - name: rc_service_provider_config_schema_vw
+      description: "Staging view for service_provider_config_schema"
+
+    - name: rc_user_role_permission_vw
+      description: "Staging view for user_role_permission"
+
+    - name: rc_voicemail_notification_advanced_email_vw
+      description: "Staging view for voicemail_notification_advanced_email"
+
+    - name: rc_user_role_vw
+      description: "Staging view for user_role"

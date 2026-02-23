@@ -1,0 +1,69 @@
+sources:
+
+  - name: OUTCOMES_SYSTEM
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from Azure Blob Storage/OUTCOMES_SYSTEM/NetHealth
+
+    tables:
+      - name: BALLOT
+        identifier: BALLOT
+
+      - name: CHOICE
+        identifier: CHOICE
+
+      - name: CONDITION
+        identifier: CONDITION
+
+      - name: CONFIGDISCHARGERESPONSE
+        identifier: CONFIGDISCHARGERESPONSE
+
+      - name: DROPDOWN
+        identifier: DROPDOWN
+
+      - name: EPISODE
+        identifier: EPISODE
+
+      - name: EPISODERECIPE
+        identifier: EPISODERECIPE
+
+      - name: EPISODEUPDATE
+        identifier: EPISODEUPDATE
+
+      - name: NONPARTICIPATIONEPISODE
+        identifier: NONPARTICIPATIONEPISODE
+
+      - name: NONPARTICIPATIONREASON
+        identifier: NONPARTICIPATIONREASON
+
+      - name: PATIENT
+        identifier: PATIENT
+
+      - name: QUESTION
+        identifier: QUESTION
+
+      - name: RESPONSE
+        identifier: RESPONSE
+        
+      - name: RESPONSECHOICE
+        identifier: RESPONSECHOICE
+
+      - name: SITE
+        identifier: SITE
+
+      - name: SURGICALCODE
+        identifier: SURGICALCODE
+
+      - name: SURVEY
+        identifier: SURVEY
+
+      - name: SURVEYMETRIC
+        identifier: SURVEYMETRIC
+
+      - name: SURVEYPREDICTION
+        identifier: SURVEYPREDICTION
+
+      - name: THERAPIST
+        identifier: THERAPIST
+        
+      - name: VISIT
+        identifier: VISIT

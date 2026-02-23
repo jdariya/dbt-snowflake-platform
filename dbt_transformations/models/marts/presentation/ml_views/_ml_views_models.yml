@@ -1,0 +1,43 @@
+models:
+    - name: planning_system_budget_for_powerbi_vw
+      description: "View for planning_system_budget_for_powerbi dynamic table to support AI/ML playground"
+    - name: planning_system_budget_vw
+      description: "View for planning_system_budget dynamic table to support AI/ML playground"
+    - name: case_data_vw
+      description: "View for case_data dynamic table to support AI/ML playground"     
+    - name: case_detail_vw
+      description: "View for case_detail dynamic table to support AI/ML playground"
+    - name: cost_center_vw
+      description: "View for cost_center dynamic table to support AI/ML playground" 
+    - name: dummy_discharge_appts_vw
+      description: "View for dummy_discharge_appts dynamic table to support AI/ML playground"    
+    - name: ie_auth_block_vw
+      description: "View for ie_auth_block dynamic table to support AI/ML playground" 
+    - name: irfk_clinic_weekly_kept_visits_vw
+      description: "View for irpk_clinic_weekly_kept_visits dynamic table to support AI/ML playground" 
+    - name: irfk_total_weekly_kept_visits_vw
+      description: "View for irpk_total_weekly_kept_visits dynamic table to support AI/ML playground" 
+    - name: irpt_clinic_weekly_kept_visits_vw
+      description: "View for irpt_clinic_weekly_kept_visits dynamic table to support AI/ML playground" 
+    - name: irpt_total_weekly_kept_visits_vw
+      description: "View for irpt_total_weekly_kept_visits dynamic table to support AI/ML playground" 
+    - name: org_outcomes_system_episodes_vw
+      description: "View for org_outcomes_system_episodes dynamic table to support AI/ML playground" 
+    - name: kept_visits_master_data_vw
+      description: "View for kept_visits_master_data dynamic table to support AI/ML playground" 
+    - name: ledger_charge_visit_agg_vw
+      description: "View for ledger_charge_visit_agg dynamic table to support AI/ML playground" 
+    - name: ledger_charge_vw
+      description: "View for ledger_charge dynamic table to support AI/ML playground"   
+    - name: ledger_original_vw
+      description: "View for ledger_original dynamic table to support AI/ML playground" 
+    - name: ledger_rate_vw
+      description: "View for ledger_rate dynamic table to support AI/ML playground" 
+    - name: schedule_capacity_vw
+      description: "View for schedule_capacity dynamic table to support AI/ML playground"  
+    - name: scheduler_vw
+      description: "View for scheduler dynamic table to support AI/ML playground" 
+    - name: visit_insurance_vw
+      description: "View for visit_insurance dynamic table to support AI/ML playground" 
+    - name: schedule_ml_vw
+      description: "View for use with Snowflake ML as it relates to schedule"

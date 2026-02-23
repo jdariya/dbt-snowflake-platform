@@ -1,0 +1,43 @@
+models:
+    - name: ballot_vw
+      description: "Staging view for ballot.parquet"
+    - name: choice_vw
+      description: "Staging view for choice.parquet"
+    - name: condition_vw
+      description: "Staging view for condition.parquet"
+    - name: config_discharge_response_vw
+      description: "Staging view for configdischargeresponse.parquet"
+    - name: drop_down_vw
+      description: "Staging view for dropdown.parquet"
+    - name: episode_vw
+      description: "Staging view for episode.parquet"
+    - name: episode_recipe_vw
+      description: "Staging view for episoderecipe.parquet"
+    - name: episode_update_vw
+      description: "Staging view for episodeupdate.parquet"
+    - name: non_participation_episode_vw
+      description: "Staging view for nonparticipationepisode.parquet"
+    - name: non_participation_reason_vw
+      description: "Staging view for nonparticipationreason.parquet"
+    - name: patient_vw
+      description: "Staging view for patient.parquet"
+    - name: question_vw
+      description: "Staging view for question.parquet"
+    - name: response_vw
+      description: "Staging view for response.parquet"
+    - name: response_choice_vw
+      description: "Staging view for responsechoice.parquet"
+    - name: site_vw
+      description: "Staging view for site.parquet"
+    - name: surgical_code_vw
+      description: "Staging view for surgicalcode.parquet"
+    - name: survey_vw
+      description: "Staging view for survey.parquet"
+    - name: survey_metric_vw
+      description: "Staging view for surveymetric.parquet"
+    - name: survey_prediction_vw
+      description: "Staging view for surveyprediction.parquet"
+    - name: therapist_vw
+      description: "Staging view for therapist.parquet"
+    - name: visit_vw
+      description: "Staging view for visit.parquet"

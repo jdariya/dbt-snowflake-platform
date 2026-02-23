@@ -1,0 +1,1 @@
+{{create_incremental('EHR_SYSTEM', 'RTP_FT_APPOINTMENT_CANCEL', 'ID')}}

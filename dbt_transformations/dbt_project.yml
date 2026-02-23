@@ -1,0 +1,171 @@
+
+# Name your project! Project names should contain only lowercase characters
+# and underscores. A good package name should reflect your organization's
+# name or the intended use of these models
+name: 'dbt_transformations'
+version: '1.0.0'
+config-version: 2
+
+# This setting configures which "profile" dbt uses for this project.
+profile: 'dbt_transformations'
+
+# These configurations specify where dbt should look for different types of files.
+# The `model-paths` config, for example, states that models in this project can be
+# found in the "models/" directory. You probably won't need to change these!
+# sources:
+#   <resource-path>: 
+#     +enabled: true 
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+target-path: "target"
+
+clean-targets:         # directories to be removed by `dbt clean`
+  - "target"
+  - "dbt_packages"
+
+# Configuring models
+# Full documentation: https://docs.getdbt.com/docs/configuring-models
+
+# In this example config, we tell dbt to build all models in the example/
+# directory as views. These settings can be overridden in the individual model
+# files using the `{{ config(...) }}` macro.
+#models:
+#  dbt_transformations:
+#    # Config indicated by + and applies to all files under models/example/
+#    example:
+#      +materialized: view
+
+tests:
+  +store_failures: true
+  +schema: DBT_TESTS
+  
+
+vars:
+  'dbt_date:time_zone': 'America/New_York'
+  salesforce__user_role_enabled: false # Disable if you do not have the user_role table
+  salesforce__lead_enabled: false # Disable if you do not have the lead table
+  salesforce__event_enabled: true # Disable if you do not have the event table
+  salesforce__task_enabled: false # Disable if you do not have the task table
+  salesforce__opportunity_line_item_enabled: false # Disable if you do not have the opportunity_line_item table
+  salesforce__opportunit_enabled: false
+  salesforce__order_enabled: false # Disable if you do not have the order table
+  salesforce__product_2_enabled: false # Disable if you do not have the product_2 table
+  salesforce_database: LANDING
+  hris_system_database: LANDING
+  rerun_batches: "{{ env_var('DBT_RERUN_BATCH', 'NONE') }}" 
+
+models:
+  dbt_transformations:
+    staging:
+      +materialized: view
+      +database: "{{ env_var('DBT_ENV') }}"
+      +warehouse: "{{ env_var('DBT_WH') }}"
+      +schema: "{{ env_var('DBT_SCH_STG') }}"
+      planning_system:
+        +tags: "PLANNING_SYSTEM"
+      clinic_master:
+        +tags: "CLINIC_MASTER"
+      definitive_healthcare:
+        +tags: "DEFINITIVE_HEALTHCARE"
+      outcomes_system:
+        +tags: "OUTCOMES_SYSTEM"
+      esri:
+          +tags: "ESRI"
+      prompt:
+        +tags: "PROMPT_S3"
+      ehr_system:
+        +tags: "EHR_SYSTEM"
+      sophos:
+        +tags: "SOPHOS"
+      salesforce:
+        +tags: "SALESFORCE"
+      streamlit:
+        +tags: "STREAMLIT"
+      trilliant:
+          +tags: "TRILLIANT" 
+      google_ads:
+        +tags: "GOOGLE_ADS"
+      telephony_system:
+        +tags: "TELEPHONY_SYSTEM"
+      hris_system:
+        +tags: "HRIS_SYSTEM"
+      hris_system_hris_system:
+        +tags: "HRIS_SYSTEM_HRIS_SYSTEM"
+      hris_system_financial_management:
+        +tags: "HRIS_SYSTEM_FINANCIAL_MANAGEMENT"
+      name_location:
+        +tags: "NAME_LOCATION"   
+      nice:
+        +tags: "NICE"
+      hris_system_offer_accepted:
+        +tags: "HRIS_SYSTEM_OFFER_ACCEEPTED"
+      hris_system_reports:
+        +tags: "HRIS_SYSTEM_REPORTS"
+    marts:
+      +materialized: dynamic_table
+      +target_lag: '3 minutes'
+      +database: "{{ env_var('DBT_ENV') }}"
+      +snowflake_warehouse: "{{ env_var('DBT_WH') }}"
+      warehouse: 
+        +schema: "{{ env_var('DBT_SCH_WA') }}"  
+        planning_system:
+          +tags: "PLANNING_SYSTEM"
+        clinic_master:
+          +tags: "CLINIC_MASTER"
+        definitive_healthcare:
+          +tags: "DEFINITIVE_HEALTHCARE"
+        outcomes_system:
+          +tags: "OUTCOMES_SYSTEM"
+        esri:
+          +tags: "ESRI"
+        prompt:
+          +tags: "PROMPT"
+        ehr_system:
+          +tags: "EHR_SYSTEM" 
+        sophos:
+          +tags: "SOPHOS"
+        salesforce:
+          +tags: "SALESFORCE"
+        streamlit:
+          +tags: "STREAMLIT"
+        trilliant:
+          +tags: "TRILLIANT"  
+        google_ads:
+          +tags: "GOOGLE_ADS"
+        telephony_system:
+          +tags: "TELEPHONY_SYSTEM"
+          +materialized: table
+        hris_system:
+          +tags: "HRIS_SYSTEM"
+        hris_system_hris_system:
+          +tags: "HRIS_SYSTEM_HRIS_SYSTEM"
+          +materialized: table
+        hris_system_financial_management:
+          +tags: "HRIS_SYSTEM_FINANCIAL_MANAGEMENT"
+        hris_system_reports:
+          +tags: "HRIS_SYSTEM_REPORTS"
+        pec:
+          +tags: "PEC"
+      presentation:
+        +schema: "{{ env_var('DBT_SCH_PR') }}"
+        planning_system:
+          +tags: "PLANNING_SYSTEM"
+        ml_views:
+          +materialized: view
+
+
+  hris_system:
+    +database: "{{ env_var('DBT_ENV') }}"
+    +warehouse: "{{ env_var('DBT_WH') }}"
+    +schema: "HRIS_SYSTEM"
+    +materialized: table
+    +tags: "HRIS_SYSTEM"
+    intermediate:
+      +materialized: ephemeral
+    staging:
+      +materialized: view
+      +schema: "HRIS_SYSTEM"

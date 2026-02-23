@@ -1,0 +1,1 @@
+{{create_incremental('EHR_SYSTEM', 'RTP_FT_END_OF_DAY', 'GUID')}}

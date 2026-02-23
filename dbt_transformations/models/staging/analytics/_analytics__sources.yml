@@ -1,0 +1,11 @@
+sources:
+
+  - name: ANALYTICS
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Analytics foldder for dimension or analytics enrichment tables that are not healthcare data
+
+    tables:
+      - name: CBSA_TO_CENSUS_TRACT_MAPPING
+        identifier: CBSA_TO_CENSUS_TRACT_MAPPING
+      - name: CENSUS_MAPPING_LOOKUP
+        identifier: CENSUS_MAPPING_LOOKUP

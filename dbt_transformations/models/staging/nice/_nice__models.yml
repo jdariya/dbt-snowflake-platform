@@ -1,0 +1,57 @@
+models:
+    - name: nice_agent_vw
+      description: "Staging view for NICE agent"
+
+    - name: nice_agent_performance_vw
+      description: "Staging view for NICE agent performance"
+
+    - name: nice_agent_skill_vw
+      description: "Staging view for NICE agent skill"
+
+    - name: nice_campaign_vw
+      description: "Staging view for NICE campaign"
+
+    - name: nice_contact_vw
+      description: "Staging view for NICE contact"
+
+    - name: nice_contact_tag_vw
+      description: "Staging view for NICE contact tag"
+
+    - name: nice_disposition_vw
+      description: "Staging view for NICE disposition"
+
+    - name: nice_interaction_history_vw
+      description: "Staging view for NICE interaction history"
+
+    - name: nice_skill_vw
+      description: "Staging view for NICE skill"
+
+    - name: nice_skill_call_data_vw
+      description: "Staging view for NICE skill call data"
+
+    - name: nice_skill_disposition_vw
+      description: "Staging view for NICE skill disposition"
+
+    - name: nice_skill_summary_vw
+      description: "Staging view for NICE skill summary"
+
+    - name: nice_sla_summary_vw
+      description: "Staging view for NICE sla summary"
+
+    - name: nice_state_history_vw
+      description: "Staging view for NICE state history"
+
+    - name: nice_team_vw
+      description: "Staging view for NICE team"
+
+    - name: nice_wfm_data_adherence_vw
+      description: "Staging view for NICE wfm data adherence"
+
+    - name: nice_wfm_data_contact_vw
+      description: "Staging view for NICE wfm data contact"
+
+    - name: nice_wfm_data_performance_vw
+      description: "Staging view for NICE wfm data performance"
+
+    - name: nice_wfm_data_scorecard_vw
+      description: "Staging view for NICE wfm data scorecard"

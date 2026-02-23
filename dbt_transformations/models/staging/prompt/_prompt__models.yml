@@ -1,0 +1,207 @@
+models:
+    - name: bridge_other_contact_condensed
+      description: "Staging view for bridge_other_contact"
+    
+    - name: bridge_patient_alert_triggers_condensed
+      description: "Staging view for bridge_patient_alert_triggers"
+    
+    - name: bridge_tags_condensed
+      description: "Staging view for bridge_tags"
+    
+    - name: bridge_task_assignees_condensed
+      description: "Staging view for bridge_task_assignees"
+    
+    - name: bridge_task_followers_condensed
+      description: "Staging view for bridge_task_followers"
+
+    - name: dim_adjustment_reasons_condensed
+      description: "Staging view for dim_adjustment_reasons"
+
+    - name: dim_aging_bucket_condensed
+      description: "Staging view for dim_aging_bucket"
+
+    - name: dim_auth_detail_condensed
+      description: "Staging view for dim_auth_detail"
+
+    - name: dim_bodypart_condensed
+      description: "Staging view for dim_bodypart"
+
+    - name: dim_calendar_condensed
+      description: "Staging view for dim_calendar"
+
+    - name: dim_case_status_condensed
+      description: "Staging view for dim_case_status"
+
+    - name: dim_cpt_code_details_condensed
+      description: "Staging view for dim_cpt_code_details"
+
+    - name: dim_diagnosis_condensed
+      description: "Staging view for dim_diagnosis"
+
+    - name: dim_discharge_reason_condensed
+      description: "Staging view for dim_discharge_reason"
+
+    - name: dim_facility_condensed
+      description: "Staging view for dim_facility"
+
+    - name: dim_guarantors_condensed
+      description: "Staging view for dim_guarantors"
+
+    - name: dim_insurance_detail_condensed
+      description: "Staging view for dim_insurance_detail"
+
+    - name: dim_other_contact_condensed
+      description: "Staging view for dim_other_contact"
+
+    - name: dim_patient_alert_triggers_condensed
+      description: "Staging view for dim_patient_alert_triggers"
+    
+    - name: dim_patient_alert_triggers_group_condensed
+      description: "Staging view for dim_patient_alert_triggers_group"
+
+    - name: dim_patient_insurance_condensed
+      description: "Staging view for dim_patient_insurance"
+
+    - name: dim_patients_condensed
+      description: "Staging view for dim_patients"
+
+    - name: dim_payers_condensed
+      description: "Staging view for dim_payers"
+
+    - name: dim_place_of_service_condensed
+      description: "Staging view for dim_place_of_service"
+
+    - name: dim_provider_condensed
+      description: "Staging view for dim_provider"
+
+    - name: dim_referral_source_condensed
+      description: "Staging view for dim_referral_source"
+
+    - name: dim_referring_provider_condensed
+      description: "Staging view for dim_referring_provider"
+
+    - name: dim_related_cause_condensed
+      description: "Staging view for dim_related_cause"
+
+    - name: dim_remark_codes_condensed
+      description: "Staging view for dim_remark_codes"
+
+    - name: dim_remittance_claim_status_codes_condensed
+      description: "Staging view for remittance_claim_status_codes"
+
+    - name: dim_tags_condensed
+      description: "Staging view for dim_tags"
+    
+    - name: dim_tag_group_condensed
+      description: "Staging view for dim_tag_group"
+
+    - name: dim_user_condensed
+      description: "Staging view for user"
+
+    - name: dim_visit_source_condensed
+      description: "Staging view for visit_source"
+
+    - name: dim_visit_type_condensed
+      description: "Staging view for visit_type"
+    
+    - name: fact_ar_details_condensed
+      description: "Staging view for fact_ar_details"
+    
+    - name: fact_auth_detail_events_condensed
+      description: "Staging view for fact_auth_detail_events"
+
+    - name: fact_blocked_cpt_code_rules_condensed
+      description: "Staging view for blocked_cpt_code_rules"
+
+    - name: fact_capacity_condensed
+      description: "Staging view for capacity"
+
+    - name: fact_case_condensed
+      description: "Staging view for case"
+    
+    - name: fact_case_custom_input_detail_condensed
+      description: "Staging view for fact_case_custom_input_detail"
+    
+    - name: fact_cash_allocation_details_condensed
+      description: "Staging view for fact_cash_allocation_details"
+    
+    - name: fact_claim_condensed
+      description: "Staging view for fact_claim"
+    
+    - name: fact_closed_period_reporting_details_condensed
+      description: "Staging view for fact_closed_period_reporting_details"
+    
+    - name: fact_code_utilization_condensed
+      description: "Staging view for fact_code_utilization"
+
+    - name: fact_daily_case_status_snapshot_condensed
+      description: "Staging view for daily_case_status_snapshot"
+    
+    - name: fact_daily_plan_of_care_compliance_snapshot_condensed
+      description: "Staging view for fact_daily_plan_of_care_compliance_snapshot"
+    
+    - name: fact_deleted_visit_details_condensed
+      description: "Staging view for fact_deleted_visit_details"
+    
+    - name: fact_document_details_condensed
+      description: "Staging view for fact_document_details"
+    
+    - name: fact_flr_surveys_condensed
+      description: "Staging view for fact_flr_surveys"
+
+    - name: fact_individual_charges_condensed
+      description: "Staging view for fact_individual_charges"
+    
+    - name: fact_insurance_collections_condensed
+      description: "Staging view for fact_insurance_collections"
+    
+    - name: fact_notes_comments_condensed
+      description: "Staging view for fact_notes_comments"
+    
+    - name: fact_online_reviews_condensed
+      description: "Staging view for fact_online_reviews"
+    
+    - name: fact_online_scheduling_condensed
+      description: "Staging view for fact_online_scheduling"
+    
+    - name: fact_patient_alerts_condensed
+      description: "Staging view for fact_patient_alerts"
+    
+    - name: fact_patient_applied_amounts_condensed
+      description: "Staging view for fact_patient_applied_amounts"
+    
+    - name: fact_patient_collections_condensed
+      description: "Staging view for fact_patient_collections"
+    
+    - name: fact_patient_credits_condensed
+      description: "Staging view for fact_patient_credits"
+
+    - name: fact_patient_medicare_details_condensed
+      description: "Staging view for patient_medicare_details"
+    
+    - name: fact_patient_statement_generation_events_condensed
+      description: "Staging view for fact_patient_statement_generation_events"
+    
+    - name: fact_rejections_failed_edit_details_condensed
+      description: "Staging view for fact_rejections_failed_edit_details"
+    
+    - name: fact_remittance_claim_adjustments_condensed
+      description: "Staging view for fact_remittance_claim_adjustments"
+    
+    - name: fact_revenue_by_cpt_codes_condensed
+      description: "Staging view for fact_revenue_by_cpt_codes"
+    
+    - name: fact_survey_condensed
+      description: "Staging view for fact_survey"
+    
+    - name: fact_survey_facility_summary_condensed
+      description: "Staging view for fact_survey_facility_summary"
+    
+    - name: fact_survey_provider_summary_condensed
+      description: "Staging view for fact_survey_provider_summary"
+    
+    - name: fact_task_management_details_condensed
+      description: "Staging view for fact_task_management_details"
+
+    - name: fact_visit_condensed
+      description: "Staging view for visit"

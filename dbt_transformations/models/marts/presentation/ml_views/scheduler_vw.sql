@@ -1,0 +1,4 @@
+SELECT
+*
+FROM
+{{ ref('scheduler')}}

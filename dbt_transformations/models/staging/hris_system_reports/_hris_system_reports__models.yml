@@ -1,0 +1,13 @@
+models:
+    - name: wdap_fte_to_use_vw
+      description: "Staging table for wdap_fte_to_use hris_system report"
+    - name: future_starts_vw
+      description: "Staging table for future_starts hris_system report"
+    - name: positions_open_job_requisitions_vw
+      description: "Staging table for positions_open_job_requisitions hris_system report"
+    - name: upcoming_active_agency_travelers_vw
+      description: "Staging table for upcoming_active_agency_travelers hris_system report"
+    - name: completed_job_changes_vw
+      description: "Staging table for completed_job_changes hris_system report"
+    - name: hrbp_terminations_vw
+      description: "Staging table for hrbp_terminations hris_system report"

@@ -1,0 +1,10 @@
+sources:
+
+  - name: HRIS_SYSTEM_OFFER_ACCEPTED
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from work offer accepted's Source
+
+    tables:
+      - name: OFFER_ACCEPTED
+        identifier: OFFER_ACCEPTED
+

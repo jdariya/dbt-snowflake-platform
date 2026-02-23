@@ -1,0 +1,15 @@
+{{config(materialized='table')}}
+SELECT 
+    USER_ID,
+    USER_FIRST_NAME,
+    USER_LAST_NAME,
+    USER_CREATION_TIMESTAMP,
+    USER_DELETION_TIMESTAMP,
+    USER_KEY,
+    HAS_ADMIN_ROLE,
+    HAS_BILLING_ROLE,
+    HAS_CLINICAL_ROLE,
+    HAS_EXEC_ROLE,
+    TABLE_RUN_TIMESTAMP,
+    USER_KEY AS ID
+FROM {{ ref('dim_user_condensed') }}

@@ -1,0 +1,15 @@
+{{ config(materialized='table') }}
+SELECT
+    FACILITY_ID,
+    FACILITY_NAME,
+    FACILITY_NICKNAME,
+    FACILITY_STATE,
+    NATIONAL_PROVIDER_ID,
+    TAX_ID,
+    FACILITY_POSTAL_CODE,
+    PATIENT_FACING_NAME,
+    IS_INACTIVE,
+    FACILITY_CITY,
+    FACILITY_KEY,
+    FACILITY_KEY AS ID
+FROM {{ ref('dim_facility_condensed') }}

@@ -1,0 +1,9 @@
+sources:
+
+  - name: CLINIC_MASTER
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from Clinic Master's Source
+
+    tables:
+      - name: MASTER_COST_LIST_COST_NUMBERS
+        identifier: MASTER_COST_LIST_COST_NUMBERS

@@ -1,0 +1,12 @@
+sources:
+
+  - name: SOPHOS
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from Sophos
+
+    tables:
+      - name: SOPHOS_TRAINING
+        identifier: SOPHOS_TRAINING
+
+      - name: PHISHING_TRAINING
+        identifier: PHISHING_TRAINING

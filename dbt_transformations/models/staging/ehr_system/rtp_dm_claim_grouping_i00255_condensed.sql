@@ -1,0 +1,1 @@
+{{create_incremental('EHR_SYSTEM', 'RTP_DM_CLAIM_GROUPING_I00255', 'ID')}}

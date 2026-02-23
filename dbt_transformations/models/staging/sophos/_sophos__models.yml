@@ -1,0 +1,6 @@
+models:
+    - name: sp_sophos_training_vw
+      description: "Staging view for sophos_training"
+    
+    - name: sp_phishing_training_vw
+      description: "Staging view for phishing_training"

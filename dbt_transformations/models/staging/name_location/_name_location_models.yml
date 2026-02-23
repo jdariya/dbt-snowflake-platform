@@ -1,0 +1,9 @@
+models:
+    - name: office_name_inactive_location_data_vw
+      description: "Staging view for OFFICIAL_NAME_LOCATION_LISTING_INACTIVE_LOCATION_DATA"
+
+    - name: office_name_active_location_data_vw
+      description: "Staging view for OFFICIAL_NAME_LOCATION_LISTING_ACTIVE_LOCATION_DATA"
+
+    - name: office_name_all_location_data_vw
+      description: "Staging view for OFFICIAL_NAME_LOCATION_LISTING_ALL_LOCATION_DATA"

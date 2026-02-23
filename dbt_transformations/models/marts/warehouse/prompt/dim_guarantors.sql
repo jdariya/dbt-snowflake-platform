@@ -1,0 +1,22 @@
+{{ config(materialized='table') }}
+
+SELECT
+    GUARANTOR_ID,
+    PATIENT_ID,
+    FIRST_NAME,
+    LAST_NAME,
+    ADDRESS_STREET_1,
+    ADDRESS_STREET_2, 
+    CITY,
+    STATE_OR_PROVINCE,
+    POSTAL_CODE,
+    MOBILE_PHONE,           --
+    HOME_PHONE,
+    RELATIONSHIP,
+    COUNTRY_CODE,
+    CREATED_TIMESTAMP,
+    DELETED_TIMESTAMP,
+    GUARANTOR_KEY,
+    TABLE_RUN_TIMESTAMP,
+    GUARANTOR_KEY AS ID
+FROM {{ ref('dim_guarantors_condensed') }}

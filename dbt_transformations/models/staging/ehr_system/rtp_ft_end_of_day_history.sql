@@ -1,0 +1,1 @@
+{{create_history_table('EHR_SYSTEM', 'RTP_FT_END_OF_DAY', 'GUID')}}

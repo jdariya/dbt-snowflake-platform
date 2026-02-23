@@ -1,0 +1,12 @@
+{{config(materialized='table')}}
+SELECT 
+    ID,
+    CAST(CODE AS VARCHAR(5)) AS CODE,
+    CAST(NAME AS VARCHAR(60)) AS NAME,
+    CAST(ADDRESS_1 AS VARCHAR(60)) AS ADDRESS_1,
+    CAST(ADDRESS_2 AS VARCHAR(60)) AS ADDRESS_2,
+    CAST(CITY AS VARCHAR(35)) AS CITY,
+    CAST(STATE_CODE AS VARCHAR(2)) AS STATE_CODE,
+    CAST(ZIP AS VARCHAR(10)) AS ZIP
+FROM {{ref('rtp_dm_referral_group_condensed')}}
+WHERE op IN ('i', 'u')

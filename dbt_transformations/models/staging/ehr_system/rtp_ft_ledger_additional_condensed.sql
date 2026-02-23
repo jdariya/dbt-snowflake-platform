@@ -1,0 +1,1 @@
+{{create_incremental('EHR_SYSTEM', 'RTP_FT_LEDGER_ADDITIONAL', 'ID')}}

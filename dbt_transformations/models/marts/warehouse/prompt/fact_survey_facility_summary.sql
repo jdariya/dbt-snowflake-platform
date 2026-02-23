@@ -1,0 +1,9 @@
+{{config(materialized='table')}}
+SELECT 
+    AVG_CLINIC_NPS_SCORE,
+	TABLE_RUN_TIMESTAMP,
+	FACT_SURVEY_FACILITY_SUMMARY_KEY,
+	SURVEY_RESPONDED_DATE,
+	FACILITY_KEY,
+    FACT_SURVEY_FACILITY_SUMMARY_KEY AS ID
+FROM {{ ref('fact_survey_facility_summary_condensed') }}

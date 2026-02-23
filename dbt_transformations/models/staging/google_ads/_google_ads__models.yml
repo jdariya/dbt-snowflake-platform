@@ -1,0 +1,21 @@
+models:
+    - name: ga_campaign_history_vw
+      description: "Staging view for campaign_history"
+
+    - name: ga_label_vw
+      description: "Staging view for label"
+
+    - name: ga_lead_form_submission_data_vw
+      description: "Staging view for lead_form_submission_data"
+
+    - name: ga_local_services_lead_vw
+      description: "Staging view for local_services_lead"
+
+    - name: ga_local_services_lead_conversations_vw
+      description: "Staging view for local_services_lead_conversations"
+
+    - name: ga_campaign_label_history_vw
+      description: "Staging view for campaign_label_history"
+
+    - name: ga_campaign_stats_vw
+      description: "Staging view for campaign_stats"

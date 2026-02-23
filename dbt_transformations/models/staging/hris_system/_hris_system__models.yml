@@ -1,0 +1,210 @@
+models:
+    - name: wd_absence_input_vw
+      description: "Staging view for absence_input"
+
+    - name: wd_communication_usage_vw
+      description: "Staging view for communication_usage"
+
+    - name: wd_job_classification_vw
+      description: "Staging view for job_classification"
+
+    - name: wd_job_family_group_vw
+      description: "Staging view for job_family_group"
+
+    - name: wd_job_profile_classification_vw
+      description: "Staging view for job_profile_classification"
+
+    - name: wd_job_profile_pay_rate_vw
+      description: "Staging view for job_profile_pay_rate"
+
+    - name: wd_job_profile_restriction_job_family_vw
+      description: "Staging view for job_profile_restriction_job_family"
+
+    - name: wd_job_requisition_additional_location_vw
+      description: "Staging view for job_requisition_additional_location"
+
+    - name: wd_time_off_plan_balance_position_vw
+      description: "Staging view for time_off_plan_balance_position"
+
+    - name: wd_worker_position_compensation_history_vw
+      description: "Staging view for worker_position_compensation_history"
+
+    - name: wd_worker_position_manager_vw
+      description: "Staging view for worker_position_manager"
+
+    - name: wd_job_profile_worker_compensation_vw
+      description: "Staging view for job_profile_worker_compensation"
+
+    - name: wd_position_location_vw
+      description: "Staging view for position_location"
+
+    - name: wd_worker_position_vw
+      description: "Staging view for worker_position"
+
+    - name: wd_worker_secondary_termination_reason_vw
+      description: "Staging view for worker_secondary_termination_reason"
+
+    - name: wd_person_contact_email_address_vw
+      description: "Staging view for person_contact_email_address"
+
+    - name: wd_address_vw
+      description: "Staging view for address"
+
+    - name: wd_job_classification_group_vw
+      description: "Staging view for job_classification_group"
+
+    - name: wd_job_family_job_profile_vw
+      description: "Staging view for job_family_job_profile"
+
+    - name: wd_job_profile_compensation_grade_profile_vw
+      description: "Staging view for job_profile_compensation_grade_profile"
+
+    - name: wd_job_profile_exempt_vw
+      description: "Staging view for job_profile_exempt"
+
+    - name: wd_organization_role_worker_vw
+      description: "Staging view for organization_role_worker"
+
+    - name: wd_personal_information_history_vw
+      description: "Staging view for personal_information_history"
+
+    - name: wd_worker_position_job_classification_vw
+      description: "Staging view for worker_position_job_classification"
+
+    - name: wd_job_family_job_family_group_vw
+      description: "Staging view for job_family_job_family_group"
+
+    - name: wd_organization_hierarchy_detail_vw
+      description: "Staging view for organization_hierarchy_detail"
+
+    - name: wd_organization_role_vw
+      description: "Staging view for organization_role"
+
+    - name: wd_worker_event_vw
+      description: "Staging view for worker_event"
+
+    - name: wd_worker_position_compensation_vw
+      description: "Staging view for worker_position_compensation"
+
+    - name: wd_worker_position_end_employment_reason_vw
+      description: "Staging view for worker_position_end_employment_reason"
+
+    - name: wd_worker_position_job_classification_history_vw
+      description: "Staging view for worker_position_job_classification_history"
+
+    - name: wd_position_worker_type_restriction_vw
+      description: "Staging view for position_worker_type_restriction"
+
+    - name: wd_worker_position_organization_history_vw
+      description: "Staging view for worker_position_organization_history"
+
+    - name: wd_worker_position_history_vw
+      description: "Staging view for worker_position_history"
+
+    - name: wd_address_line_vw
+      description: "Staging view for address_line"
+
+    - name: wd_address_subregion_vw
+      description: "Staging view for address_subregion"
+
+    - name: wd_compensation_matrix_vw
+      description: "Staging view for compensation_matrix"
+
+    - name: wd_compensation_matrix_percent_vw
+      description: "Staging view for compensation_matrix_percent"
+
+    - name: wd_job_family_vw
+      description: "Staging view for job_family"
+
+    - name: wd_job_profile_restrict_to_country_vw
+      description: "Staging view for job_profile_restrict_to_country"
+
+    - name: wd_job_requisition_vw
+      description: "Staging view for job_requisition"
+
+    - name: wd_organization_vw
+      description: "Staging view for organization"
+
+    - name: wd_override_balance_vw
+      description: "Staging view for override_balance"
+
+    - name: wd_person_contact_phone_vw
+      description: "Staging view for person_contact_phone"
+
+    - name: wd_person_contact_web_address_vw
+      description: "Staging view for person_contact_web_address"
+
+    - name: wd_personal_information_ethnicity_vw
+      description: "Staging view for personal_information_ethnicity"
+
+    - name: wd_person_name_vw
+      description: "Staging view for person_name"
+
+    - name: wd_position_job_family_vw
+      description: "Staging view for position_job_family"
+
+    - name: wd_position_job_profile_vw
+      description: "Staging view for position_job_profile"
+
+    - name: wd_position_vw
+      description: "Staging view for position"
+
+    - name: wd_person_identity_document_vw
+      description: "Staging view for person_identity_document"
+
+    - name: wd_worker_history_vw
+      description: "Staging view for worker_history"
+
+    - name: wd_worker_position_organization_vw
+      description: "Staging view for worker_position_organization"
+
+    - name: wd_job_profile_vw
+      description: "Staging view for job_profile"
+
+    - name: wd_military_service_vw
+      description: "Staging view for military_service"
+
+    - name: wd_organization_leader_vw
+      description: "Staging view for organization_leader"
+
+    - name: wd_personal_information_vw
+      description: "Staging view for personal_information"
+
+    - name: wd_scorecard_goal_vw
+      description: "Staging view for scorecard_goal"
+
+    - name: wd_worker_leave_status_vw
+      description: "Staging view for worker_leave_status"
+
+    - name: wd_organization_assignment_vw
+      description: "Staging view for organization_assignment"
+
+    - name: wd_person_disability_vw
+      description: "Staging view for person_disability"
+
+    - name: wd_scorecard_vw
+      description: "Staging view for scorecard"
+
+    - name: wd_time_off_plan_balance_vw
+      description: "Staging view for time_off_plan_balance"
+
+    - name: wd_worker_vw
+      description: "Staging view for worker"
+
+    - name: wd_position_organization_vw
+      description: "Staging view for position_organization"
+
+    - name: wd_calculated_time_block_vw
+      description: "Staging view for  wd_calculated_time_block"
+
+    - name: wd_payroll_vw
+      description: "Staging view for wd_payroll"
+
+    - name: wd_payroll_line_vw
+      description: "Staging view for wd_payroll_line"
+
+    - name: wd_payroll_line_related_calculation_vw
+      description: "Staging view for wd_payroll_line_related_calculation"
+
+    - name: wd_payroll_line_pay_component_vw
+      description: "Staging view for wd_payroll_line_pay_component"

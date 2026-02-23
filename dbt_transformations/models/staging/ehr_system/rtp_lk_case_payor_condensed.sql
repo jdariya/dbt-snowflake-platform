@@ -1,0 +1,1 @@
+{{create_incremental('EHR_SYSTEM', 'RTP_LK_CASE_PAYOR', 'CASE_GUID')}}

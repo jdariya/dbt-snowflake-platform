@@ -1,0 +1,211 @@
+sources:
+  - name: PROMPT_S3
+    database: "{{ env_var('DBT_SOURCE_DATABASE') }}"
+    description: Data from prompt's source
+    tables:
+      - name: BRIDGE_OTHER_CONTACT
+        identifier: BRIDGE_OTHER_CONTACT
+      
+      - name: BRIDGE_PATIENT_ALERT_TRIGGERS
+        identifier: BRIDGE_PATIENT_ALERT_TRIGGERS
+      
+      - name: BRIDGE_TAGS
+        identifier: BRIDGE_TAGS
+      
+      - name: BRIDGE_TASK_ASSIGNEES
+        identifier: BRIDGE_TASK_ASSIGNEES
+      
+      - name: BRIDGE_TASK_FOLLOWERS
+        identifier: BRIDGE_TASK_FOLLOWERS
+
+      - name: DIM_ADJUSTMENT_REASONS
+        identifier: DIM_ADJUSTMENT_REASONS
+
+      - name: DIM_AGING_BUCKET
+        identifier: DIM_AGING_BUCKET
+
+      - name: DIM_AUTH_DETAIL
+        identifier: DIM_AUTH_DETAIL
+
+      - name: DIM_BODYPART
+        identifier: DIM_BODYPART
+
+      - name: DIM_CALENDAR
+        identifier: DIM_CALENDAR
+
+      - name: DIM_CASE_STATUS
+        identifier: DIM_CASE_STATUS
+
+      - name: DIM_CPT_CODE_DETAILS
+        identifier: DIM_CPT_CODE_DETAILS
+
+      - name: DIM_DIAGNOSIS
+        identifier: DIM_DIAGNOSIS
+
+      - name: DIM_DISCHARGE_REASON
+        identifier: DIM_DISCHARGE_REASON
+
+      - name: DIM_FACILITY
+        identifier: DIM_FACILITY
+
+      - name: DIM_GUARANTORS
+        identifier: DIM_GUARANTORS
+
+      - name: DIM_INSURANCE_DETAIL
+        identifier: DIM_INSURANCE_DETAIL
+
+      - name: DIM_OTHER_CONTACT
+        identifier: DIM_OTHER_CONTACT
+
+      - name: DIM_PATIENT_ALERT_TRIGGERS
+        identifier: DIM_PATIENT_ALERT_TRIGGERS
+      
+      - name: DIM_PATIENT_ALERT_TRIGGERS_GROUP
+        identifier: DIM_PATIENT_ALERT_TRIGGERS_GROUP
+
+      - name: DIM_PATIENT_INSURANCE
+        identifier: DIM_PATIENT_INSURANCE
+
+      - name: DIM_PATIENTS
+        identifier: DIM_PATIENTS
+
+      - name: DIM_PAYERS
+        identifier: DIM_PAYERS
+
+      - name: DIM_PLACE_OF_SERVICE
+        identifier: DIM_PLACE_OF_SERVICE
+
+      - name: DIM_PROVIDER
+        identifier: DIM_PROVIDER
+
+      - name: DIM_REFERRAL_SOURCE
+        identifier: DIM_REFERRAL_SOURCE
+
+      - name: DIM_REFERRING_PROVIDER
+        identifier: DIM_REFERRING_PROVIDER
+
+      - name: DIM_RELATED_CAUSE
+        identifier: DIM_RELATED_CAUSE
+
+      - name: DIM_REMARK_CODES
+        identifier: DIM_REMARK_CODES
+
+      - name: DIM_REMITTANCE_CLAIM_STATUS_CODES
+        identifier: DIM_REMITTANCE_CLAIM_STATUS_CODES
+
+      - name: DIM_TAGS
+        identifier: DIM_TAGS
+      
+      - name: DIM_TAG_GROUP
+        identifier: DIM_TAG_GROUP
+
+      - name: DIM_USER
+        identifier: DIM_USER
+
+      - name: DIM_VISIT_SOURCE
+        identifier: DIM_VISIT_SOURCE
+
+      - name: DIM_VISIT_TYPE
+        identifier: DIM_VISIT_TYPE
+      
+      - name: FACT_AR_DETAILS
+        identifier: FACT_AR_DETAILS
+      
+      - name: FACT_AUTH_DETAIL_EVENTS
+        identifier: FACT_AUTH_DETAIL_EVENTS
+
+      - name: FACT_BLOCKED_CPT_CODE_RULES
+        identifier: FACT_BLOCKED_CPT_CODE_RULES
+
+      - name: FACT_CAPACITY
+        identifier: FACT_CAPACITY
+
+      - name: FACT_CASE
+        identifier: FACT_CASE
+      
+      - name: FACT_CASE_CUSTOM_INPUT_DETAILS
+        identifier: FACT_CASE_CUSTOM_INPUT_DETAILS
+      
+      - name: FACT_CASH_ALLOCATION_DETAILS
+        identifier: FACT_CASH_ALLOCATION_DETAILS
+      
+      - name: FACT_CLAIM
+        identifier: FACT_CLAIM
+      
+      - name: FACT_CLOSED_PERIOD_REPORTING_DETAILS
+        identifier: FACT_CLOSED_PERIOD_REPORTING_DETAILS
+      
+      - name: FACT_CODE_UTILIZATION
+        identifier: FACT_CODE_UTILIZATION
+
+      - name: FACT_DAILY_CASE_STATUS_SNAPSHOT
+        identifier: FACT_DAILY_CASE_STATUS_SNAPSHOT
+      
+      - name: FACT_DAILY_PLAN_OF_CARE_COMPLIANCE_SNAPSHOT
+        identifier: FACT_DAILY_PLAN_OF_CARE_COMPLIANCE_SNAPSHOT
+      
+      - name: FACT_DELETED_VISIT_DETAILS
+        identifier: FACT_DELETED_VISIT_DETAILS
+      
+      - name: FACT_DOCUMENT_DETAILS
+        identifier: FACT_DOCUMENT_DETAILS
+      
+      - name: FACT_FLR_SURVEYS
+        identifier: FACT_FLR_SURVEYS
+      
+      - name: FACT_INDIVIDUAL_CHARGES
+        identifier: FACT_INDIVIDUAL_CHARGES
+      
+      - name: FACT_INSURANCE_COLLECTIONS
+        identifier: FACT_INSURANCE_COLLECTIONS
+      
+      - name: FACT_NOTES_COMMENTS
+        identifier: FACT_NOTES_COMMENTS
+
+      - name: FACT_ONLINE_REVIEWS
+        identifier: FACT_ONLINE_REVIEWS
+
+      - name: FACT_ONLINE_SCHEDULING
+        identifier: FACT_ONLINE_SCHEDULING
+      
+      - name: FACT_PATIENT_ALERTS
+        identifier: FACT_PATIENT_ALERTS
+      
+      - name: FACT_PATIENT_APPLIED_AMOUNTS
+        identifier: FACT_PATIENT_APPLIED_AMOUNTS
+
+      - name: FACT_PATIENT_COLLECTIONS
+        identifier: FACT_PATIENT_COLLECTIONS
+
+      - name: FACT_PATIENT_CREDITS
+        identifier: FACT_PATIENT_CREDITS
+
+      - name: FACT_PATIENT_MEDICARE_DETAILS
+        identifier: FACT_PATIENT_MEDICARE_DETAILS
+      
+      - name: FACT_PATIENT_STATEMENT_GENERATION_EVENTS
+        identifier: FACT_PATIENT_STATEMENT_GENERATION_EVENTS
+      
+      - name: FACT_REJECTIONS_FAILED_EDIT_DETAILS
+        identifier: FACT_REJECTIONS_FAILED_EDIT_DETAILS
+      
+      - name: FACT_REMITTANCE_CLAIM_ADJUSTMENTS
+        identifier: FACT_REMITTANCE_CLAIM_ADJUSTMENTS
+      
+      - name: FACT_REVENUE_BY_CPT_CODES
+        identifier: FACT_REVENUE_BY_CPT_CODES
+      
+      - name: FACT_SURVEY
+        identifier: FACT_SURVEY
+      
+      - name: FACT_SURVEY_FACILITY_SUMMARY
+        identifier: FACT_SURVEY_FACILITY_SUMMARY
+      
+      - name: FACT_SURVEY_PROVIDER_SUMMARY
+        identifier: FACT_SURVEY_PROVIDER_SUMMARY
+
+      - name: FACT_TASK_MANAGEMENT_DETAILS
+        identifier: FACT_TASK_MANAGEMENT_DETAILS
+
+      - name: FACT_VISIT
+        identifier: FACT_VISIT

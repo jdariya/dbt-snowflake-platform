@@ -1,0 +1,10 @@
+{{ config(alias='PHYSICIAN_GROUPS_PRACTICE_LOCATIONS') }}
+ 
+WITH stage_data AS (
+    SELECT
+        *
+    FROM
+    {{source('DEFINITIVE_HEALTHCARE', 'PHYSICIAN_GROUPS_PRACTICE_LOCATIONS')}}
+)
+ 
+SELECT * FROM stage_data

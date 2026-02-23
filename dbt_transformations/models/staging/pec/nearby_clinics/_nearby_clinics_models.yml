@@ -1,0 +1,5 @@
+models:
+  - name: nearby_clinics
+    description: "view for nearby clinics"
+  - name: nearby_peds_clinics
+    description: "view for nearby peds clinics"

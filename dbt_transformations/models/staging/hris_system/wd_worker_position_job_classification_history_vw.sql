@@ -1,0 +1,10 @@
+{{ config(alias='WD_WORKER_POSITION_JOB_CLASSIFICATION_HISTORY') }}
+
+WITH stage_data AS (
+    SELECT
+        *
+    FROM
+    {{source('HRIS_SYSTEM', 'WORKER_POSITION_JOB_CLASSIFICATION_HISTORY')}}
+)
+
+SELECT * FROM stage_data

@@ -1,0 +1,6 @@
+models:
+    - name: clinic_master_vw
+      description: "Staging view for clinic_master"
+
+    - name: cost_center_alert_vw
+      description: "Staging view for cost_center_ehr_system_updates"

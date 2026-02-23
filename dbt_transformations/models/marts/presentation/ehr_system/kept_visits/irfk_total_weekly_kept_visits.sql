@@ -1,0 +1,30 @@
+SELECT 
+    a.year,
+    a.weekofyear,
+    a.firstdayofweek,
+    a.lastdayofweek,
+    SUM(a.Scheduled_Visits) as SCHEDULED_VISITS,
+    SUM(a.scheduled_new_patients) as scheduled_new_patients,
+    AVG(a.scheduled_new_patients_relative_to_scheduled_percentage) as scheduled_new_patients_relative_to_scheduled_percentage,
+    SUM(a.kept_visits) as kept_visits,
+    SUM(a.kept_new_patients) as kept_new_patients,
+    AVG(a.kept_new_patients_relative_to_kept_percentage) as kept_new_patients_relative_to_kept_percentage,
+    SUM(a.missed_visits) as missed_visits,
+    AVG(a.Arrival_rate) as ARRIVAL_RATE,
+    AVG(a.drop_rate) as drop_rate,
+    -- AVG(a.ARRIVAL_RATE_NUMERATOR_PERCENTAGE) as arrival_rate_numerator_percentage,
+    -- AVG(a.ARRIVAL_RATE_DENOMINATOR_PERCENTAGE) as arrival_rate_denominator_percentage,
+    AVG(a.Cancel_percentage) as cancel_percentage,
+    AVG(a.no_show_percentage) as no_show_percentage,
+    AVG(a.reschedule_percentage) as reschedule_percentage,
+    SUM(a.visit_weekly_budget) as visit_weekly_budget,
+    SUM(a.new_patient_weekly_budget) as new_patient_weekly_budget,
+    a.budget_file,
+    AVG(a.scheduled_relative_to_visit_budget_percentage) as scheduled_relative_to_visit_budget_percentage
+from {{ ref('kept_visits_master_data') }} a where territory = 'Pediatrics'
+group by 
+    a.year,
+    a.weekofyear,
+    a.firstdayofweek,
+    a.lastdayofweek,
+    a.budget_file

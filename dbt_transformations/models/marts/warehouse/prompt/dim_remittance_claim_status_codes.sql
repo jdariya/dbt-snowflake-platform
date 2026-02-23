@@ -1,0 +1,9 @@
+{{ config(materialized='table') }}
+
+SELECT
+    REMITTANCE_CLAIM_STATUS_CODE,
+    STATUS_CODE_DESRIPTION AS STATUS_CODE_DESCRIPTION,  
+    REMITTANCE_CLAIM_STATUS_KEY,
+    TABLE_RUN_TIMESTAMP,
+    REMITTANCE_CLAIM_STATUS_KEY AS ID
+FROM {{ ref('dim_remittance_claim_status_codes_condensed') }}
